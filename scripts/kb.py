@@ -153,7 +153,17 @@ def build(g):
             mid = MEDIA.get(i['id']) or {}
             img = mid.get('img') or ''
             if img:
-                thumb = f'<img src="{root}{E(img)}" alt="" loading="lazy" width="640" height="400">'
+                # asset() in app.js already leaves https?/data/blob/protocol-relative
+                # / root-relative URLs alone. The same rule is required here: prefixing
+                # root ('../../../') onto a hotlinked og:image produced
+                # src="../../../https://design.cash.app/..." which resolves to
+                # /https://... (and /ui-resource-hub/https://... on GitHub Pages),
+                # the 404s Meta HatchFeed was hitting ~1,300 times a day.
+                if re.match(r'^(https?:|data:|blob:|//|/)', img):
+                    src = img
+                else:
+                    src = root + img
+                thumb = f'<img src="{E(src)}" alt="" loading="lazy" width="640" height="400">'
             else:
                 seed = (i.get('name_en') or i.get('name') or '?')
                 seed = g['_strip_cjk'](seed) or seed
