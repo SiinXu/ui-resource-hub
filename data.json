@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28",
- "count": 5242,
+ "generated": "2026-11-29",
+ "count": 5243,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -197805,6 +197805,32 @@
    ],
    "noteEn": "New GitHub UI repo: Copy-paste UI components, screens and charts for Expo. (★151, MIT, ExpoKit/ExpoKit)",
    "added": "2026-11-28"
+  },
+  {
+   "id": "gh-ganymedenil-keypost",
+   "name": "Keypost",
+   "url": "https://github.com/GanymedeNil/Keypost",
+   "note": "GitHub 新晋 UI 仓库：Self-hosted license keys and file delivery on Stripe. A drop-in, API-compatible replacement for Lemon Squeezy Digital Fulfillment, with one-click data import. Go + Next.js.（GitHub ★166，MIT 许可，仓库 GanymedeNil/Keypost）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Self-hosted license keys and file delivery on Stripe. A drop-in, API-compatible replacement for Lemon Squeezy Digital Fulfillment, with one-click data import. Go + Next.js. (★166, MIT, GanymedeNil/Keypost)",
+   "added": "2026-11-29"
   }
  ],
  "guides": [
@@ -198007,5 +198033,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-28T21:16Z"
+ "updatedAt": "2026-11-29T07:21Z"
 }
