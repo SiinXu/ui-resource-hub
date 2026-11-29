@@ -1,5 +1,5 @@
 {
- "count": 64,
+ "count": 65,
  "rss": "https://ui.incidental.site/blog/rss.xml",
  "categories": {
   "tools": "Tools",
@@ -18,6 +18,113 @@
   "weekly": "Series: Weekly roundup"
  },
  "posts": [
+  {
+   "slug": "interface-sounds-off-by-default",
+   "url": "https://ui.incidental.site/blog/interface-sounds-off-by-default/",
+   "date": "2026-11-29",
+   "category": "craft",
+   "series": null,
+   "featured": true,
+   "tags": [
+    "beUI",
+    "interface sounds",
+    "Web Audio",
+    "earcons",
+    "accessibility",
+    "micro-interactions"
+   ],
+   "title": {
+    "en": "Component libraries now ship interface sounds: treat them like motion, earned, quiet and off by default",
+    "zh": "组件库开始自带界面音效：把声音当动效对待——少用、要轻、默认关闭",
+    "zht": "元件庫開始內建介面音效：把聲音當動效看待——少用、要輕、預設關閉",
+    "ja": "コンポーネントライブラリがUIサウンドを同梱し始めた：音はモーションと同じく、控えめに、静かに、既定でオフに",
+    "ko": "컴포넌트 라이브러리가 인터페이스 사운드를 담기 시작했다: 소리도 모션처럼, 꼭 필요할 때만, 조용히, 기본은 꺼 두기",
+    "ms": "Pustaka komponen kini menyertakan bunyi antara muka. Layan bunyi seperti gerakan: berpada, perlahan dan dimatikan secara lalai",
+    "vi": "Thư viện component giờ đã kèm âm thanh giao diện. Hãy đối xử với âm thanh như chuyển động: có lý do, nhỏ nhẹ và tắt theo mặc định",
+    "fr": "Les bibliothèques de composants livrent désormais des sons d’interface. Traitez le son comme le mouvement : mérité, discret et désactivé par défaut",
+    "es": "Las bibliotecas de componentes ya incluyen sonidos de interfaz. Trata el sonido como el movimiento: justificado, discreto y desactivado por defecto",
+    "de": "Komponentenbibliotheken liefern jetzt Interface-Sounds mit. Behandeln Sie Ton wie Bewegung: begründet, leise und standardmäßig aus"
+   },
+   "summary": {
+    "en": "The open-source React library beUI shipped its v2 release this weekend with 48 interface sounds synthesised live in Web Audio, a sound prop on buttons, menus, selects and sliders that is off by default, and one provider for app-wide volume and mute. When a copy-paste library makes sound a one-line prop, coding agents will start adding it too. Sound can make a control feel physical, or it can clash with a screen reader and annoy everyone in an open office. What Material, Apple and WCAG already say, our rules for which events earn a sound, a checklist and a prompt for your agent.",
+    "zh": "开源 React 组件库 beUI 本周末发布 v2：48 个用 Web Audio 实时合成的界面音效；按钮、菜单、下拉选择和滑块都多了一个默认关闭的 sound 属性；再加一个 Provider 统一管理全局音量和静音。当一个复制即用的组件库把声音变成一行属性，编程智能体也会开始顺手加上它。声音能让控件更有实体感，也可能盖过读屏软件、吵到开放办公室里的每个人。本文整理 Material、Apple 和 WCAG 早已写明的规则，给出哪些事件值得配音的判断方法、检查清单和一段可以直接交给智能体的提示词。",
+    "zht": "開源 React 元件庫 beUI 本週末發布 v2：48 個用 Web Audio 即時合成的介面音效；按鈕、選單、下拉選擇和滑桿都多了一個預設關閉的 sound 屬性；再加一個 Provider 統一管理全域音量和靜音。當一個複製即用的元件庫把聲音變成一行屬性，程式設計智慧體也會開始順手加上它。聲音能讓控制項更有實體感，也可能蓋過螢幕閱讀器、吵到開放式辦公室裡的每個人。本文整理 Material、Apple 和 WCAG 早已寫明的規則，給出哪些事件值得配音的判斷方法、檢查清單和一段可以直接交給智慧體的提示詞。",
+    "ja": "オープンソースのReactライブラリbeUIが今週末v2を公開した。Web Audioでその場で合成する48種類のUIサウンド、ボタン・メニュー・セレクト・スライダーに既定でオフのsoundプロップ、アプリ全体の音量とミュートをまとめるプロバイダーが加わった。コピペ型のライブラリで音が1行のプロップになれば、コーディングエージェントも付け始める。音は操作に手触りを与える一方、スクリーンリーダーとぶつかり、オープンオフィスの全員を苛立たせることもある。Material、Apple、WCAGが既に定めていること、どのイベントに音を付けるかの判断基準、チェックリストとエージェント用プロンプトをまとめた。",
+    "ko": "오픈소스 React 라이브러리 beUI가 이번 주말 v2를 공개했다. Web Audio로 실시간 합성하는 인터페이스 사운드 48종, 버튼·메뉴·셀렉트·슬라이더에 기본으로 꺼져 있는 sound 속성, 앱 전체 음량과 음소거를 한곳에서 다루는 프로바이더가 들어갔다. 복사해 쓰는 라이브러리가 소리를 속성 한 줄로 만들면 코딩 에이전트도 소리를 넣기 시작한다. 소리는 컨트롤에 손맛을 주지만, 스크린 리더와 겹치고 오픈 오피스의 모두를 거슬리게 할 수도 있다. Material, Apple, WCAG가 이미 정해 둔 것, 어떤 이벤트에 소리를 붙일지 정하는 기준, 체크리스트와 에이전트용 프롬프트를 정리했다.",
+    "ms": "Pustaka React sumber terbuka beUI melancarkan v2 hujung minggu ini dengan 48 bunyi antara muka yang disintesis secara langsung dengan Web Audio, prop sound pada butang, menu, pilihan dan peluncur yang dimatikan secara lalai, serta satu provider untuk kelantangan dan senyap seluruh aplikasi. Apabila pustaka salin-tampal menjadikan bunyi satu baris prop, ejen pengekodan juga akan mula menambahnya. Bunyi boleh menjadikan kawalan terasa fizikal, atau bertembung dengan pembaca skrin dan mengganggu semua orang di pejabat terbuka. Apa yang sudah dinyatakan oleh Material, Apple dan WCAG, peraturan kami tentang acara yang layak diberi bunyi, senarai semak dan prompt untuk ejen anda.",
+    "vi": "Thư viện React mã nguồn mở beUI phát hành v2 cuối tuần này với 48 âm thanh giao diện được tổng hợp trực tiếp bằng Web Audio, thuộc tính sound trên nút, menu, select và slider được tắt theo mặc định, cùng một provider quản lý âm lượng và tắt tiếng cho toàn ứng dụng. Khi một thư viện sao chép-dán biến âm thanh thành một dòng thuộc tính, các coding agent cũng sẽ bắt đầu thêm nó. Âm thanh có thể khiến control có cảm giác vật lý, nhưng cũng có thể chồng lên trình đọc màn hình và làm phiền cả văn phòng mở. Những gì Material, Apple và WCAG đã quy định, nguyên tắc của chúng tôi về sự kiện nào đáng có âm thanh, checklist và prompt cho agent.",
+    "fr": "La bibliothèque React open source beUI a publié sa v2 ce week-end : 48 sons d’interface synthétisés en direct avec Web Audio, une prop sound désactivée par défaut sur les boutons, menus, listes et curseurs, et un provider unique pour le volume et la sourdine de toute l’application. Quand une bibliothèque à copier-coller fait du son une prop d’une ligne, les agents de code vont l’ajouter eux aussi. Le son peut donner du corps à un contrôle, ou couvrir un lecteur d’écran et agacer tout un open space. Ce que Material, Apple et les WCAG disent déjà, nos règles pour choisir les événements qui méritent un son, une checklist et un prompt pour votre agent.",
+    "es": "La biblioteca React de código abierto beUI publicó este fin de semana su v2: 48 sonidos de interfaz sintetizados en directo con Web Audio, una prop sound desactivada por defecto en botones, menús, selects y sliders, y un único provider para el volumen y el silencio de toda la app. Cuando una biblioteca de copiar y pegar convierte el sonido en una prop de una línea, los agentes de código también empezarán a añadirlo. El sonido puede dar cuerpo a un control, o pisar a un lector de pantalla y molestar a toda una oficina abierta. Lo que ya dicen Material, Apple y las WCAG, nuestras reglas para decidir qué eventos merecen sonido, una checklist y un prompt para tu agente.",
+    "de": "Die Open-Source-React-Bibliothek beUI hat an diesem Wochenende v2 veröffentlicht: 48 Interface-Sounds, die live mit Web Audio synthetisiert werden, eine standardmäßig deaktivierte sound-Prop für Buttons, Menüs, Selects und Slider sowie einen Provider für Lautstärke und Stummschaltung der ganzen App. Wenn eine Copy-and-paste-Bibliothek Ton zu einer einzeiligen Prop macht, fügen ihn bald auch Coding-Agents ein. Ton kann ein Bedienelement greifbar machen oder einen Screenreader übertönen und ein ganzes Großraumbüro nerven. Was Material, Apple und die WCAG bereits sagen, unsere Regeln dafür, welche Ereignisse einen Ton verdienen, eine Checkliste und ein Prompt für Ihren Agent."
+   },
+   "reading_minutes": {
+    "en": 6,
+    "zh": 7
+   },
+   "cover": "https://ui.incidental.site/blog/img/interface-sounds-off-by-default-cover.webp",
+   "references": [
+    {
+     "title": "What’s new in beUI (changelog, beUI v2)",
+     "by": "beUI",
+     "url": "https://beui.dev/changelog"
+    },
+    {
+     "title": "Sound Kit: useSound and SoundProvider",
+     "by": "beUI",
+     "url": "https://beui.dev/sounds/sound-kit"
+    },
+    {
+     "title": "beUI Sounds",
+     "by": "beUI",
+     "url": "https://beui.dev/sounds"
+    },
+    {
+     "title": "“beUI v2 is live”",
+     "by": "Saurabh (@saurra3h) · X",
+     "url": "https://x.com/saurra3h/status/2125966859715448889"
+    },
+    {
+     "title": "Applying sound to UI",
+     "by": "Material Design (M2) · Google",
+     "url": "https://m2.material.io/design/sound/applying-sound-to-ui.html"
+    },
+    {
+     "title": "About sound",
+     "by": "Material Design (M2) · Google",
+     "url": "https://m2.material.io/design/sound/about-sound.html"
+    },
+    {
+     "title": "Playing audio",
+     "by": "Apple Human Interface Guidelines",
+     "url": "https://developer.apple.com/design/human-interface-guidelines/playing-audio"
+    },
+    {
+     "title": "Understanding SC 1.4.2: Audio Control",
+     "by": "W3C WAI",
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html"
+    },
+    {
+     "title": "Understanding SC 1.3.3: Sensory Characteristics",
+     "by": "W3C WAI",
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html"
+    },
+    {
+     "title": "Autoplay policy in Chrome",
+     "by": "Chrome for Developers",
+     "url": "https://developer.chrome.com/blog/autoplay"
+    },
+    {
+     "title": "Web Audio API",
+     "by": "MDN Web Docs",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
+    },
+    {
+     "title": "Announcing “use-sound”, a React Hook for Sound Effects",
+     "by": "Josh W. Comeau",
+     "url": "https://www.joshwcomeau.com/react/announcing-use-sound-react-hook/"
+    }
+   ]
+  },
   {
    "slug": "ai-speed-up-design-decisions-not-pixels",
    "url": "https://ui.incidental.site/blog/ai-speed-up-design-decisions-not-pixels/",

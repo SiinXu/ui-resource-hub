@@ -3967,4 +3967,112 @@ Do not decide for me. Prepare the decision:
 <p>UI Hub 相关阅读：<a href="../parallel-design-directions-drafts-stitch-rapid/">让并行的设计方向可以比较</a>、<a href="../taste-and-skills-for-agents/">给智能体的品味与技能</a>、<a href="../agent-approval-ui-budgets-interruptions/">智能体的审批界面</a>，以及<a href="../design-agent-taste-in-context-rules-in-code/">把设计智能体的规则写进代码</a>。</p>""",
  refs=[('“I still haven’t figured out how to use AI to meaningfully accelerate design work”','Adam Wathan · X','https://x.com/adamwathan/status/2125974928327369009'),('Examples of the design decisions he means','Adam Wathan · X','https://x.com/adamwathan/status/2126323078254694755'),('AI works best as a support when it comes to design','Emil Kowalski · X','https://x.com/emilkowalski/status/2126324277154652350'),('Reply: “it appears so slow compared to how quickly we can move on other things”','Adam Wathan · X','https://x.com/adamwathan/status/2126325200249876820'),('Where designers’ frustration with AI usually comes from','Alex Barashkov · X','https://x.com/alex_barashkov/status/2126000568820724122'),('Lovable changelog (Lovable keeps working while you answer its questions, 19 Nov 2026)','Lovable','https://docs.lovable.dev/changelog'),('2016 Letter to Shareholders (two-way doors, decisions with about 70% of the information)','Jeff Bezos · Amazon','https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders'),('Confirmation Dialogs Can Prevent User Errors — If Not Overused','Jakob Nielsen · Nielsen Norman Group','https://www.nngroup.com/articles/confirmation-dialog/'),('Modal & Nonmodal Dialogs: When (& When Not) to Use Them','Nielsen Norman Group','https://www.nngroup.com/articles/modal-nonmodal-dialog/'),('Check answers pattern','GOV.UK Design System','https://design-system.service.gov.uk/patterns/check-answers/'),('Understanding SC 1.4.1: Use of Color','W3C WAI','https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html')]),
 
+dict(slug='interface-sounds-off-by-default', date='2026-11-29', cat='craft', series=None, featured=True, tags=['beUI','interface sounds','Web Audio','earcons','accessibility','micro-interactions'],
+ t=T('Component libraries now ship interface sounds: treat them like motion, earned, quiet and off by default',
+     '组件库开始自带界面音效：把声音当动效对待——少用、要轻、默认关闭',
+     '元件庫開始內建介面音效：把聲音當動效看待——少用、要輕、預設關閉',
+     'コンポーネントライブラリがUIサウンドを同梱し始めた：音はモーションと同じく、控えめに、静かに、既定でオフに',
+     '컴포넌트 라이브러리가 인터페이스 사운드를 담기 시작했다: 소리도 모션처럼, 꼭 필요할 때만, 조용히, 기본은 꺼 두기',
+     'Pustaka komponen kini menyertakan bunyi antara muka. Layan bunyi seperti gerakan: berpada, perlahan dan dimatikan secara lalai',
+     'Thư viện component giờ đã kèm âm thanh giao diện. Hãy đối xử với âm thanh như chuyển động: có lý do, nhỏ nhẹ và tắt theo mặc định',
+     'Les bibliothèques de composants livrent désormais des sons d’interface. Traitez le son comme le mouvement : mérité, discret et désactivé par défaut',
+     'Las bibliotecas de componentes ya incluyen sonidos de interfaz. Trata el sonido como el movimiento: justificado, discreto y desactivado por defecto',
+     'Komponentenbibliotheken liefern jetzt Interface-Sounds mit. Behandeln Sie Ton wie Bewegung: begründet, leise und standardmäßig aus'),
+ s=T('The open-source React library beUI shipped its v2 release this weekend with 48 interface sounds synthesised live in Web Audio, a sound prop on buttons, menus, selects and sliders that is off by default, and one provider for app-wide volume and mute. When a copy-paste library makes sound a one-line prop, coding agents will start adding it too. Sound can make a control feel physical, or it can clash with a screen reader and annoy everyone in an open office. What Material, Apple and WCAG already say, our rules for which events earn a sound, a checklist and a prompt for your agent.',
+     '开源 React 组件库 beUI 本周末发布 v2：48 个用 Web Audio 实时合成的界面音效；按钮、菜单、下拉选择和滑块都多了一个默认关闭的 sound 属性；再加一个 Provider 统一管理全局音量和静音。当一个复制即用的组件库把声音变成一行属性，编程智能体也会开始顺手加上它。声音能让控件更有实体感，也可能盖过读屏软件、吵到开放办公室里的每个人。本文整理 Material、Apple 和 WCAG 早已写明的规则，给出哪些事件值得配音的判断方法、检查清单和一段可以直接交给智能体的提示词。',
+     '開源 React 元件庫 beUI 本週末發布 v2：48 個用 Web Audio 即時合成的介面音效；按鈕、選單、下拉選擇和滑桿都多了一個預設關閉的 sound 屬性；再加一個 Provider 統一管理全域音量和靜音。當一個複製即用的元件庫把聲音變成一行屬性，程式設計智慧體也會開始順手加上它。聲音能讓控制項更有實體感，也可能蓋過螢幕閱讀器、吵到開放式辦公室裡的每個人。本文整理 Material、Apple 和 WCAG 早已寫明的規則，給出哪些事件值得配音的判斷方法、檢查清單和一段可以直接交給智慧體的提示詞。',
+     'オープンソースのReactライブラリbeUIが今週末v2を公開した。Web Audioでその場で合成する48種類のUIサウンド、ボタン・メニュー・セレクト・スライダーに既定でオフのsoundプロップ、アプリ全体の音量とミュートをまとめるプロバイダーが加わった。コピペ型のライブラリで音が1行のプロップになれば、コーディングエージェントも付け始める。音は操作に手触りを与える一方、スクリーンリーダーとぶつかり、オープンオフィスの全員を苛立たせることもある。Material、Apple、WCAGが既に定めていること、どのイベントに音を付けるかの判断基準、チェックリストとエージェント用プロンプトをまとめた。',
+     '오픈소스 React 라이브러리 beUI가 이번 주말 v2를 공개했다. Web Audio로 실시간 합성하는 인터페이스 사운드 48종, 버튼·메뉴·셀렉트·슬라이더에 기본으로 꺼져 있는 sound 속성, 앱 전체 음량과 음소거를 한곳에서 다루는 프로바이더가 들어갔다. 복사해 쓰는 라이브러리가 소리를 속성 한 줄로 만들면 코딩 에이전트도 소리를 넣기 시작한다. 소리는 컨트롤에 손맛을 주지만, 스크린 리더와 겹치고 오픈 오피스의 모두를 거슬리게 할 수도 있다. Material, Apple, WCAG가 이미 정해 둔 것, 어떤 이벤트에 소리를 붙일지 정하는 기준, 체크리스트와 에이전트용 프롬프트를 정리했다.',
+     'Pustaka React sumber terbuka beUI melancarkan v2 hujung minggu ini dengan 48 bunyi antara muka yang disintesis secara langsung dengan Web Audio, prop sound pada butang, menu, pilihan dan peluncur yang dimatikan secara lalai, serta satu provider untuk kelantangan dan senyap seluruh aplikasi. Apabila pustaka salin-tampal menjadikan bunyi satu baris prop, ejen pengekodan juga akan mula menambahnya. Bunyi boleh menjadikan kawalan terasa fizikal, atau bertembung dengan pembaca skrin dan mengganggu semua orang di pejabat terbuka. Apa yang sudah dinyatakan oleh Material, Apple dan WCAG, peraturan kami tentang acara yang layak diberi bunyi, senarai semak dan prompt untuk ejen anda.',
+     'Thư viện React mã nguồn mở beUI phát hành v2 cuối tuần này với 48 âm thanh giao diện được tổng hợp trực tiếp bằng Web Audio, thuộc tính sound trên nút, menu, select và slider được tắt theo mặc định, cùng một provider quản lý âm lượng và tắt tiếng cho toàn ứng dụng. Khi một thư viện sao chép-dán biến âm thanh thành một dòng thuộc tính, các coding agent cũng sẽ bắt đầu thêm nó. Âm thanh có thể khiến control có cảm giác vật lý, nhưng cũng có thể chồng lên trình đọc màn hình và làm phiền cả văn phòng mở. Những gì Material, Apple và WCAG đã quy định, nguyên tắc của chúng tôi về sự kiện nào đáng có âm thanh, checklist và prompt cho agent.',
+     'La bibliothèque React open source beUI a publié sa v2 ce week-end : 48 sons d’interface synthétisés en direct avec Web Audio, une prop sound désactivée par défaut sur les boutons, menus, listes et curseurs, et un provider unique pour le volume et la sourdine de toute l’application. Quand une bibliothèque à copier-coller fait du son une prop d’une ligne, les agents de code vont l’ajouter eux aussi. Le son peut donner du corps à un contrôle, ou couvrir un lecteur d’écran et agacer tout un open space. Ce que Material, Apple et les WCAG disent déjà, nos règles pour choisir les événements qui méritent un son, une checklist et un prompt pour votre agent.',
+     'La biblioteca React de código abierto beUI publicó este fin de semana su v2: 48 sonidos de interfaz sintetizados en directo con Web Audio, una prop sound desactivada por defecto en botones, menús, selects y sliders, y un único provider para el volumen y el silencio de toda la app. Cuando una biblioteca de copiar y pegar convierte el sonido en una prop de una línea, los agentes de código también empezarán a añadirlo. El sonido puede dar cuerpo a un control, o pisar a un lector de pantalla y molestar a toda una oficina abierta. Lo que ya dicen Material, Apple y las WCAG, nuestras reglas para decidir qué eventos merecen sonido, una checklist y un prompt para tu agente.',
+     'Die Open-Source-React-Bibliothek beUI hat an diesem Wochenende v2 veröffentlicht: 48 Interface-Sounds, die live mit Web Audio synthetisiert werden, eine standardmäßig deaktivierte sound-Prop für Buttons, Menüs, Selects und Slider sowie einen Provider für Lautstärke und Stummschaltung der ganzen App. Wenn eine Copy-and-paste-Bibliothek Ton zu einer einzeiligen Prop macht, fügen ihn bald auch Coding-Agents ein. Ton kann ein Bedienelement greifbar machen oder einen Screenreader übertönen und ein ganzes Großraumbüro nerven. Was Material, Apple und die WCAG bereits sagen, unsere Regeln dafür, welche Ereignisse einen Ton verdienen, eine Checkliste und ein Prompt für Ihren Agent.'),
+ en="""<p>This weekend the open-source React library <strong>beUI</strong> published a release it calls beUI v2, and the most unusual line in its notes is about sound. The library now ships 48 interface sounds (tap, press, type, select, toggle, open, close, success, error, notify and more), each synthesised live with the Web Audio API from a short recipe: a click of filtered noise for the contact, a body tuned to a material, and a little room. There are no audio files to download. Buttons, menus, selects, sliders and the new micro-interactions take a <code>sound</code> prop that is off by default, and a single <code>SoundProvider</code> sets one volume and one mute switch for everything underneath it. Saurabh, who builds beUI, announced the release on X on 26 November with 16 sounds; the release notes list 48.</p>
+<p>The same release makes the library “agent-ready”: every page has a Markdown version, an <code>llms.txt</code> grouped by category, MCP tools for docs and setup, and WebMCP tools in the browser. Put those two facts together and you get the reason this matters beyond one library. Components install with the shadcn CLI, agents read the docs, and the sound prop is one word away. If your agent is asked to make a checkout “feel more tactile”, it now has a ready-made way to do it.</p>
+<h2>What beUI got right</h2>
+<p>The defaults in this release are worth copying even if you never install it, because they match what platform guidelines have said for years:</p>
+<ul><li><strong>Off by default.</strong> A component makes no sound until a developer opts in, so adding the library does not change how an existing app behaves.</li>
+<li><strong>Only in answer to the user.</strong> The docs say a sound plays only in response to the user’s own input, never on its own. Browsers enforce part of this anyway: Chrome creates an <code>AudioContext</code> in the “suspended” state until the page receives a user gesture, and you have to call <code>resume()</code> after it.</li>
+<li><strong>Never the only signal.</strong> Each sound is paired with the visible change it marks. That is the same rule as WCAG’s sensory characteristics criterion, which says instructions should not rely on sound alone, and the same advice Josh Comeau gave when he released his <code>use-sound</code> hook: the site must stay fully usable with sound off, because deaf users and anyone on a muted device will never hear it.</li>
+<li><strong>One mute, remembered.</strong> A provider with <code>enabled</code> and <code>volume</code> gives the app one place to honour a user’s choice. Comeau adds the part people forget: put the mute control early in the tab order and make the setting stick, because sound effects can talk over a screen reader’s narration.</li>
+<li><strong>Synthesised, not sampled.</strong> Generating sounds in code means nothing to download, slight random pitch so repeated taps do not sound stamped, and a volume that can be scaled per sound. The trade-off is design control: a recorded sample is easier for a sound designer to sign off than a recipe.</li></ul>
+<h2>Our take: sound needs a budget, like motion</h2>
+<p>We have argued for years that motion should be earned, short and switchable. Sound deserves stricter treatment, because it leaves the screen. Motion bothers the person looking at the device; a sound reaches the next desk, the person on a call and a screen reader user’s ears at the same moment their software is speaking. Material Design’s sound guidelines make the same point in their own words: silence works like negative space, decorative sound should be rare, and sound is usually wrong for interfaces that need discretion, for people who asked not to be interrupted and for actions people repeat often.</p>
+<p>That last point is the one most demos get backwards. A sound on every keystroke or every tab switch is satisfying for the first minute and tiring by the hundredth. The events that earn a sound are the opposite: infrequent, meaningful and easy to miss on screen. A message arriving while the person looks elsewhere, a long upload finishing, a payment that failed. Apple’s guidelines add the platform expectation: on a device switched to silent, people expect non-essential sounds such as keyboard clicks and sound effects to stop, and the system volume always governs the final output. On the web you cannot read the silent switch, so your own mute control and a quiet default level have to do that job.</p>
+<h2>Which events earn a sound</h2>
+<ul><li><strong>Yes, by default when sound is on:</strong> completion of something the user waited for (upload, export, payment), an incoming message or alert when the tab may not be in view, and an error that blocks progress.</li>
+<li><strong>Maybe, behind the user’s own setting:</strong> confirmations of deliberate actions such as send, save or delete, and celebratory “hero” moments that happen rarely, like finishing onboarding.</li>
+<li><strong>No:</strong> hover, focus, scrolling, typing, tab and menu navigation, every toggle in a settings page, and anything that fires several times a second. Material’s rule of thumb is that frequent sounds must be simple and understated; ours is to leave them out unless the product is a game, a music tool or a learning app where sound is the point.</li>
+<li><strong>Never:</strong> sound on page load, sound in place of a visible state, and anything longer than a moment. Audio that starts automatically and lasts more than three seconds needs a pause or volume control under WCAG 1.4.2; interface sounds should be far shorter than that.</li></ul>
+<h2>How to add sound without regretting it</h2>
+<p>Start with a sound map in the design system, not with components. List the five or six events above, give each one a single sound and a level, and make every sound in the set feel related: one material, one room, two or three pitches. Then wire it through one provider so the mute and volume really cover everything, including third-party components. Store the user’s choice, expose it in settings and next to the feature that uses sound most, and test with a screen reader running and with the device volume low.</p>
+<h2>Checklist: interface sound</h2>
+<ul><li>Is sound off by default, with a clear, keyboard-reachable control to turn it on or off, and is the choice remembered?</li>
+<li>Does every sound follow a user action or an event the user asked to be told about, and never play on page load?</li>
+<li>Does each sounded event also have a visible change (state, text, icon), so the product works fully with sound off?</li>
+<li>Is the set limited to a few events that are infrequent and meaningful, with nothing on hover, focus, scroll or typing?</li>
+<li>Are all sounds short, at a quiet default volume, and consistent in material and pitch?</li>
+<li>Does one provider or setting control every sound, including those in third-party components?</li>
+<li>Is the <code>AudioContext</code> created or resumed only after a user gesture, with no console errors when audio is blocked?</li>
+<li>Did you test with a screen reader running, on a muted device and with reduced motion on, and does nothing break?</li></ul>
+<pre><code># Paste into a coding agent before it adds sounds to a UI
+Add interface sound to this app only under these rules:
+1. Off by default. Add one provider (enabled, volume 0–1) at the app root,
+   a "Sounds" toggle in settings, and persist the choice in localStorage.
+2. Allowed events only: [upload/export done, incoming message when tab is
+   hidden, blocking error, payment result]. No sound on hover, focus,
+   scroll, typing, navigation or page load.
+3. Every sounded event must already have a visible state change. If it
+   does not, add the visible change first and tell me.
+4. Create or resume the AudioContext only after a user gesture; fail
+   silently if audio is blocked.
+5. Keep each sound under 300 ms at a default volume of 0.4, all from one
+   family (same material, two or three pitches).
+6. Report: a table of event → sound → component → how it is shown visually.</code></pre>
+<p>UI Hub related reading: <a href="../motion-that-feels-right/">motion that feels right</a>, <a href="../motion-pinch-press-gestures-with-fallbacks/">press and pinch gestures with fallbacks</a>, <a href="../accessibility-in-ai-generated-ui/">accessibility in AI-generated UI</a>, and <a href="../best-animated-react-component-libraries-2026/">the best animated React component libraries</a>.</p>""",
+ zh="""<p>本周末，开源 React 组件库 <strong>beUI</strong> 发布了名为 beUI v2 的更新，更新说明里最不寻常的一条与声音有关。它现在自带 48 个界面音效（轻点、按下、打字、选择、开关、展开、关闭、成功、出错、通知等），每个都用 Web Audio API 按一段简短的“配方”实时合成：一下经过滤波的噪声模拟接触，一个按某种材质调音的“琴身”，再加一点房间混响。没有任何需要下载的音频文件。按钮、菜单、下拉选择、滑块和新增的微交互组件都多了一个 <code>sound</code> 属性，默认关闭；一个 <code>SoundProvider</code> 为其下所有组件统一设置音量和静音开关。beUI 的作者 Saurabh 在 11 月 26 日于 X 上宣布这次发布时写的是 16 个音效，更新说明里已经是 48 个。</p>
+<p>同一次发布还让组件库变得“对智能体友好”：每个页面都有 Markdown 版本，<code>llms.txt</code> 按类别分组，提供文档与安装用的 MCP 工具，以及在浏览器里可用的 WebMCP 工具。把这两件事放在一起，就能看出它的意义不止于一个组件库：组件用 shadcn CLI 安装，智能体会读文档，而声音只差一个属性。如果你让智能体把结账流程做得“更有手感”，它现在有现成的办法了。</p>
+<h2>beUI 做对了什么</h2>
+<p>即使你永远不装这个库，这次发布里的默认设定也值得照抄，因为它们与各大平台规范多年来的说法一致：</p>
+<ul><li><strong>默认关闭。</strong>开发者不主动开启，组件就不出声，所以引入这个库不会改变现有应用的表现。</li>
+<li><strong>只回应用户的操作。</strong>文档写明声音只在用户自己操作时播放，绝不自行响起。浏览器本身也会强制一部分：Chrome 在页面收到用户手势之前创建的 <code>AudioContext</code> 处于“suspended”（暂停）状态，必须在手势之后调用 <code>resume()</code>。</li>
+<li><strong>永远不是唯一的信号。</strong>每个声音都配有它所标记的可见变化。这与 WCAG“感官特征”准则一致——操作说明不能只依赖声音；也和 Josh Comeau 发布 <code>use-sound</code> 钩子时的建议相同：关掉声音后网站必须完全可用，因为听障用户和设备静音的人根本听不到。</li>
+<li><strong>一个静音开关，并且记住选择。</strong>带 <code>enabled</code> 和 <code>volume</code> 的 Provider 让应用有一个地方统一尊重用户的选择。Comeau 还补充了常被忽略的一点：把静音控件放在 Tab 顺序靠前的位置，并让设置持久保存，因为音效可能盖过读屏软件的朗读。</li>
+<li><strong>合成而不是采样。</strong>用代码生成声音意味着无需下载，每次音高略有随机，重复点击不会听起来像盖章，而且每个声音的音量都能单独缩放。代价是设计上的掌控：录好的采样比一段配方更容易让声音设计师签字确认。</li></ul>
+<h2>我们的看法：声音和动效一样，需要预算</h2>
+<p>我们一直主张动效要有理由、要短、要能关掉。声音应该管得更严，因为它会离开屏幕。动效只打扰看着设备的人；声音会同时传到隔壁工位、正在开会的人，以及读屏用户的耳朵里——而那一刻他们的软件正在朗读。Material Design 的声音规范用自己的话说了同样的事：静默就像视觉上的留白，装饰性声音要少用；对于需要隐私或低调的界面、要求不被打扰的用户，以及用户频繁执行的操作，声音通常都不合适。</p>
+<p>最后一点恰恰是大多数演示做反的。每次按键、每次切换标签都响一下，第一分钟很爽，到第一百次就累了。值得配音的事件正好相反：不频繁、有意义、在屏幕上容易被错过。比如用户看着别处时来了一条消息、一个漫长的上传完成了、一笔付款失败了。Apple 的规范补充了平台层面的预期：设备切到静音时，人们希望键盘点击声、音效这类非必要声音停下来，而且系统音量永远决定最终输出。网页读不到静音开关，所以只能靠你自己的静音控件和较低的默认音量来承担这件事。</p>
+<h2>哪些事件值得配音</h2>
+<ul><li><strong>值得（在用户开启声音时默认生效）：</strong>用户一直在等的事情完成了（上传、导出、付款），标签页可能不在视线内时收到的消息或提醒，以及阻断流程的错误。</li>
+<li><strong>可以，但放在用户自己的设置里：</strong>对发送、保存、删除这类有意操作的确认，以及很少发生的庆祝性“高光”时刻，比如完成新手引导。</li>
+<li><strong>不要：</strong>悬停、聚焦、滚动、打字、标签页和菜单导航、设置页里的每一个开关，以及任何一秒内会触发好几次的事件。Material 的经验法则是高频声音必须简单低调；我们的做法是干脆不加，除非产品是游戏、音乐工具或以声音为核心的学习应用。</li>
+<li><strong>绝不：</strong>页面加载时出声、用声音代替可见状态、任何超过一瞬间的声音。按照 WCAG 1.4.2，自动播放且超过三秒的音频必须提供暂停或音量控制；界面音效应该远比这短。</li></ul>
+<h2>怎样加声音才不会后悔</h2>
+<p>先在设计系统里画一张“声音地图”，而不是从组件入手。列出上面那五六个事件，每个只配一个声音和一个音量，并让整套声音听起来属于同一家族：同一种材质、同一个空间、两三个音高。然后统一接到一个 Provider 上，确保静音和音量真的覆盖所有地方，包括第三方组件。保存用户的选择，在设置里以及最常用声音的功能旁边都提供开关，并在开着读屏软件、设备音量调低的情况下测试。</p>
+<h2>检查清单：界面音效</h2>
+<ul><li>声音是否默认关闭，有清晰且键盘可达的开关，并且会记住用户的选择？</li>
+<li>每个声音是否都跟在用户操作或用户要求提醒的事件之后，且绝不在页面加载时播放？</li>
+<li>每个有声音的事件是否同时有可见变化（状态、文字、图标），关掉声音后产品完全可用？</li>
+<li>声音是否只用于少数不频繁且有意义的事件，悬停、聚焦、滚动、打字都不出声？</li>
+<li>所有声音是否都很短、默认音量较低，材质和音高统一？</li>
+<li>是否由一个 Provider 或一个设置控制所有声音，包括第三方组件里的声音？</li>
+<li><code>AudioContext</code> 是否只在用户手势之后创建或恢复，音频被拦截时控制台没有报错？</li>
+<li>是否在开着读屏软件、设备静音、开启“减少动态效果”的情况下测试过，且一切正常？</li></ul>
+<pre><code># 在智能体给界面加声音之前贴给它
+只能按以下规则给这个应用加界面音效：
+1. 默认关闭。在应用根部加一个 Provider（enabled、volume 0–1），
+   在设置里加一个“声音”开关，并把选择存进 localStorage。
+2. 只允许这些事件：[上传/导出完成、标签页隐藏时收到消息、
+   阻断性错误、付款结果]。悬停、聚焦、滚动、打字、导航和
+   页面加载时一律不出声。
+3. 每个有声音的事件必须已经有可见的状态变化。如果没有，
+   先补上可见变化并告诉我。
+4. 只在用户手势之后创建或恢复 AudioContext；音频被拦截时静默失败。
+5. 每个声音不超过 300 毫秒，默认音量 0.4，全部来自同一家族
+   （同一种材质，两三个音高）。
+6. 汇报：一张“事件 → 声音 → 组件 → 可见表现”的表格。</code></pre>
+<p>UI Hub 相关阅读：<a href="../motion-that-feels-right/">让动效感觉对</a>、<a href="../motion-pinch-press-gestures-with-fallbacks/">按压与捏合手势及其降级方案</a>、<a href="../accessibility-in-ai-generated-ui/">AI 生成界面的无障碍</a>，以及<a href="../best-animated-react-component-libraries-2026/">最好的 React 动效组件库</a>。</p>""",
+ refs=[('What’s new in beUI (changelog, beUI v2)','beUI','https://beui.dev/changelog'),('Sound Kit: useSound and SoundProvider','beUI','https://beui.dev/sounds/sound-kit'),('beUI Sounds','beUI','https://beui.dev/sounds'),('“beUI v2 is live”','Saurabh (@saurra3h) · X','https://x.com/saurra3h/status/2125966859715448889'),('Applying sound to UI','Material Design (M2) · Google','https://m2.material.io/design/sound/applying-sound-to-ui.html'),('About sound','Material Design (M2) · Google','https://m2.material.io/design/sound/about-sound.html'),('Playing audio','Apple Human Interface Guidelines','https://developer.apple.com/design/human-interface-guidelines/playing-audio'),('Understanding SC 1.4.2: Audio Control','W3C WAI','https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html'),('Understanding SC 1.3.3: Sensory Characteristics','W3C WAI','https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html'),('Autoplay policy in Chrome','Chrome for Developers','https://developer.chrome.com/blog/autoplay'),('Web Audio API','MDN Web Docs','https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API'),('Announcing “use-sound”, a React Hook for Sound Effects','Josh W. Comeau','https://www.joshwcomeau.com/react/announcing-use-sound-react-hook/')]),
+
 ]

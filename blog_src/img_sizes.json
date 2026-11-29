@@ -379,6 +379,22 @@
     1200,
     630
   ],
+  "interface-sounds-off-by-default-1": [
+    1280,
+    800
+  ],
+  "interface-sounds-off-by-default-2": [
+    1200,
+    675
+  ],
+  "interface-sounds-off-by-default-3": [
+    1280,
+    800
+  ],
+  "interface-sounds-off-by-default-cover": [
+    1200,
+    630
+  ],
   "landing-page-teardown-linear-vercel-1": [
     1280,
     800
