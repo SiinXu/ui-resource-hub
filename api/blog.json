@@ -1,5 +1,5 @@
 {
- "count": 66,
+ "count": 67,
  "rss": "https://ui.incidental.site/blog/rss.xml",
  "categories": {
   "tools": "Tools",
@@ -18,6 +18,93 @@
   "weekly": "Series: Weekly roundup"
  },
  "posts": [
+  {
+   "slug": "chat-previews-real-code-undo-publish",
+   "url": "https://ui.incidental.site/blog/chat-previews-real-code-undo-publish/",
+   "date": "2026-11-30",
+   "category": "workflow",
+   "series": null,
+   "featured": true,
+   "tags": [
+    "Slint",
+    "GoodBarber",
+    "MCP Apps",
+    "live preview",
+    "undo",
+    "design by conversation"
+   ],
+   "title": {
+    "en": "Design changes now preview inside the chat: insist on real code, undoable steps and a draft you publish",
+    "zh": "设计修改开始直接在聊天里预览：坚持要真代码、可撤销的步骤和自己发布的草稿",
+    "zht": "設計修改開始直接在聊天裡預覽：堅持要真程式碼、可復原的步驟和自己發布的草稿",
+    "ja": "デザイン変更がチャットの中でプレビューできるようになった：本物のコード、取り消せるステップ、自分で公開する下書きを求めよう",
+    "ko": "디자인 변경을 이제 채팅 안에서 미리 본다: 진짜 코드, 되돌릴 수 있는 단계, 직접 게시하는 초안을 요구하자",
+    "ms": "Perubahan reka bentuk kini dipratonton dalam sembang: tuntut kod sebenar, langkah boleh dibuat asal dan draf yang anda terbitkan sendiri",
+    "vi": "Thay đổi thiết kế giờ được xem trước ngay trong khung chat: hãy đòi code thật, các bước hoàn tác được và bản nháp do bạn tự xuất bản",
+    "fr": "Les modifications de design se prévisualisent désormais dans le chat : exigez du vrai code, des étapes annulables et un brouillon que vous publiez vous-même",
+    "es": "Los cambios de diseño ya se previsualizan dentro del chat: exige código real, pasos que se puedan deshacer y un borrador que publicas tú",
+    "de": "Designänderungen erscheinen jetzt als Vorschau im Chat: Bestehen Sie auf echtem Code, rückgängig machbaren Schritten und einem Entwurf, den Sie selbst veröffentlichen"
+   },
+   "summary": {
+    "en": "On 30 November two very different products shipped the same idea. The Slint AI Plugin opens a live, interactive preview of a real Slint UI inside ChatGPT, Claude and GitHub Copilot, reuses your components and ends in a pull request. GoodBarber’s MCP v2 lets Claude or ChatGPT change an app’s colours, fonts, layouts and menu, shows the real app in a panel next to the chat, records every change as a step you can undo and keeps design changes in draft until you press Publish. What a preview in the chat changes about design review, the four properties to insist on, two techniques worth stealing (ask for a tuning control, ask to see the PR), a checklist and a prompt.",
+    "zh": "11 月 30 日，两款完全不同的产品发布了同一个思路。Slint AI Plugin 在 ChatGPT、Claude 和 GitHub Copilot 的对话里打开一个真实 Slint 界面的实时可交互预览，复用你已有的组件，最后直接生成拉取请求。GoodBarber 的 MCP v2 让 Claude 或 ChatGPT 修改应用的颜色、字体、版式和菜单，在对话旁的面板里展示真实应用，把每次修改记成一个可撤销的步骤，并且设计修改在你点“发布”之前一直是草稿。本文讨论聊天内预览如何改变设计评审、应该坚持的四个属性、两个值得照搬的技巧（让它做一个调参控件、让它展示 PR 的效果），以及检查清单和提示词。",
+    "zht": "11 月 30 日，兩款完全不同的產品發布了同一個思路。Slint AI Plugin 在 ChatGPT、Claude 和 GitHub Copilot 的對話裡打開一個真實 Slint 介面的即時可互動預覽，重用你已有的元件，最後直接產生拉取請求。GoodBarber 的 MCP v2 讓 Claude 或 ChatGPT 修改應用程式的顏色、字型、版式和選單，在對話旁的面板裡展示真實應用程式，把每次修改記成一個可復原的步驟，並且設計修改在你按「發布」之前一直是草稿。本文討論聊天內預覽如何改變設計評審、應該堅持的四個屬性、兩個值得照搬的技巧（讓它做一個調參控制項、讓它展示 PR 的效果），以及檢查清單和提示詞。",
+    "ja": "11月30日、まったく異なる2つの製品が同じ発想を公開した。Slint AI PluginはChatGPT、Claude、GitHub Copilotの会話の中に本物のSlint UIのライブでインタラクティブなプレビューを開き、既存のコンポーネントを再利用し、最後はプルリクエストになる。GoodBarberのMCP v2ではClaudeやChatGPTがアプリの色、フォント、レイアウト、メニューを変更し、会話の横のパネルに本物のアプリを表示し、変更をすべて取り消せるステップとして記録し、デザイン変更は「公開」を押すまで下書きのままにする。チャット内プレビューがデザインレビューをどう変えるか、求めるべき4つの性質、真似したい2つの技法（調整用コントロールを作らせる、PRの見た目を見せてもらう）、チェックリストとプロンプトをまとめた。",
+    "ko": "11월 30일, 전혀 다른 두 제품이 같은 아이디어를 내놓았다. Slint AI Plugin은 ChatGPT, Claude, GitHub Copilot 대화 안에 실제 Slint UI의 실시간 인터랙티브 미리보기를 열고, 기존 컴포넌트를 재사용하며, 마지막에는 풀 리퀘스트로 끝난다. GoodBarber의 MCP v2는 Claude나 ChatGPT가 앱의 색, 글꼴, 레이아웃, 메뉴를 바꾸게 하고, 대화 옆 패널에 실제 앱을 보여 주며, 모든 변경을 되돌릴 수 있는 단계로 기록하고, 디자인 변경은 게시 버튼을 누르기 전까지 초안으로 둔다. 채팅 안 미리보기가 디자인 리뷰를 어떻게 바꾸는지, 요구해야 할 네 가지 속성, 따라 할 만한 두 가지 기법(조정용 컨트롤 만들게 하기, PR 결과 보여 달라고 하기), 체크리스트와 프롬프트를 정리했다.",
+    "ms": "Pada 30 November dua produk yang sangat berbeza melancarkan idea yang sama. Slint AI Plugin membuka pratonton langsung dan interaktif UI Slint sebenar dalam ChatGPT, Claude dan GitHub Copilot, menggunakan semula komponen anda dan berakhir dengan pull request. MCP v2 GoodBarber membolehkan Claude atau ChatGPT menukar warna, fon, susun atur dan menu aplikasi, menunjukkan aplikasi sebenar dalam panel di sebelah sembang, merekodkan setiap perubahan sebagai langkah yang boleh dibuat asal dan menyimpan perubahan reka bentuk sebagai draf sehingga anda menekan Terbitkan. Apa yang diubah oleh pratonton dalam sembang terhadap semakan reka bentuk, empat sifat yang perlu dituntut, dua teknik yang wajar ditiru, senarai semak dan prompt.",
+    "vi": "Ngày 30/11, hai sản phẩm rất khác nhau cùng ra mắt một ý tưởng. Slint AI Plugin mở bản xem trước trực tiếp, tương tác được của giao diện Slint thật ngay trong ChatGPT, Claude và GitHub Copilot, dùng lại component sẵn có và kết thúc bằng một pull request. MCP v2 của GoodBarber cho Claude hoặc ChatGPT đổi màu, phông chữ, bố cục và menu của ứng dụng, hiển thị ứng dụng thật trong bảng bên cạnh cuộc trò chuyện, ghi mỗi thay đổi thành một bước có thể hoàn tác và giữ thay đổi thiết kế ở dạng nháp cho đến khi bạn bấm Xuất bản. Bài viết bàn về việc xem trước trong chat thay đổi khâu duyệt thiết kế ra sao, bốn thuộc tính cần đòi hỏi, hai kỹ thuật nên học theo, checklist và prompt.",
+    "fr": "Le 30 novembre, deux produits très différents ont livré la même idée. Le Slint AI Plugin ouvre dans ChatGPT, Claude et GitHub Copilot un aperçu interactif et en direct d’une vraie interface Slint, réutilise vos composants et aboutit à une pull request. Le MCP v2 de GoodBarber permet à Claude ou ChatGPT de modifier les couleurs, polices, mises en page et le menu d’une app, affiche la vraie app dans un panneau à côté de la conversation, enregistre chaque modification comme une étape annulable et garde les changements de design en brouillon jusqu’à ce que vous publiiez. Ce que l’aperçu dans le chat change à la revue de design, les quatre propriétés à exiger, deux techniques à reprendre, une checklist et un prompt.",
+    "es": "El 30 de noviembre dos productos muy distintos lanzaron la misma idea. Slint AI Plugin abre dentro de ChatGPT, Claude y GitHub Copilot una vista previa interactiva y en vivo de una interfaz Slint real, reutiliza tus componentes y termina en una pull request. El MCP v2 de GoodBarber permite que Claude o ChatGPT cambien los colores, fuentes, diseños de página y el menú de una app, muestra la app real en un panel junto a la conversación, registra cada cambio como un paso que se puede deshacer y mantiene los cambios de diseño en borrador hasta que pulsas Publicar. Qué cambia en la revisión de diseño, las cuatro propiedades que hay que exigir, dos técnicas para copiar, una checklist y un prompt.",
+    "de": "Am 30. November haben zwei sehr unterschiedliche Produkte dieselbe Idee ausgeliefert. Das Slint AI Plugin öffnet in ChatGPT, Claude und GitHub Copilot eine interaktive Live-Vorschau einer echten Slint-Oberfläche, verwendet Ihre Komponenten wieder und endet in einem Pull Request. GoodBarbers MCP v2 lässt Claude oder ChatGPT Farben, Schriften, Layouts und Menü einer App ändern, zeigt die echte App in einem Panel neben dem Chat, speichert jede Änderung als rückgängig machbaren Schritt und hält Designänderungen im Entwurf, bis Sie veröffentlichen. Was die Vorschau im Chat an Design-Reviews ändert, vier Eigenschaften, auf denen Sie bestehen sollten, zwei Techniken zum Übernehmen, eine Checkliste und ein Prompt."
+   },
+   "reading_minutes": {
+    "en": 7,
+    "zh": 7
+   },
+   "cover": "https://ui.incidental.site/blog/img/chat-previews-real-code-undo-publish-cover.webp",
+   "references": [
+    {
+     "title": "Slint’s New AI Plugin",
+     "by": "Slint Developers · Slint Blog",
+     "url": "https://slint.dev/blog/slint-ai-plugin"
+    },
+    {
+     "title": "AI Coding Assistants",
+     "by": "Slint Docs",
+     "url": "https://docs.slint.dev/latest/docs/slint/guide/tooling/ai-coding-assistants/"
+    },
+    {
+     "title": "slint-ui/ai-plugins",
+     "by": "Slint · GitHub",
+     "url": "https://github.com/slint-ui/ai-plugins"
+    },
+    {
+     "title": "GoodBarber MCP v2: change your app’s design by conversation",
+     "by": "Dumè Siacci · GoodBarber Blog",
+     "url": "https://www.goodbarber.com/blog/goodbarber-mcp-v2-change-your-app-s-design-by-conversation-a1688/"
+    },
+    {
+     "title": "MCP Apps",
+     "by": "Model Context Protocol",
+     "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+    },
+    {
+     "title": "Build an MCP App",
+     "by": "Model Context Protocol",
+     "url": "https://modelcontextprotocol.io/extensions/apps/build"
+    },
+    {
+     "title": "User Control and Freedom (Usability Heuristic #3)",
+     "by": "Maria Rosala · Nielsen Norman Group",
+     "url": "https://www.nngroup.com/articles/user-control-and-freedom/"
+    },
+    {
+     "title": "10 Usability Heuristics for User Interface Design",
+     "by": "Jakob Nielsen · Nielsen Norman Group",
+     "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    }
+   ]
+  },
   {
    "slug": "magic-ui-alternatives",
    "url": "https://ui.incidental.site/blog/magic-ui-alternatives/",

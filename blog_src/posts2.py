@@ -4204,4 +4204,110 @@ dict(slug='magic-ui-alternatives', date='2026-11-30', cat='components', series=N
   ('BorderBeam (SwiftUI)','ismnoiet · GitHub','https://github.com/ismnoiet/border-beam-ios'),
 ]),
 
+dict(slug='chat-previews-real-code-undo-publish', date='2026-11-30', cat='workflow', series=None, featured=True, tags=['Slint','GoodBarber','MCP Apps','live preview','undo','design by conversation'],
+ t=T('Design changes now preview inside the chat: insist on real code, undoable steps and a draft you publish',
+     '设计修改开始直接在聊天里预览：坚持要真代码、可撤销的步骤和自己发布的草稿',
+     '設計修改開始直接在聊天裡預覽：堅持要真程式碼、可復原的步驟和自己發布的草稿',
+     'デザイン変更がチャットの中でプレビューできるようになった：本物のコード、取り消せるステップ、自分で公開する下書きを求めよう',
+     '디자인 변경을 이제 채팅 안에서 미리 본다: 진짜 코드, 되돌릴 수 있는 단계, 직접 게시하는 초안을 요구하자',
+     'Perubahan reka bentuk kini dipratonton dalam sembang: tuntut kod sebenar, langkah boleh dibuat asal dan draf yang anda terbitkan sendiri',
+     'Thay đổi thiết kế giờ được xem trước ngay trong khung chat: hãy đòi code thật, các bước hoàn tác được và bản nháp do bạn tự xuất bản',
+     'Les modifications de design se prévisualisent désormais dans le chat : exigez du vrai code, des étapes annulables et un brouillon que vous publiez vous-même',
+     'Los cambios de diseño ya se previsualizan dentro del chat: exige código real, pasos que se puedan deshacer y un borrador que publicas tú',
+     'Designänderungen erscheinen jetzt als Vorschau im Chat: Bestehen Sie auf echtem Code, rückgängig machbaren Schritten und einem Entwurf, den Sie selbst veröffentlichen'),
+ s=T('On 30 November two very different products shipped the same idea. The Slint AI Plugin opens a live, interactive preview of a real Slint UI inside ChatGPT, Claude and GitHub Copilot, reuses your components and ends in a pull request. GoodBarber’s MCP v2 lets Claude or ChatGPT change an app’s colours, fonts, layouts and menu, shows the real app in a panel next to the chat, records every change as a step you can undo and keeps design changes in draft until you press Publish. What a preview in the chat changes about design review, the four properties to insist on, two techniques worth stealing (ask for a tuning control, ask to see the PR), a checklist and a prompt.',
+     '11 月 30 日，两款完全不同的产品发布了同一个思路。Slint AI Plugin 在 ChatGPT、Claude 和 GitHub Copilot 的对话里打开一个真实 Slint 界面的实时可交互预览，复用你已有的组件，最后直接生成拉取请求。GoodBarber 的 MCP v2 让 Claude 或 ChatGPT 修改应用的颜色、字体、版式和菜单，在对话旁的面板里展示真实应用，把每次修改记成一个可撤销的步骤，并且设计修改在你点“发布”之前一直是草稿。本文讨论聊天内预览如何改变设计评审、应该坚持的四个属性、两个值得照搬的技巧（让它做一个调参控件、让它展示 PR 的效果），以及检查清单和提示词。',
+     '11 月 30 日，兩款完全不同的產品發布了同一個思路。Slint AI Plugin 在 ChatGPT、Claude 和 GitHub Copilot 的對話裡打開一個真實 Slint 介面的即時可互動預覽，重用你已有的元件，最後直接產生拉取請求。GoodBarber 的 MCP v2 讓 Claude 或 ChatGPT 修改應用程式的顏色、字型、版式和選單，在對話旁的面板裡展示真實應用程式，把每次修改記成一個可復原的步驟，並且設計修改在你按「發布」之前一直是草稿。本文討論聊天內預覽如何改變設計評審、應該堅持的四個屬性、兩個值得照搬的技巧（讓它做一個調參控制項、讓它展示 PR 的效果），以及檢查清單和提示詞。',
+     '11月30日、まったく異なる2つの製品が同じ発想を公開した。Slint AI PluginはChatGPT、Claude、GitHub Copilotの会話の中に本物のSlint UIのライブでインタラクティブなプレビューを開き、既存のコンポーネントを再利用し、最後はプルリクエストになる。GoodBarberのMCP v2ではClaudeやChatGPTがアプリの色、フォント、レイアウト、メニューを変更し、会話の横のパネルに本物のアプリを表示し、変更をすべて取り消せるステップとして記録し、デザイン変更は「公開」を押すまで下書きのままにする。チャット内プレビューがデザインレビューをどう変えるか、求めるべき4つの性質、真似したい2つの技法（調整用コントロールを作らせる、PRの見た目を見せてもらう）、チェックリストとプロンプトをまとめた。',
+     '11월 30일, 전혀 다른 두 제품이 같은 아이디어를 내놓았다. Slint AI Plugin은 ChatGPT, Claude, GitHub Copilot 대화 안에 실제 Slint UI의 실시간 인터랙티브 미리보기를 열고, 기존 컴포넌트를 재사용하며, 마지막에는 풀 리퀘스트로 끝난다. GoodBarber의 MCP v2는 Claude나 ChatGPT가 앱의 색, 글꼴, 레이아웃, 메뉴를 바꾸게 하고, 대화 옆 패널에 실제 앱을 보여 주며, 모든 변경을 되돌릴 수 있는 단계로 기록하고, 디자인 변경은 게시 버튼을 누르기 전까지 초안으로 둔다. 채팅 안 미리보기가 디자인 리뷰를 어떻게 바꾸는지, 요구해야 할 네 가지 속성, 따라 할 만한 두 가지 기법(조정용 컨트롤 만들게 하기, PR 결과 보여 달라고 하기), 체크리스트와 프롬프트를 정리했다.',
+     'Pada 30 November dua produk yang sangat berbeza melancarkan idea yang sama. Slint AI Plugin membuka pratonton langsung dan interaktif UI Slint sebenar dalam ChatGPT, Claude dan GitHub Copilot, menggunakan semula komponen anda dan berakhir dengan pull request. MCP v2 GoodBarber membolehkan Claude atau ChatGPT menukar warna, fon, susun atur dan menu aplikasi, menunjukkan aplikasi sebenar dalam panel di sebelah sembang, merekodkan setiap perubahan sebagai langkah yang boleh dibuat asal dan menyimpan perubahan reka bentuk sebagai draf sehingga anda menekan Terbitkan. Apa yang diubah oleh pratonton dalam sembang terhadap semakan reka bentuk, empat sifat yang perlu dituntut, dua teknik yang wajar ditiru, senarai semak dan prompt.',
+     'Ngày 30/11, hai sản phẩm rất khác nhau cùng ra mắt một ý tưởng. Slint AI Plugin mở bản xem trước trực tiếp, tương tác được của giao diện Slint thật ngay trong ChatGPT, Claude và GitHub Copilot, dùng lại component sẵn có và kết thúc bằng một pull request. MCP v2 của GoodBarber cho Claude hoặc ChatGPT đổi màu, phông chữ, bố cục và menu của ứng dụng, hiển thị ứng dụng thật trong bảng bên cạnh cuộc trò chuyện, ghi mỗi thay đổi thành một bước có thể hoàn tác và giữ thay đổi thiết kế ở dạng nháp cho đến khi bạn bấm Xuất bản. Bài viết bàn về việc xem trước trong chat thay đổi khâu duyệt thiết kế ra sao, bốn thuộc tính cần đòi hỏi, hai kỹ thuật nên học theo, checklist và prompt.',
+     'Le 30 novembre, deux produits très différents ont livré la même idée. Le Slint AI Plugin ouvre dans ChatGPT, Claude et GitHub Copilot un aperçu interactif et en direct d’une vraie interface Slint, réutilise vos composants et aboutit à une pull request. Le MCP v2 de GoodBarber permet à Claude ou ChatGPT de modifier les couleurs, polices, mises en page et le menu d’une app, affiche la vraie app dans un panneau à côté de la conversation, enregistre chaque modification comme une étape annulable et garde les changements de design en brouillon jusqu’à ce que vous publiiez. Ce que l’aperçu dans le chat change à la revue de design, les quatre propriétés à exiger, deux techniques à reprendre, une checklist et un prompt.',
+     'El 30 de noviembre dos productos muy distintos lanzaron la misma idea. Slint AI Plugin abre dentro de ChatGPT, Claude y GitHub Copilot una vista previa interactiva y en vivo de una interfaz Slint real, reutiliza tus componentes y termina en una pull request. El MCP v2 de GoodBarber permite que Claude o ChatGPT cambien los colores, fuentes, diseños de página y el menú de una app, muestra la app real en un panel junto a la conversación, registra cada cambio como un paso que se puede deshacer y mantiene los cambios de diseño en borrador hasta que pulsas Publicar. Qué cambia en la revisión de diseño, las cuatro propiedades que hay que exigir, dos técnicas para copiar, una checklist y un prompt.',
+     'Am 30. November haben zwei sehr unterschiedliche Produkte dieselbe Idee ausgeliefert. Das Slint AI Plugin öffnet in ChatGPT, Claude und GitHub Copilot eine interaktive Live-Vorschau einer echten Slint-Oberfläche, verwendet Ihre Komponenten wieder und endet in einem Pull Request. GoodBarbers MCP v2 lässt Claude oder ChatGPT Farben, Schriften, Layouts und Menü einer App ändern, zeigt die echte App in einem Panel neben dem Chat, speichert jede Änderung als rückgängig machbaren Schritt und hält Designänderungen im Entwurf, bis Sie veröffentlichen. Was die Vorschau im Chat an Design-Reviews ändert, vier Eigenschaften, auf denen Sie bestehen sollten, zwei Techniken zum Übernehmen, eine Checkliste und ein Prompt.'),
+ en="""<p>Two launches on 30 November came from opposite ends of the market and landed on the same idea. <strong>Slint</strong>, the Rust-based toolkit for native and embedded user interfaces, released the first version of its <strong>Slint AI Plugin</strong> for ChatGPT, Claude and GitHub Copilot. In supported chats, a prompt opens a live, interactive preview of a real Slint UI, where you can try the controls, switch between light and dark themes and pin feedback to the part you want changed. The plugin reads your whole project, reuses your components instead of inventing new ones, edits the existing files and can open a pull request when you are done. On the same day <strong>GoodBarber</strong>, a no-code app builder, opened version 2 of its MCP server: Claude or ChatGPT can now change an app’s colours, fonts, page layouts, logo, icons, texts and menu, and show the result in a panel next to the conversation.</p>
+<p>One is a developer toolkit that ends in a pull request; the other is a back office for people who never see code. Both decided that a design change asked for in words should be <em>seen and handled</em> in the same place it was asked for, not described back in a paragraph. That is a small product decision with a large effect on how design gets reviewed, and it is worth getting the details right before every tool you use starts doing it.</p>
+<h2>What both releases get right</h2>
+<p>Read the two announcements side by side and the same four properties keep showing up. They are the ones we would insist on from any tool that edits a design from a chat.</p>
+<ul><li><strong>It is the real thing, not a mockup.</strong> GoodBarber says it plainly: the preview is your app with the change applied, browsable at phone or tablet size. Slint’s preview is real Slint code rendered from your project, with your components. A preview that is only a lookalike invites approval of something that will not ship.</li>
+<li><strong>Every change is a step you can take back.</strong> GoodBarber records each change the assistant makes as a step that can be undone and redone, so “actually, put it back the way it was” costs one sentence. This is Nielsen’s third usability heuristic, user control and freedom, applied to the agent itself: people change their minds, and an easy way out is what makes them willing to explore.</li>
+<li><strong>Nothing goes live until a person publishes.</strong> GoodBarber’s design changes stay in draft until you press Publish in the back office, and the rare change that cannot be undone waits for an explicit confirmation. Slint’s equivalent is the pull request: the preview is where you look, the PR is where it becomes real.</li>
+<li><strong>The assistant asks before it guesses.</strong> GoodBarber’s example has the assistant ask which page was meant, and whether a change applies to one page or all of them, before touching anything. Scope is the question that turns a small fix into a site-wide regression.</li></ul>
+<p>Both also show restraint in what they expose. GoodBarber cut its server from 166 tools to 34, and an assistant now loads at most 25 that fit the app; on the company’s own test set of 268 requests, assistants succeeded as often with the short list as with the long one. Slint’s skill tells the assistant to take screenshots and check the rendering before calling the work done, and lets it inspect the running UI through its accessibility tree.</p>
+<h2>Our take: the preview is the review</h2>
+<p>For a year, “design by prompt” has meant typing a change, waiting, then opening a browser tab to find out what the agent actually did. The gap between the request and the evidence is where bad changes slip through: nobody re-checks the dark theme, the tablet width or the third page that shares the same header. Moving the preview into the chat closes that gap, but only if the preview is honest. A preview in a chat is still a small sandboxed window. It is not your users’ devices, it may not show every state, and the chat scroll-back is not a version history. So treat the in-chat preview as the first review, not the last one, and make the tool prove the four properties above every time.</p>
+<p>The deeper shift is who can review. When the change renders next to the request, a product manager, a marketer or a client can judge it without setting up a dev environment. That is good news for design quality only if “looks right in the panel” is followed by the same checks you would run on any change: states, sizes, themes, contrast, and the pages you did not look at.</p>
+<h2>Two techniques worth stealing</h2>
+<p><strong>Ask for a knob instead of guessing a number.</strong> The most useful line in Slint’s post is a story about their own upcoming visual editor. The team felt an element tree had too much padding and too few rows on screen. Instead of trading values back and forth between designer and developer, they used the plugin to add a temporary slider so the designer could dial in the spacing that felt right; Slint says this took under ten minutes instead of what could have been an hour. Subjective values such as spacing, radius, blur and the speed of a transition are exactly where prompt ping-pong wastes the most time. Ask the agent to build a throwaway control bound to the token, set the value by eye, then have the agent write the chosen value into your tokens and remove the control.</p>
+<p><strong>Ask to see the pull request, not read it.</strong> Slint suggests giving the plugin a link to a pull request that changes the UI and asking it to show what the PR does, and asking for several ideas rendered next to each other. Both work anywhere you have a live preview: a diff of styles is hard to judge, while the before and after on screen is not.</p>
+<h2>How to set this up in your own workflow</h2>
+<p>You do not need either product to work this way. The MCP Apps extension to the Model Context Protocol standardises the plumbing: a tool declares an interactive HTML view, and hosts such as Claude, Claude Desktop, VS Code GitHub Copilot, Microsoft 365 Copilot and Goose render it in a sandboxed iframe inside the conversation, with the view able to call tools back. If your agent cannot render in the chat, a preview URL per change works too; GoodBarber falls back to a link in clients without a display, such as Claude Code. What matters is the contract, not the panel: real components, one step per change, a draft that only a person publishes, and questions about scope before edits.</p>
+<h2>Checklist: design changes from a chat</h2>
+<ul><li>Is the preview rendered from your real code or app, with your components and real content, not a lookalike?</li>
+<li>Can you switch the preview between light and dark themes and between phone, tablet and desktop widths?</li>
+<li>Is every change recorded as a named step that can be undone and redone, separately from the chat scroll-back?</li>
+<li>Do design changes stay in a draft or a pull request until a person publishes or merges them?</li>
+<li>Does anything irreversible (deleting a page, renaming a route, sending to users) wait for an explicit confirmation?</li>
+<li>Does the agent ask whether a change applies to one page, one component or the whole system before it edits?</li>
+<li>For subjective values, did you set them with a temporary control and then commit them as tokens, with the control removed?</li>
+<li>Before publishing, did someone check the states, pages and sizes the preview did not show?</li></ul>
+<pre><code># Paste into your coding agent before design changes by chat
+For every visual change I ask for in this chat:
+1. Ask first if the scope is unclear: this component, this page, or
+   every page that uses it?
+2. Edit our existing components and tokens; do not create new ones
+   unless I agree.
+3. Show the result rendered from the real app (preview panel or URL),
+   in light and dark, at 390px and 1280px.
+4. Record each change as one small commit or step with a one-line
+   description, so I can say "undo the last one".
+5. Never publish, deploy or merge. Leave changes in a draft or PR.
+   Ask before anything that cannot be undone.
+6. If I am unsure about a value (spacing, radius, duration), add a
+   temporary slider bound to that token, let me set it, then write
+   the value into the tokens and remove the slider.</code></pre>
+<p>UI Hub related reading: <a href="../annotate-dont-describe-visual-prompts/">annotate, don’t describe</a>, <a href="../design-on-running-code-dessn-doop-code-canvas/">designing on running code</a>, <a href="../parallel-design-directions-drafts-stitch-rapid/">parallel design directions</a>, and <a href="../agents-restyle-apps-theme-contract/">a theme contract for agents that restyle apps</a>.</p>""",
+ zh="""<p>11 月 30 日的两次发布来自市场的两端，却落在了同一个思路上。<strong>Slint</strong> 是一个基于 Rust、面向原生和嵌入式界面的 UI 工具包，它发布了第一版 <strong>Slint AI Plugin</strong>，支持 ChatGPT、Claude 和 GitHub Copilot。在支持的聊天里，一句提示就能打开一个真实 Slint 界面的实时可交互预览：可以试用控件、在浅色和深色主题之间切换，并把反馈钉在想改的那一块上。插件会读取整个项目，复用你已有的组件而不是自己造新的，直接修改现有文件，完成后还能开拉取请求。同一天，无代码应用搭建平台 <strong>GoodBarber</strong> 开放了 MCP 服务器第 2 版：Claude 或 ChatGPT 现在可以修改应用的颜色、字体、页面版式、Logo、图标、文案和菜单，并在对话旁的面板里展示修改结果。</p>
+<p>一个是以拉取请求收尾的开发者工具包，另一个是给从不看代码的人用的后台。两者都认定：用文字提出的设计修改，应该在提出它的同一个地方<em>被看到、被处理</em>，而不是再用一段话描述回来。这是一个不大的产品决定，却会深刻影响设计评审的方式。在你用的每个工具都开始这么做之前，值得先把细节想清楚。</p>
+<h2>两次发布都做对了什么</h2>
+<p>把两篇公告放在一起读，会反复看到同样的四个属性。任何从聊天里修改设计的工具，我们都会坚持要求这四点。</p>
+<ul><li><strong>是真东西，不是效果图。</strong>GoodBarber 说得很直接：预览就是应用了修改的你的应用，可以按手机或平板尺寸浏览。Slint 的预览则是用你的项目和你的组件渲染出来的真实 Slint 代码。只是“长得像”的预览，会让人批准一个最终不会上线的东西。</li>
+<li><strong>每次修改都是一个可以收回的步骤。</strong>GoodBarber 把助手做的每次修改记成一个步骤，可以撤销也可以重做，所以“算了，改回原样”只需要一句话。这正是 Nielsen 第三条可用性原则“用户控制与自由”用在智能体身上：人会改主意，而容易退出，才让人愿意去尝试。</li>
+<li><strong>在有人发布之前，什么都不会上线。</strong>GoodBarber 的设计修改在你于后台点“发布”之前一直是草稿，少数无法撤销的修改要等明确确认后才会执行。Slint 对应的是拉取请求：预览是用来看的地方，PR 才是让修改成真的地方。</li>
+<li><strong>先问，再猜。</strong>GoodBarber 的示例里，助手在动手前会先问指的是哪个页面，以及修改只作用于这一页还是所有页面。范围，正是把一个小修改变成全站回归的那个问题。</li></ul>
+<p>两者在“暴露多少能力”上也都很克制。GoodBarber 把服务器的工具从 166 个精简到 34 个，助手现在最多只加载与该应用相符的 25 个；在公司自己的 268 个请求测试集上，用短列表和长列表的成功率一样。Slint 的 skill 要求助手在宣布完成前先截图检查渲染结果，并可以通过可访问性树查看正在运行的界面。</p>
+<h2>我们的看法：预览就是评审</h2>
+<p>过去一年，“用提示词做设计”意味着：输入修改、等待，然后打开一个浏览器标签页，才知道智能体到底做了什么。请求和证据之间的这段距离，正是坏修改溜进来的地方：没人再看一眼深色主题、平板宽度，或者共用同一个页头的第三个页面。把预览搬进聊天能缩短这段距离，但前提是预览要诚实。聊天里的预览终究只是一个小小的沙盒窗口，它不是用户的设备，未必展示所有状态，聊天记录也不是版本历史。所以把聊天内预览当作第一轮评审，而不是最后一轮，并且每一次都让工具证明上面那四个属性。</p>
+<p>更深层的变化在于谁能参与评审。当修改就渲染在请求旁边，产品经理、市场同事或客户不用搭开发环境也能判断它。这对设计质量是好消息，但前提是“面板里看起来没问题”之后，仍然要做任何修改都该做的检查：各种状态、尺寸、主题、对比度，以及你没有看到的那些页面。</p>
+<h2>两个值得照搬的技巧</h2>
+<p><strong>要一个旋钮，而不是猜一个数字。</strong>Slint 文章里最有用的一段，讲的是他们自己即将推出的可视化编辑器。团队觉得元素树的内边距太大、一屏显示的行太少。他们没有让设计师和开发者来回传数值，而是用插件加了一个临时滑块，让设计师自己调到“感觉对”的间距；Slint 说，原本可能要一小时的来回，变成了不到十分钟。间距、圆角、模糊、过渡速度这类主观数值，恰恰是提示词来回拉扯最浪费时间的地方。让智能体做一个绑定到 Token 的一次性控件，凭眼睛定下数值，再让它把选定的值写进 Token 并删掉控件。</p>
+<p><strong>让它把拉取请求演示出来，而不是读它。</strong>Slint 建议把一个修改界面的拉取请求链接交给插件，让它展示这个 PR 做了什么；也可以让它把几个想法并排渲染出来。只要有实时预览，这两招在哪里都能用：样式的 diff 很难判断，屏幕上的前后对比却一目了然。</p>
+<h2>怎样在自己的工作流里搭起来</h2>
+<p>不一定要用这两款产品才能这样工作。Model Context Protocol 的 MCP Apps 扩展把底层管道标准化了：工具声明一个可交互的 HTML 视图，Claude、Claude Desktop、VS Code GitHub Copilot、Microsoft 365 Copilot 和 Goose 等宿主会在对话里用沙盒 iframe 渲染它，视图还能反过来调用工具。如果你的智能体无法在聊天里渲染，每次修改给一个预览链接也行；GoodBarber 在 Claude Code 这类没有显示面板的客户端里，就是退回到给链接。关键在约定，而不在面板：真实组件、每次修改一个步骤、只有人才能发布的草稿，以及动手前先问清范围。</p>
+<h2>检查清单：从聊天里改设计</h2>
+<ul><li>预览是不是用你真实的代码或应用渲染的，用的是你的组件和真实内容，而不是一个长得像的版本？</li>
+<li>预览能否在浅色和深色主题之间切换，能否在手机、平板和桌面宽度之间切换？</li>
+<li>每次修改是否都被记成一个有名字、可撤销可重做的步骤，并且独立于聊天记录之外？</li>
+<li>设计修改是否一直留在草稿或拉取请求里，直到有人发布或合并？</li>
+<li>任何无法撤销的操作（删除页面、改路由、推送给用户）是否都要等明确确认？</li>
+<li>智能体在动手前，是否会问清修改只作用于一个页面、一个组件，还是整个系统？</li>
+<li>主观数值是否先用临时控件调好，再作为 Token 提交，并删掉了控件？</li>
+<li>发布前，是否有人检查过预览没有展示的状态、页面和尺寸？</li></ul>
+<pre><code># 在通过聊天改设计之前贴给你的编程智能体
+对我在这个对话里提出的每一个视觉修改：
+1. 范围不清楚时先问：只改这个组件、这一页，
+   还是所有用到它的页面？
+2. 修改我们现有的组件和 Token；除非我同意，不要新建。
+3. 用真实应用渲染出结果（预览面板或链接），
+   浅色和深色各一份，宽度 390px 和 1280px。
+4. 每次修改记成一个小提交或步骤，附一句说明，
+   这样我可以说“撤销上一步”。
+5. 永远不要发布、部署或合并。修改留在草稿或 PR 里。
+   任何无法撤销的操作先问我。
+6. 如果我对某个数值（间距、圆角、时长）拿不准，
+   加一个绑定到该 Token 的临时滑块让我调，
+   然后把数值写进 Token，并删掉滑块。</code></pre>
+<p>UI Hub 相关阅读：<a href="../annotate-dont-describe-visual-prompts/">标注，而不是描述</a>、<a href="../design-on-running-code-dessn-doop-code-canvas/">在运行中的代码上做设计</a>、<a href="../parallel-design-directions-drafts-stitch-rapid/">让并行的设计方向可以比较</a>，以及<a href="../agents-restyle-apps-theme-contract/">给改应用样式的智能体一份主题约定</a>。</p>""",
+ refs=[('Slint’s New AI Plugin','Slint Developers · Slint Blog','https://slint.dev/blog/slint-ai-plugin'),('AI Coding Assistants','Slint Docs','https://docs.slint.dev/latest/docs/slint/guide/tooling/ai-coding-assistants/'),('slint-ui/ai-plugins','Slint · GitHub','https://github.com/slint-ui/ai-plugins'),('GoodBarber MCP v2: change your app’s design by conversation','Dumè Siacci · GoodBarber Blog','https://www.goodbarber.com/blog/goodbarber-mcp-v2-change-your-app-s-design-by-conversation-a1688/'),('MCP Apps','Model Context Protocol','https://modelcontextprotocol.io/extensions/apps/overview'),('Build an MCP App','Model Context Protocol','https://modelcontextprotocol.io/extensions/apps/build'),('User Control and Freedom (Usability Heuristic #3)','Maria Rosala · Nielsen Norman Group','https://www.nngroup.com/articles/user-control-and-freedom/'),('10 Usability Heuristics for User Interface Design','Jakob Nielsen · Nielsen Norman Group','https://www.nngroup.com/articles/ten-usability-heuristics/')]),
+
 ]
