@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29",
- "count": 5243,
+ "generated": "2026-11-30",
+ "count": 5250,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -197831,6 +197831,211 @@
    ],
    "noteEn": "New GitHub UI repo: Self-hosted license keys and file delivery on Stripe. A drop-in, API-compatible replacement for Lemon Squeezy Digital Fulfillment, with one-click data import. Go + Next.js. (★166, MIT, GanymedeNil/Keypost)",
    "added": "2026-11-29"
+  },
+  {
+   "id": "gh-sergiobanhos-generate-icons",
+   "name": "generate-icons",
+   "url": "https://github.com/sergiobanhos/generate-icons",
+   "note": "GitHub 新晋 UI 仓库：Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).（GitHub ★212，MIT 许可，仓库 sergiobanhos/generate-icons）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "Vue",
+    "Svelte",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG). (★212, MIT, sergiobanhos/generate-icons)",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "aw-palmglow-dev",
+   "name": "palmglow",
+   "url": "https://palmglow.dev/",
+   "note": "awesome-shadcn-ui 收录：GTA VI-inspired shadcn/ui library with Miami dusk themes, 81 free MIT components and a paid Pro block collection.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: GTA VI-inspired shadcn/ui library with Miami dusk themes, 81 free MIT components and a paid Pro block collection.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "aw-keyframery-com",
+   "name": "keyframery",
+   "url": "https://keyframery.com",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry of animated React components built on Vercel's UI SDK, with spring motion in plain CSS, four switchable motion styles, theme presets and free landing page and admin dashbo",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of animated React components built on Vercel's UI SDK, with spring motion in plain CSS, four switchable motion styles, theme presets and free landing page and admin dashbo",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "aw-doodle-oreoui-com",
+   "name": "oreo-doodle-icons",
+   "url": "https://doodle.oreoui.com",
+   "note": "awesome-shadcn-ui 收录：200+ free, MIT-licensed hand-drawn React icons that draw themselves in and keep wiggling, installed icon by icon as source with the shadcn CLI; a paid Pro set adds more.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: 200+ free, MIT-licensed hand-drawn React icons that draw themselves in and keep wiggling, installed icon by icon as source with the shadcn CLI; a paid Pro set adds more.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "aw-reactmotionkit-com",
+   "name": "react-motionkit",
+   "url": "https://reactmotionkit.com/",
+   "note": "awesome-shadcn-ui 收录：Animated components, page sections and Next.js templates for shadcn/ui, installed with the shadcn CLI. Free tier plus paid plans.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Animated components, page sections and Next.js templates for shadcn/ui, installed with the shadcn CLI. Free tier plus paid plans.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "aw-kliv-dev",
+   "name": "kliv",
+   "url": "https://kliv.dev",
+   "note": "awesome-shadcn-ui 收录：AI web app builder that turns a chat description into a hosted React app, with the full shadcn/ui component set in the generated project as editable files; free plan plus paid plans.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "table"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: AI web app builder that turns a chat description into a hosted React app, with the full shadcn/ui component set in the generated project as editable files; free plan plus paid plans.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "aw-github-com-mohdfaizanahmed-arcline-lite",
+   "name": "arcline-lite",
+   "url": "https://github.com/mohdfaizanahmed/arcline-lite",
+   "note": "awesome-shadcn-ui 收录：Free MIT SaaS landing page template built on shadcn/ui and Next.js 16, with a hero product mockup, pricing toggle, FAQ and light and dark themes.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Free MIT SaaS landing page template built on shadcn/ui and Next.js 16, with a hero product mockup, pricing toggle, FAQ and light and dark themes.",
+   "added": "2026-11-30"
   }
  ],
  "guides": [
@@ -198033,5 +198238,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-29T21:26Z"
+ "updatedAt": "2026-11-30T08:13Z"
 }
