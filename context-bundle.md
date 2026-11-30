@@ -430,3 +430,4 @@ curl -s https://ui.incidental.site/api/resources.json | jq --arg d "$(date -u -d
 - Open image models now draw UI drafts. Use the picture as a reference, never as the layout — https://ui.incidental.site/kb/note/blog-ui-mockup-image-models-reference-not-layout.md
 - AI made the code fast but not the design decisions: speed up the decision, not the pixels — https://ui.incidental.site/kb/note/blog-ai-speed-up-design-decisions-not-pixels.md
 - Component libraries now ship interface sounds: treat them like motion, earned, quiet and off by default — https://ui.incidental.site/kb/note/blog-interface-sounds-off-by-default.md
+- Magic UI alternatives (and Aceternity alternatives) already in this Hub — https://ui.incidental.site/kb/note/blog-magic-ui-alternatives.md
