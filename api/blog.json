@@ -1,5 +1,5 @@
 {
- "count": 65,
+ "count": 66,
  "rss": "https://ui.incidental.site/blog/rss.xml",
  "categories": {
   "tools": "Tools",
@@ -18,6 +18,152 @@
   "weekly": "Series: Weekly roundup"
  },
  "posts": [
+  {
+   "slug": "magic-ui-alternatives",
+   "url": "https://ui.incidental.site/blog/magic-ui-alternatives/",
+   "date": "2026-11-30",
+   "category": "components",
+   "series": null,
+   "featured": true,
+   "tags": [
+    "Magic UI",
+    "Aceternity UI",
+    "React Bits",
+    "alternatives",
+    "motion"
+   ],
+   "title": {
+    "en": "Magic UI alternatives (and Aceternity alternatives) already in this Hub",
+    "zh": "Magic UI 替代方案（也覆盖 Aceternity 替代）：本站目录里已有的选择",
+    "zht": "Magic UI 替代方案（也涵蓋 Aceternity 替代）：本站目錄裡已有的選擇",
+    "ja": "この Hub に既にある Magic UI の代替（Aceternity の代替にも）",
+    "ko": "이 Hub에 이미 있는 Magic UI 대안(Aceternity 대안 포함)",
+    "ms": "Alternatif Magic UI (dan alternatif Aceternity) yang sudah ada dalam Hub ini",
+    "vi": "Các lựa chọn thay thế Magic UI (và Aceternity) đã có trong Hub này",
+    "fr": "Des alternatives à Magic UI (et à Aceternity) déjà présentes dans ce Hub",
+    "es": "Alternativas a Magic UI (y a Aceternity) que ya están en este Hub",
+    "de": "Magic-UI-Alternativen (und Aceternity-Alternativen), die in diesem Hub schon stehen"
+   },
+   "summary": {
+    "en": "Looking for Magic UI alternatives or Aceternity UI alternatives? Start with the motion component libraries this Hub already lists. Animata and Origin Kit are recorded as free. A comparison table using only catalogue fields as of 29 November 2026 — no invented licences, prices or star counts.",
+    "zh": "在找 Magic UI 或 Aceternity UI 的替代方案？先看本站已经收录的动效组件库。目录把 Animata 和 Origin Kit 记为免费。对照表只用 2026 年 11 月 29 日的目录字段，不编造许可证、价格或星标数。",
+    "zht": "在找 Magic UI 或 Aceternity UI 的替代方案？先看本站已經收錄的動效元件庫。目錄把 Animata 和 Origin Kit 記為免費。對照表只用 2026 年 11 月 29 日的目錄欄位，不編造授權、價格或星標數。",
+    "ja": "Magic UI や Aceternity UI の代替をお探しなら、この Hub が既に載せているモーションコンポーネント集からどうぞ。Animata と Origin Kit は無料と記録されています。2026年11月29日時点のカタログ欄だけの比較表で、ライセンス、価格、スター数は補っていません。",
+    "ko": "Magic UI 또는 Aceternity UI 대안을 찾나요? 이 Hub가 이미 수록한 모션 컴포넌트 라이브러리부터 보세요. Animata와 Origin Kit는 무료로 기록되어 있습니다. 2026년 11월 29일 카탈로그 필드만 쓰는 비교표이며, 라이선스, 가격, 스타 수는 지어내지 않습니다.",
+    "ms": "Mencari alternatif Magic UI atau Aceternity UI? Mulakan dengan pustaka komponen gerakan yang sudah tersenarai dalam Hub ini. Animata dan Origin Kit direkod sebagai percuma. Jadual perbandingan yang hanya menggunakan medan katalog setakat 29 November 2026 — tanpa cipta lesen, harga atau bilangan bintang.",
+    "vi": "Đang tìm lựa chọn thay thế Magic UI hoặc Aceternity UI? Hãy bắt đầu với các thư viện component chuyển động mà Hub này đã liệt kê. Animata và Origin Kit được ghi là miễn phí. Bảng so sánh chỉ dùng trường trong danh mục tính đến 29/11/2026 — không bịa giấy phép, giá hay số sao.",
+    "fr": "Vous cherchez des alternatives à Magic UI ou à Aceternity UI ? Commencez par les bibliothèques de composants motion déjà listées dans ce Hub. Animata et Origin Kit y sont enregistrées comme gratuites. Un tableau comparatif qui n’utilise que les champs du catalogue au 29 novembre 2026 — sans inventer licences, prix ni nombres d’étoiles.",
+    "es": "¿Busca alternativas a Magic UI o a Aceternity UI? Empiece por las bibliotecas de componentes de motion que este Hub ya lista. Animata y Origin Kit figuran como gratuitas. Una tabla comparativa que usa solo los campos del catálogo a 29 de noviembre de 2026, sin inventar licencias, precios ni estrellas.",
+    "de": "Suchen Sie Alternativen zu Magic UI oder Aceternity UI? Beginnen Sie mit den Motion-Komponentenbibliotheken, die dieser Hub bereits führt. Animata und Origin Kit sind als kostenlos erfasst. Eine Vergleichstabelle nur aus Katalogfeldern vom 29. November 2026 — ohne erfundene Lizenzen, Preise oder Sternzahlen."
+   },
+   "reading_minutes": {
+    "en": 3,
+    "zh": 5
+   },
+   "cover": "https://ui.incidental.site/blog/img/magic-ui-alternatives-cover.webp",
+   "references": [
+    {
+     "title": "Magic UI",
+     "by": "Magic UI",
+     "url": "https://magicui.design/"
+    },
+    {
+     "title": "Aceternity UI",
+     "by": "Aceternity UI",
+     "url": "https://ui.aceternity.com/"
+    },
+    {
+     "title": "React Bits",
+     "by": "React Bits",
+     "url": "https://reactbits.dev/"
+    },
+    {
+     "title": "Animata",
+     "by": "Animata",
+     "url": "https://animata.design/"
+    },
+    {
+     "title": "Origin Kit",
+     "by": "Origin Kit",
+     "url": "https://originkit.dev"
+    },
+    {
+     "title": "SmoothUI",
+     "by": "SmoothUI",
+     "url": "https://smoothui.dev/"
+    },
+    {
+     "title": "Animate UI",
+     "by": "Animate UI",
+     "url": "https://animate-ui.com/"
+    },
+    {
+     "title": "Motion Primitives",
+     "by": "Motion Primitives",
+     "url": "https://motion-primitives.com/"
+    },
+    {
+     "title": "Kokonut UI",
+     "by": "Kokonut UI",
+     "url": "https://kokonutui.com/"
+    },
+    {
+     "title": "Cult UI",
+     "by": "Cult UI",
+     "url": "https://www.cult-ui.com/"
+    },
+    {
+     "title": "Hover.dev",
+     "by": "Hover.dev",
+     "url": "https://www.hover.dev/"
+    },
+    {
+     "title": "Skiper UI",
+     "by": "Skiper UI",
+     "url": "https://skiper-ui.com/"
+    },
+    {
+     "title": "Vengeance UI",
+     "by": "Vengeance UI",
+     "url": "https://www.vengenceui.com/"
+    },
+    {
+     "title": "Lukacho UI",
+     "by": "Lukacho UI",
+     "url": "https://ui.lukacho.com/"
+    },
+    {
+     "title": "21st.dev",
+     "by": "21st.dev",
+     "url": "https://21st.dev/"
+    },
+    {
+     "title": "HeroUI",
+     "by": "HeroUI",
+     "url": "https://www.heroui.com/"
+    },
+    {
+     "title": "COSS UI",
+     "by": "COSS UI",
+     "url": "https://coss.com/ui"
+    },
+    {
+     "title": "Shadcnblocks",
+     "by": "Shadcnblocks",
+     "url": "https://www.shadcnblocks.com/"
+    },
+    {
+     "title": "Uiverse",
+     "by": "Uiverse",
+     "url": "https://uiverse.io/"
+    },
+    {
+     "title": "BorderBeam (SwiftUI)",
+     "by": "ismnoiet · GitHub",
+     "url": "https://github.com/ismnoiet/border-beam-ios"
+    }
+   ]
+  },
   {
    "slug": "interface-sounds-off-by-default",
    "url": "https://ui.incidental.site/blog/interface-sounds-off-by-default/",

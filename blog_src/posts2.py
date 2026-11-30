@@ -4075,4 +4075,133 @@ Add interface sound to this app only under these rules:
 <p>UI Hub 相关阅读：<a href="../motion-that-feels-right/">让动效感觉对</a>、<a href="../motion-pinch-press-gestures-with-fallbacks/">按压与捏合手势及其降级方案</a>、<a href="../accessibility-in-ai-generated-ui/">AI 生成界面的无障碍</a>，以及<a href="../best-animated-react-component-libraries-2026/">最好的 React 动效组件库</a>。</p>""",
  refs=[('What’s new in beUI (changelog, beUI v2)','beUI','https://beui.dev/changelog'),('Sound Kit: useSound and SoundProvider','beUI','https://beui.dev/sounds/sound-kit'),('beUI Sounds','beUI','https://beui.dev/sounds'),('“beUI v2 is live”','Saurabh (@saurra3h) · X','https://x.com/saurra3h/status/2125966859715448889'),('Applying sound to UI','Material Design (M2) · Google','https://m2.material.io/design/sound/applying-sound-to-ui.html'),('About sound','Material Design (M2) · Google','https://m2.material.io/design/sound/about-sound.html'),('Playing audio','Apple Human Interface Guidelines','https://developer.apple.com/design/human-interface-guidelines/playing-audio'),('Understanding SC 1.4.2: Audio Control','W3C WAI','https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html'),('Understanding SC 1.3.3: Sensory Characteristics','W3C WAI','https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html'),('Autoplay policy in Chrome','Chrome for Developers','https://developer.chrome.com/blog/autoplay'),('Web Audio API','MDN Web Docs','https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API'),('Announcing “use-sound”, a React Hook for Sound Effects','Josh W. Comeau','https://www.joshwcomeau.com/react/announcing-use-sound-react-hook/')]),
 
+
+dict(slug='magic-ui-alternatives', date='2026-11-30', cat='components', series=None, featured=True, tags=['Magic UI','Aceternity UI','React Bits','alternatives','motion'],
+ t=T('Magic UI alternatives (and Aceternity alternatives) already in this Hub',
+     'Magic UI 替代方案（也覆盖 Aceternity 替代）：本站目录里已有的选择',
+     'Magic UI 替代方案（也涵蓋 Aceternity 替代）：本站目錄裡已有的選擇',
+     'この Hub に既にある Magic UI の代替（Aceternity の代替にも）',
+     '이 Hub에 이미 있는 Magic UI 대안(Aceternity 대안 포함)',
+     'Alternatif Magic UI (dan alternatif Aceternity) yang sudah ada dalam Hub ini',
+     'Các lựa chọn thay thế Magic UI (và Aceternity) đã có trong Hub này',
+     'Des alternatives à Magic UI (et à Aceternity) déjà présentes dans ce Hub',
+     'Alternativas a Magic UI (y a Aceternity) que ya están en este Hub',
+     'Magic-UI-Alternativen (und Aceternity-Alternativen), die in diesem Hub schon stehen'),
+ s=T('Looking for Magic UI alternatives or Aceternity UI alternatives? Start with the motion component libraries this Hub already lists. Animata and Origin Kit are recorded as free. A comparison table using only catalogue fields as of 29 November 2026 — no invented licences, prices or star counts.',
+     '在找 Magic UI 或 Aceternity UI 的替代方案？先看本站已经收录的动效组件库。目录把 Animata 和 Origin Kit 记为免费。对照表只用 2026 年 11 月 29 日的目录字段，不编造许可证、价格或星标数。',
+     '在找 Magic UI 或 Aceternity UI 的替代方案？先看本站已經收錄的動效元件庫。目錄把 Animata 和 Origin Kit 記為免費。對照表只用 2026 年 11 月 29 日的目錄欄位，不編造授權、價格或星標數。',
+     'Magic UI や Aceternity UI の代替をお探しなら、この Hub が既に載せているモーションコンポーネント集からどうぞ。Animata と Origin Kit は無料と記録されています。2026年11月29日時点のカタログ欄だけの比較表で、ライセンス、価格、スター数は補っていません。',
+     'Magic UI 또는 Aceternity UI 대안을 찾나요? 이 Hub가 이미 수록한 모션 컴포넌트 라이브러리부터 보세요. Animata와 Origin Kit는 무료로 기록되어 있습니다. 2026년 11월 29일 카탈로그 필드만 쓰는 비교표이며, 라이선스, 가격, 스타 수는 지어내지 않습니다.',
+     'Mencari alternatif Magic UI atau Aceternity UI? Mulakan dengan pustaka komponen gerakan yang sudah tersenarai dalam Hub ini. Animata dan Origin Kit direkod sebagai percuma. Jadual perbandingan yang hanya menggunakan medan katalog setakat 29 November 2026 — tanpa cipta lesen, harga atau bilangan bintang.',
+     'Đang tìm lựa chọn thay thế Magic UI hoặc Aceternity UI? Hãy bắt đầu với các thư viện component chuyển động mà Hub này đã liệt kê. Animata và Origin Kit được ghi là miễn phí. Bảng so sánh chỉ dùng trường trong danh mục tính đến 29/11/2026 — không bịa giấy phép, giá hay số sao.',
+     'Vous cherchez des alternatives à Magic UI ou à Aceternity UI ? Commencez par les bibliothèques de composants motion déjà listées dans ce Hub. Animata et Origin Kit y sont enregistrées comme gratuites. Un tableau comparatif qui n’utilise que les champs du catalogue au 29 novembre 2026 — sans inventer licences, prix ni nombres d’étoiles.',
+     '¿Busca alternativas a Magic UI o a Aceternity UI? Empiece por las bibliotecas de componentes de motion que este Hub ya lista. Animata y Origin Kit figuran como gratuitas. Una tabla comparativa que usa solo los campos del catálogo a 29 de noviembre de 2026, sin inventar licencias, precios ni estrellas.',
+     'Suchen Sie Alternativen zu Magic UI oder Aceternity UI? Beginnen Sie mit den Motion-Komponentenbibliotheken, die dieser Hub bereits führt. Animata und Origin Kit sind als kostenlos erfasst. Eine Vergleichstabelle nur aus Katalogfeldern vom 29. November 2026 — ohne erfundene Lizenzen, Preise oder Sternzahlen.'),
+ en="""<p>If you are looking for Magic UI alternatives — or Aceternity UI alternatives — start with the other motion component libraries this Hub already lists in its motion and general-purpose components section. Among those entries, the catalogue records two as free: <a href="https://animata.design/">Animata</a> (“hundreds of free motion components”) and <a href="https://originkit.dev">Origin Kit</a> (“free motion component library”). Several other libraries sit in the same section with the same component-library type, including <a href="https://reactbits.dev/">React Bits</a>, <a href="https://smoothui.dev/">SmoothUI</a>, <a href="https://animate-ui.com/">Animate UI</a>, <a href="https://motion-primitives.com/">Motion Primitives</a>, <a href="https://kokonutui.com/">Kokonut UI</a>, <a href="https://www.cult-ui.com/">Cult UI</a>, <a href="https://www.hover.dev/">Hover.dev</a>, <a href="https://skiper-ui.com/">Skiper UI</a>, <a href="https://www.vengenceui.com/">Vengeance UI</a> and <a href="https://ui.lukacho.com/">Lukacho UI</a>. For those, and for Magic UI and Aceternity UI themselves, the Hub currently records pricing as unknown, so this page does not invent a licence, a price or a star count.</p>
+<p>Every row below uses only fields already present in the Hub catalogue (name, URL, type, pricing, visual tags, and the Hub note) from the snapshot generated on 29 November 2026. Empty notes stay empty. “Not recorded” means the catalogue field is <code>unknown</code>, not that the vendor has no price.</p>
+<h2>Comparison (Hub catalogue, 29 November 2026)</h2>
+<table>
+<thead>
+<tr><th>Library</th><th>Pricing in the Hub</th><th>Hub note</th><th>Visual tags</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://magicui.design/">Magic UI</a></td><td>Not recorded</td><td></td><td>dark-tech, gradient, motion</td></tr>
+<tr><td><a href="https://ui.aceternity.com/">Aceternity UI</a></td><td>Not recorded</td><td></td><td>dark-tech, gradient, 3d, motion</td></tr>
+<tr><td><a href="https://reactbits.dev/">React Bits</a></td><td>Not recorded</td><td></td><td>dark-tech, motion, 3d</td></tr>
+<tr><td><a href="https://animata.design/">Animata</a></td><td>Free</td><td>Hundreds of free motion components</td><td>playful, motion</td></tr>
+<tr><td><a href="https://originkit.dev">Origin Kit</a></td><td>Free</td><td>Free motion component library</td><td>minimal, motion</td></tr>
+<tr><td><a href="https://smoothui.dev/">SmoothUI</a></td><td>Not recorded</td><td>Smooth motion components</td><td>minimal, motion</td></tr>
+<tr><td><a href="https://animate-ui.com/">Animate UI</a></td><td>Not recorded</td><td></td><td>minimal, motion</td></tr>
+<tr><td><a href="https://motion-primitives.com/">Motion Primitives</a></td><td>Not recorded</td><td></td><td>minimal, motion</td></tr>
+<tr><td><a href="https://kokonutui.com/">Kokonut UI</a></td><td>Not recorded</td><td></td><td>minimal, motion</td></tr>
+<tr><td><a href="https://www.cult-ui.com/">Cult UI</a></td><td>Not recorded</td><td></td><td>dark-tech, skeuomorphic, motion</td></tr>
+<tr><td><a href="https://www.hover.dev/">Hover.dev</a></td><td>Not recorded</td><td>Ready-made components and templates with an interactive feel</td><td>dark-tech, motion</td></tr>
+<tr><td><a href="https://skiper-ui.com/">Skiper UI</a></td><td>Not recorded</td><td>Uncommon shadcn components</td><td>dark-tech, motion</td></tr>
+<tr><td><a href="https://www.vengenceui.com/">Vengeance UI</a></td><td>Not recorded</td><td>Motion components for landing pages</td><td>dark-tech, motion</td></tr>
+<tr><td><a href="https://ui.lukacho.com/">Lukacho UI</a></td><td>Not recorded</td><td>Motion components and charts</td><td>dark-tech, motion</td></tr>
+</tbody>
+</table>
+<h2>How to read this table</h2>
+<ul>
+<li><strong>Type is the same for every row.</strong> The Hub files each of these as a <code>component</code> with the <code>component-library</code> resource type, in the motion and general-purpose components section.</li>
+<li><strong>Free is a catalogue field, not a full licence.</strong> Animata and Origin Kit are the two motion rows whose <code>pricing</code> value is <code>free</code>. The notes do not add licence names. Check the project itself before you ship.</li>
+<li><strong>Visual tags are style labels, not scores.</strong> They come from the Hub <code>vs</code> field (for example <code>dark-tech</code>, <code>gradient</code>, <code>minimal</code>, <code>playful</code>, <code>skeuomorphic</code>, <code>3d</code>, <code>motion</code>). Magic UI and Aceternity UI both carry dark-tech, gradient and motion; Aceternity UI also carries 3d, as does React Bits.</li>
+<li><strong>An empty note is intentional.</strong> Magic UI, Aceternity UI, React Bits, Animate UI, Motion Primitives, Kokonut UI and Cult UI have no note in the catalogue, so this page does not fill one in.</li>
+</ul>
+<h2>Other component libraries in the same Hub section</h2>
+<p>The same section also lists component libraries that are not tagged as motion in the same way, or that are not a like-for-like Magic UI substitute. They are included here only because they sit in that section; the descriptions are the Hub notes, unexpanded.</p>
+<ul>
+<li><a href="https://21st.dev/">21st.dev</a> — community component marketplace. Pricing not recorded. Visual tags: minimal, dark-tech.</li>
+<li><a href="https://www.heroui.com/">HeroUI</a> — vivid colors and rich themes (recommended by @vikingmute). Pricing not recorded. Visual tags: soft, playful.</li>
+<li><a href="https://coss.com/ui">COSS UI</a> — built on Base UI: clean, considered, ships with Skills and is AI-friendly (@vikingmute's top pick; a drop-in alternative to shadcn's default look). Pricing not recorded. Tagged shadcn. Visual tags: minimal.</li>
+<li><a href="https://www.shadcnblocks.com/">Shadcnblocks</a> — ready-made page blocks. Pricing not recorded. Tagged shadcn. Visual tags: minimal.</li>
+<li><a href="https://uiverse.io/">Uiverse</a> — small open-source components. Recorded as free. Visual tags: playful, neumorphism, skeuomorphic.</li>
+<li><a href="https://github.com/ismnoiet/border-beam-ios">BorderBeam (SwiftUI)</a> — a MIT-licensed SwiftUI BorderBeam component: a Metal-shader glow that runs around the border of text fields and other views, with custom colors, shapes and reduced-motion support. Recorded as free. This is a SwiftUI / iOS component, not a web or React stand-in for Magic UI.</li>
+</ul>
+<p>Related reading on this site: <a href="../magic-ui-vs-aceternity-vs-react-bits/">Magic UI vs Aceternity vs React Bits</a>, and <a href="../best-animated-react-component-libraries-2026/">best animated React component libraries, 2026</a>. Those pages are separate articles. The table on this page stays inside the catalogue fields above.</p>""",
+ zh="""<p>如果你在找 Magic UI 的替代方案，或 Aceternity UI 的替代方案，先看本站「动效与通用组件」分组里已经收录的其他动效组件库。在这些条目中，目录把两个记为免费：<a href="https://animata.design/">Animata</a>（「数百个免费动效组件」）和 <a href="https://originkit.dev">Origin Kit</a>（「免费动效组件库」）。同一分组、同一组件库类型里还有 <a href="https://reactbits.dev/">React Bits</a>、<a href="https://smoothui.dev/">SmoothUI</a>、<a href="https://animate-ui.com/">Animate UI</a>、<a href="https://motion-primitives.com/">Motion Primitives</a>、<a href="https://kokonutui.com/">Kokonut UI</a>、<a href="https://www.cult-ui.com/">Cult UI</a>、<a href="https://www.hover.dev/">Hover.dev</a>、<a href="https://skiper-ui.com/">Skiper UI</a>、<a href="https://www.vengenceui.com/">Vengeance UI</a> 和 <a href="https://ui.lukacho.com/">Lukacho UI</a>。这些条目，以及 Magic UI 和 Aceternity UI 本身，目录里的定价目前都是 unknown，所以本页不编造许可证、价格或星标数。</p>
+<p>下面每一行只用 Hub 目录里已有的字段（名称、链接、类型、定价、视觉标签和目录说明），快照生成于 2026 年 11 月 29 日。目录里没有说明的，本页也留空。「未收录」表示该字段在目录里是 <code>unknown</code>，并不表示厂商没有定价。</p>
+<h2>对照表（Hub 目录，2026 年 11 月 29 日）</h2>
+<table>
+<thead>
+<tr><th>库</th><th>目录中的定价</th><th>目录说明</th><th>视觉标签</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://magicui.design/">Magic UI</a></td><td>未收录</td><td></td><td>dark-tech, gradient, motion</td></tr>
+<tr><td><a href="https://ui.aceternity.com/">Aceternity UI</a></td><td>未收录</td><td></td><td>dark-tech, gradient, 3d, motion</td></tr>
+<tr><td><a href="https://reactbits.dev/">React Bits</a></td><td>未收录</td><td></td><td>dark-tech, motion, 3d</td></tr>
+<tr><td><a href="https://animata.design/">Animata</a></td><td>免费</td><td>数百个免费动效组件</td><td>playful, motion</td></tr>
+<tr><td><a href="https://originkit.dev">Origin Kit</a></td><td>免费</td><td>免费动效组件库</td><td>minimal, motion</td></tr>
+<tr><td><a href="https://smoothui.dev/">SmoothUI</a></td><td>未收录</td><td>顺滑动效组件</td><td>minimal, motion</td></tr>
+<tr><td><a href="https://animate-ui.com/">Animate UI</a></td><td>未收录</td><td></td><td>minimal, motion</td></tr>
+<tr><td><a href="https://motion-primitives.com/">Motion Primitives</a></td><td>未收录</td><td></td><td>minimal, motion</td></tr>
+<tr><td><a href="https://kokonutui.com/">Kokonut UI</a></td><td>未收录</td><td></td><td>minimal, motion</td></tr>
+<tr><td><a href="https://www.cult-ui.com/">Cult UI</a></td><td>未收录</td><td></td><td>dark-tech, skeuomorphic, motion</td></tr>
+<tr><td><a href="https://www.hover.dev/">Hover.dev</a></td><td>未收录</td><td>偏交互感的现成组件和模板</td><td>dark-tech, motion</td></tr>
+<tr><td><a href="https://skiper-ui.com/">Skiper UI</a></td><td>未收录</td><td>少见的 shadcn 组件</td><td>dark-tech, motion</td></tr>
+<tr><td><a href="https://www.vengenceui.com/">Vengeance UI</a></td><td>未收录</td><td>落地页动效组件</td><td>dark-tech, motion</td></tr>
+<tr><td><a href="https://ui.lukacho.com/">Lukacho UI</a></td><td>未收录</td><td>动效组件和图表</td><td>dark-tech, motion</td></tr>
+</tbody>
+</table>
+<h2>怎么读这张表</h2>
+<ul>
+<li><strong>每一行的类型相同。</strong> 目录把这些条目都标成 <code>component</code>，资源类型为 <code>component-library</code>，放在「动效与通用组件」分组。</li>
+<li><strong>「免费」只是目录字段，不是完整许可证。</strong> Animata 和 Origin Kit 是动效对照里 <code>pricing</code> 为 <code>free</code> 的两行。说明里没有补充许可证名称。上线前请直接查看项目本身。</li>
+<li><strong>视觉标签是风格标记，不是评分。</strong> 它们来自目录的 <code>vs</code> 字段（例如 <code>dark-tech</code>、<code>gradient</code>、<code>minimal</code>、<code>playful</code>、<code>skeuomorphic</code>、<code>3d</code>、<code>motion</code>）。Magic UI 和 Aceternity UI 都带 dark-tech、gradient、motion；Aceternity UI 还带 3d，React Bits 也是。</li>
+<li><strong>说明为空是有意的。</strong> Magic UI、Aceternity UI、React Bits、Animate UI、Motion Primitives、Kokonut UI 和 Cult UI 在目录里没有说明，本页也不补写。</li>
+</ul>
+<h2>同一分组里的其他组件库</h2>
+<p>同一分组还收录了一些组件库，它们的动效标签不像上面那么齐，或并不能直接替代 Magic UI。列在这里只因为它们同属该分组；描述沿用目录说明，不加发挥。</p>
+<ul>
+<li><a href="https://21st.dev/">21st.dev</a> — 社区组件市场。定价未收录。视觉标签：minimal, dark-tech。</li>
+<li><a href="https://www.heroui.com/">HeroUI</a> — 色彩鲜艳、主题丰富（@vikingmute 推荐）。定价未收录。视觉标签：soft, playful。</li>
+<li><a href="https://coss.com/ui">COSS UI</a> — 基于 Base UI，简洁考究、带 Skills、对 AI 友好（@vikingmute 最推荐，可替代 shadcn 默认样式）。定价未收录。标签含 shadcn。视觉标签：minimal。</li>
+<li><a href="https://www.shadcnblocks.com/">Shadcnblocks</a> — 现成页面区块。定价未收录。标签含 shadcn。视觉标签：minimal。</li>
+<li><a href="https://uiverse.io/">Uiverse</a> — 开源小组件。目录记为免费。视觉标签：playful, neumorphism, skeuomorphic。</li>
+<li><a href="https://github.com/ismnoiet/border-beam-ios">BorderBeam (SwiftUI)</a> — SwiftUI 的 BorderBeam 组件（MIT）：用 Metal 着色器在输入框等控件边框上跑一圈光带，支持自定义颜色、形状和减弱动效。目录记为免费。这是 SwiftUI / iOS 组件，不能当作 Magic UI 的 Web 或 React 替代。</li>
+</ul>
+<p>本站相关阅读：<a href="../magic-ui-vs-aceternity-vs-react-bits/">Magic UI、Aceternity、React Bits 怎么选</a>，以及 <a href="../best-animated-react-component-libraries-2026/">2026 年值得看的 React 动效组件库</a>。那是另外的文章。本页的对照表只使用上面这些目录字段。</p>""",
+ refs=[
+  ('Magic UI','Magic UI','https://magicui.design/'),
+  ('Aceternity UI','Aceternity UI','https://ui.aceternity.com/'),
+  ('React Bits','React Bits','https://reactbits.dev/'),
+  ('Animata','Animata','https://animata.design/'),
+  ('Origin Kit','Origin Kit','https://originkit.dev'),
+  ('SmoothUI','SmoothUI','https://smoothui.dev/'),
+  ('Animate UI','Animate UI','https://animate-ui.com/'),
+  ('Motion Primitives','Motion Primitives','https://motion-primitives.com/'),
+  ('Kokonut UI','Kokonut UI','https://kokonutui.com/'),
+  ('Cult UI','Cult UI','https://www.cult-ui.com/'),
+  ('Hover.dev','Hover.dev','https://www.hover.dev/'),
+  ('Skiper UI','Skiper UI','https://skiper-ui.com/'),
+  ('Vengeance UI','Vengeance UI','https://www.vengenceui.com/'),
+  ('Lukacho UI','Lukacho UI','https://ui.lukacho.com/'),
+  ('21st.dev','21st.dev','https://21st.dev/'),
+  ('HeroUI','HeroUI','https://www.heroui.com/'),
+  ('COSS UI','COSS UI','https://coss.com/ui'),
+  ('Shadcnblocks','Shadcnblocks','https://www.shadcnblocks.com/'),
+  ('Uiverse','Uiverse','https://uiverse.io/'),
+  ('BorderBeam (SwiftUI)','ismnoiet · GitHub','https://github.com/ismnoiet/border-beam-ios'),
+]),
+
 ]

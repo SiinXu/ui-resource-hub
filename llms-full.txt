@@ -85,6 +85,7 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [Open image models now draw UI drafts. Use the picture as a reference, never as the layout](https://ui.incidental.site/blog/ui-mockup-image-models-reference-not-layout/): Ant Group’s inclusionAI open-sourced Ming-Image-0.2-Design this week, an MIT-licensed 6B image model aimed at UI drafts, hero images and posters, which the team says now leads open-weight models on a public text-to-image leaderboard. A picture of a screen is a tempting handoff and a bad one: the copy is invented, the text is pixels and nothing has states. The companion Ling UI Design skill shows the discipline that makes it useful: the brief owns copy and behaviour, the image only guides appearance, layers become assets rather than layout, and every build is rendered and compared. What to copy, where image models help in UI work and where they do not, a checklist and a prompt.
 - [AI made the code fast but not the design decisions: speed up the decision, not the pixels](https://ui.incidental.site/blog/ai-speed-up-design-decisions-not-pixels/): On 26 November Tailwind CSS creator Adam Wathan wrote that he still spends as long on every design decision as he did in 2021, and the post drew about 2,000 likes and 360 replies in two days. His examples were not pixel problems: what to show, dialog or page, save instantly or confirm, how to mark unsaved batch edits. AI cannot make those calls for you, but it can shorten the three slow parts of every decision: gathering evidence, making the options concrete and remembering what was decided. How to sort decisions by how hard they are to undo, his four questions worked through, a checklist and a prompt.
 - [Component libraries now ship interface sounds: treat them like motion, earned, quiet and off by default](https://ui.incidental.site/blog/interface-sounds-off-by-default/): The open-source React library beUI shipped its v2 release this weekend with 48 interface sounds synthesised live in Web Audio, a sound prop on buttons, menus, selects and sliders that is off by default, and one provider for app-wide volume and mute. When a copy-paste library makes sound a one-line prop, coding agents will start adding it too. Sound can make a control feel physical, or it can clash with a screen reader and annoy everyone in an open office. What Material, Apple and WCAG already say, our rules for which events earn a sound, a checklist and a prompt for your agent.
+- [Magic UI alternatives (and Aceternity alternatives) already in this Hub](https://ui.incidental.site/blog/magic-ui-alternatives/): Looking for Magic UI alternatives or Aceternity UI alternatives? Start with the motion component libraries this Hub already lists. Animata and Origin Kit are recorded as free. A comparison table using only catalogue fields as of 29 November 2026 — no invented licences, prices or star counts.
 
 ## Top component libraries
 - [Radix Primitives](https://www.radix-ui.com/primitives): Unstyled, accessible React primitives (dialogs, dropdowns, selects, tabs, tooltips) and the foundation of shadcn/ui
@@ -3303,6 +3304,73 @@ References:
 - Autoplay policy in Chrome — Chrome for Developers: https://developer.chrome.com/blog/autoplay
 - Web Audio API — MDN Web Docs: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
 - Announcing “use-sound”, a React Hook for Sound Effects — Josh W. Comeau: https://www.joshwcomeau.com/react/announcing-use-sound-react-hook/
+
+## Magic UI alternatives (and Aceternity alternatives) already in this Hub
+
+If you are looking for Magic UI alternatives — or Aceternity UI alternatives — start with the other motion component libraries this Hub already lists in its motion and general-purpose components section. Among those entries, the catalogue records two as free: Animata (“hundreds of free motion components”) and Origin Kit (“free motion component library”). Several other libraries sit in the same section with the same component-library type, including React Bits, SmoothUI, Animate UI, Motion Primitives, Kokonut UI, Cult UI, Hover.dev, Skiper UI, Vengeance UI and Lukacho UI. For those, and for Magic UI and Aceternity UI themselves, the Hub currently records pricing as unknown, so this page does not invent a licence, a price or a star count.
+Every row below uses only fields already present in the Hub catalogue (name, URL, type, pricing, visual tags, and the Hub note) from the snapshot generated on 29 November 2026. Empty notes stay empty. “Not recorded” means the catalogue field is unknown, not that the vendor has no price.
+Comparison (Hub catalogue, 29 November 2026)
+
+
+LibraryPricing in the HubHub noteVisual tags
+
+
+Magic UINot recordeddark-tech, gradient, motion
+Aceternity UINot recordeddark-tech, gradient, 3d, motion
+React BitsNot recordeddark-tech, motion, 3d
+AnimataFreeHundreds of free motion componentsplayful, motion
+Origin KitFreeFree motion component libraryminimal, motion
+SmoothUINot recordedSmooth motion componentsminimal, motion
+Animate UINot recordedminimal, motion
+Motion PrimitivesNot recordedminimal, motion
+Kokonut UINot recordedminimal, motion
+Cult UINot recordeddark-tech, skeuomorphic, motion
+Hover.devNot recordedReady-made components and templates with an interactive feeldark-tech, motion
+Skiper UINot recordedUncommon shadcn componentsdark-tech, motion
+Vengeance UINot recordedMotion components for landing pagesdark-tech, motion
+Lukacho UINot recordedMotion components and chartsdark-tech, motion
+
+
+How to read this table
+
+Type is the same for every row. The Hub files each of these as a component with the component-library resource type, in the motion and general-purpose components section.
+Free is a catalogue field, not a full licence. Animata and Origin Kit are the two motion rows whose pricing value is free. The notes do not add licence names. Check the project itself before you ship.
+Visual tags are style labels, not scores. They come from the Hub vs field (for example dark-tech, gradient, minimal, playful, skeuomorphic, 3d, motion). Magic UI and Aceternity UI both carry dark-tech, gradient and motion; Aceternity UI also carries 3d, as does React Bits.
+An empty note is intentional. Magic UI, Aceternity UI, React Bits, Animate UI, Motion Primitives, Kokonut UI and Cult UI have no note in the catalogue, so this page does not fill one in.
+
+Other component libraries in the same Hub section
+The same section also lists component libraries that are not tagged as motion in the same way, or that are not a like-for-like Magic UI substitute. They are included here only because they sit in that section; the descriptions are the Hub notes, unexpanded.
+
+21st.dev — community component marketplace. Pricing not recorded. Visual tags: minimal, dark-tech.
+HeroUI — vivid colors and rich themes (recommended by @vikingmute). Pricing not recorded. Visual tags: soft, playful.
+COSS UI — built on Base UI: clean, considered, ships with Skills and is AI-friendly (@vikingmute's top pick; a drop-in alternative to shadcn's default look). Pricing not recorded. Tagged shadcn. Visual tags: minimal.
+Shadcnblocks — ready-made page blocks. Pricing not recorded. Tagged shadcn. Visual tags: minimal.
+Uiverse — small open-source components. Recorded as free. Visual tags: playful, neumorphism, skeuomorphic.
+BorderBeam (SwiftUI) — a MIT-licensed SwiftUI BorderBeam component: a Metal-shader glow that runs around the border of text fields and other views, with custom colors, shapes and reduced-motion support. Recorded as free. This is a SwiftUI / iOS component, not a web or React stand-in for Magic UI.
+
+Related reading on this site: Magic UI vs Aceternity vs React Bits, and best animated React component libraries, 2026. Those pages are separate articles. The table on this page stays inside the catalogue fields above.
+
+References:
+- Magic UI — Magic UI: https://magicui.design/
+- Aceternity UI — Aceternity UI: https://ui.aceternity.com/
+- React Bits — React Bits: https://reactbits.dev/
+- Animata — Animata: https://animata.design/
+- Origin Kit — Origin Kit: https://originkit.dev
+- SmoothUI — SmoothUI: https://smoothui.dev/
+- Animate UI — Animate UI: https://animate-ui.com/
+- Motion Primitives — Motion Primitives: https://motion-primitives.com/
+- Kokonut UI — Kokonut UI: https://kokonutui.com/
+- Cult UI — Cult UI: https://www.cult-ui.com/
+- Hover.dev — Hover.dev: https://www.hover.dev/
+- Skiper UI — Skiper UI: https://skiper-ui.com/
+- Vengeance UI — Vengeance UI: https://www.vengenceui.com/
+- Lukacho UI — Lukacho UI: https://ui.lukacho.com/
+- 21st.dev — 21st.dev: https://21st.dev/
+- HeroUI — HeroUI: https://www.heroui.com/
+- COSS UI — COSS UI: https://coss.com/ui
+- Shadcnblocks — Shadcnblocks: https://www.shadcnblocks.com/
+- Uiverse — Uiverse: https://uiverse.io/
+- BorderBeam (SwiftUI) — ismnoiet · GitHub: https://github.com/ismnoiet/border-beam-ios
 
 # All resources (name | type | url | note)
 
