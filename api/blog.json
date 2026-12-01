@@ -1,5 +1,5 @@
 {
- "count": 67,
+ "count": 68,
  "rss": "https://ui.incidental.site/blog/rss.xml",
  "categories": {
   "tools": "Tools",
@@ -18,6 +18,98 @@
   "weekly": "Series: Weekly roundup"
  },
  "posts": [
+  {
+   "slug": "site-builders-let-coding-agents-in-snapshot-vs-session",
+   "url": "https://ui.incidental.site/blog/site-builders-let-coding-agents-in-snapshot-vs-session/",
+   "date": "2026-12-01",
+   "category": "workflow",
+   "series": null,
+   "featured": true,
+   "tags": [
+    "Wix Studio Two",
+    "Studio.Drop",
+    "MCP",
+    "export and import",
+    "permissions",
+    "site builders"
+   ],
+   "title": {
+    "en": "Site builders now let your coding agent in: snapshot round-trip or live session",
+    "zh": "网站搭建工具开始让你的编程智能体进门：快照往返，还是实时会话",
+    "zht": "網站搭建工具開始讓你的程式設計智慧體進門：快照往返，還是即時工作階段",
+    "ja": "サイトビルダーが手元のコーディングエージェントを受け入れ始めた：スナップショット往復か、ライブセッションか",
+    "ko": "사이트 빌더가 내 코딩 에이전트를 들이기 시작했다: 스냅샷 왕복인가, 라이브 세션인가",
+    "ms": "Pembina laman kini membenarkan ejen pengekodan anda masuk: pusingan snapshot atau sesi langsung",
+    "vi": "Trình tạo website bắt đầu mở cửa cho agent lập trình của bạn: vòng snapshot hay phiên trực tiếp",
+    "fr": "Les créateurs de sites laissent entrer votre agent de code : aller-retour par instantané ou session en direct",
+    "es": "Los creadores de sitios ya dejan entrar a tu agente de código: ida y vuelta por instantánea o sesión en vivo",
+    "de": "Website-Baukästen lassen Ihren Coding-Agenten herein: Snapshot-Rundreise oder Live-Sitzung"
+   },
+   "summary": {
+    "en": "On 30 November Wix published its guide to exporting a Wix Studio Two site as a standard React project, editing it with Claude, Codex, Cursor or any IDE and importing it back; the Japanese launch followed on 1 December. The same day Studio.Drop, from the Tokyo company behind Studio.Design, left beta with roles that limit what each member and their AI can touch, shared rules, reusable skills and an MCP connection for your own AI tools. Two ways to let an outside agent edit a visually built site, what each one replaces or locks, our take, a checklist and a prompt.",
+    "zh": "11 月 30 日，Wix 发布了一篇指南：把 Wix Studio Two 网站导出成标准 React 项目，用 Claude、Codex、Cursor 或任何 IDE 修改，再导入回编辑器；12 月 1 日日文版正式发布。同一天，Studio.Design 背后的东京公司推出的 Studio.Drop 结束测试，正式版带来了限定每位成员及其 AI 能动哪些内容的角色权限、共享规则、可复用的技能，以及让你自己的 AI 工具接入的 MCP 连接。本文比较让外部智能体修改可视化网站的两种方式：各自会覆盖什么、锁住什么，我们的看法，以及检查清单和提示词。",
+    "zht": "11 月 30 日，Wix 發布了一篇指南：把 Wix Studio Two 網站匯出成標準 React 專案，用 Claude、Codex、Cursor 或任何 IDE 修改，再匯入回編輯器；12 月 1 日日文版正式發布。同一天，Studio.Design 背後的東京公司推出的 Studio.Drop 結束測試，正式版帶來了限定每位成員及其 AI 能動哪些內容的角色權限、共用規則、可重用的技能，以及讓你自己的 AI 工具接入的 MCP 連線。本文比較讓外部智慧體修改視覺化網站的兩種方式：各自會覆蓋什麼、鎖住什麼，我們的看法，以及檢查清單和提示詞。",
+    "ja": "11月30日、WixはWix Studio Twoのサイトを標準的なReactプロジェクトとして書き出し、Claude、Codex、Cursorや任意のIDEで編集して取り込み直すガイドを公開し、12月1日には日本語での発表が続いた。同じ日、Studio.Designを運営する東京の会社のStudio.Dropが正式版になり、メンバーとそのAIが触れる範囲を決めるロール、共通のルール、再利用できるスキル、手元のAIツールをつなぐMCP接続をそろえた。外部のエージェントにビジュアルで作ったサイトを編集させる2つの方式、それぞれが何を置き換え何をロックするか、私たちの見方、チェックリストとプロンプトをまとめた。",
+    "ko": "11월 30일 Wix는 Wix Studio Two 사이트를 표준 React 프로젝트로 내보내 Claude, Codex, Cursor나 아무 IDE에서 고친 뒤 다시 가져오는 가이드를 공개했고, 12월 1일에는 일본어 발표가 이어졌다. 같은 날 Studio.Design을 만든 도쿄 회사의 Studio.Drop이 베타를 끝내고, 멤버와 그 AI가 건드릴 수 있는 범위를 정하는 역할, 공유 규칙, 재사용 가능한 스킬, 내 AI 도구를 잇는 MCP 연결을 갖춘 정식판을 냈다. 외부 에이전트가 비주얼로 만든 사이트를 고치게 하는 두 방식, 각각 무엇을 덮어쓰고 무엇을 잠그는지, 우리의 견해, 체크리스트와 프롬프트를 정리했다.",
+    "ms": "Pada 30 November Wix menerbitkan panduan untuk mengeksport laman Wix Studio Two sebagai projek React standard, menyuntingnya dengan Claude, Codex, Cursor atau mana-mana IDE dan mengimportnya semula; pelancaran bahasa Jepun menyusul pada 1 Disember. Pada hari yang sama Studio.Drop, daripada syarikat Tokyo di sebalik Studio.Design, keluar daripada beta dengan peranan yang mengehadkan apa yang boleh disentuh oleh setiap ahli dan AI mereka, peraturan dikongsi, kemahiran boleh guna semula dan sambungan MCP untuk alat AI anda sendiri. Dua cara membenarkan ejen luar menyunting laman yang dibina secara visual, apa yang setiap satu gantikan atau kunci, pandangan kami, senarai semak dan prompt.",
+    "vi": "Ngày 30/11, Wix công bố hướng dẫn xuất một website Wix Studio Two thành dự án React chuẩn, sửa bằng Claude, Codex, Cursor hoặc bất kỳ IDE nào rồi nhập lại; bản ra mắt tiếng Nhật theo sau vào ngày 1/12. Cùng ngày, Studio.Drop của công ty Tokyo đứng sau Studio.Design rời giai đoạn beta với vai trò giới hạn những gì mỗi thành viên và AI của họ được chạm vào, quy tắc dùng chung, kỹ năng tái sử dụng và kết nối MCP cho công cụ AI của riêng bạn. Hai cách để agent bên ngoài sửa một website dựng bằng trình kéo thả, mỗi cách thay thế hay khóa những gì, nhận định của chúng tôi, checklist và prompt.",
+    "fr": "Le 30 novembre, Wix a publié son guide pour exporter un site Wix Studio Two en projet React standard, le modifier avec Claude, Codex, Cursor ou n’importe quel IDE puis le réimporter ; le lancement japonais a suivi le 1er décembre. Le même jour, Studio.Drop, de la société tokyoïte derrière Studio.Design, est sorti de bêta avec des rôles qui limitent ce que chaque membre et son IA peuvent toucher, des règles partagées, des skills réutilisables et une connexion MCP pour vos propres outils d’IA. Deux façons de laisser un agent externe modifier un site construit visuellement, ce que chacune remplace ou verrouille, notre avis, une checklist et un prompt.",
+    "es": "El 30 de noviembre Wix publicó su guía para exportar un sitio de Wix Studio Two como un proyecto React estándar, editarlo con Claude, Codex, Cursor o cualquier IDE e importarlo de vuelta; el lanzamiento en japonés llegó el 1 de diciembre. Ese mismo día Studio.Drop, de la empresa de Tokio detrás de Studio.Design, salió de beta con roles que limitan lo que cada miembro y su IA pueden tocar, reglas compartidas, skills reutilizables y una conexión MCP para tus propias herramientas de IA. Dos formas de dejar que un agente externo edite un sitio hecho de forma visual, qué reemplaza o bloquea cada una, nuestra opinión, una checklist y un prompt.",
+    "de": "Am 30. November veröffentlichte Wix eine Anleitung, wie man eine Wix-Studio-Two-Website als Standard-React-Projekt exportiert, mit Claude, Codex, Cursor oder einer beliebigen IDE bearbeitet und wieder importiert; am 1. Dezember folgte der japanische Start. Am selben Tag verließ Studio.Drop, vom Tokioter Unternehmen hinter Studio.Design, die Beta – mit Rollen, die festlegen, was jedes Mitglied und seine KI anfassen darf, gemeinsamen Regeln, wiederverwendbaren Skills und einer MCP-Verbindung für Ihre eigenen KI-Tools. Zwei Wege, einen externen Agenten eine visuell gebaute Website bearbeiten zu lassen, was jeder ersetzt oder sperrt, unsere Einschätzung, eine Checkliste und ein Prompt."
+   },
+   "reading_minutes": {
+    "en": 7,
+    "zh": 8
+   },
+   "cover": "https://ui.incidental.site/blog/img/site-builders-let-coding-agents-in-snapshot-vs-session-cover.webp",
+   "references": [
+    {
+     "title": "How to export a Wix Studio Two site to React and import it back",
+     "by": "Deborah Dagan Boucai · Wix Studio Blog",
+     "url": "https://www.wix.com/studio/blog/wix-studio-two-export-import-react"
+    },
+    {
+     "title": "Wix Introduces Studio Two, a Truly Open, AI-Native Visual Editor for Professional Web Creation",
+     "by": "Wix Press Room",
+     "url": "https://www.wix.com/press-room/home/post/wix-introduces-studio-two-a-truly-open-ai-native-visual-editor-for-professional-web-creation"
+    },
+    {
+     "title": "Meet Wix Studio Two: The Open, AI-Native Editor",
+     "by": "Gali Erez · Wix Blog",
+     "url": "https://www.wix.com/blog/meet-wix-studio-two"
+    },
+    {
+     "title": "Wix Studio Two Japanese launch announcement (1 Dec 2026)",
+     "by": "Wix.com Ltd. · PR TIMES",
+     "url": "https://prtimes.jp/main/html/rd/p/000000079.000025208.html"
+    },
+    {
+     "title": "Studio.Drop official release (1 Dec 2026, Japanese)",
+     "by": "Studio Inc. · Studio.Drop",
+     "url": "https://drop.studio.design/ja/whats-new/261201-official-release"
+    },
+    {
+     "title": "Permissions (Japanese)",
+     "by": "Studio.Drop",
+     "url": "https://drop.studio.design/ja/product/permissions/"
+    },
+    {
+     "title": "Rules (Japanese)",
+     "by": "Studio.Drop",
+     "url": "https://drop.studio.design/ja/product/rules/"
+    },
+    {
+     "title": "Skills (Japanese)",
+     "by": "Studio.Drop",
+     "url": "https://drop.studio.design/ja/product/skill/"
+    },
+    {
+     "title": "Editing with your own AI over MCP (Japanese)",
+     "by": "Studio.Drop Help",
+     "url": "https://drop.studio.design/help/mcp"
+    }
+   ]
+  },
   {
    "slug": "chat-previews-real-code-undo-publish",
    "url": "https://ui.incidental.site/blog/chat-previews-real-code-undo-publish/",

@@ -432,3 +432,4 @@ curl -s https://ui.incidental.site/api/resources.json | jq --arg d "$(date -u -d
 - Component libraries now ship interface sounds: treat them like motion, earned, quiet and off by default — https://ui.incidental.site/kb/note/blog-interface-sounds-off-by-default.md
 - Magic UI alternatives (and Aceternity alternatives) already in this Hub — https://ui.incidental.site/kb/note/blog-magic-ui-alternatives.md
 - Design changes now preview inside the chat: insist on real code, undoable steps and a draft you publish — https://ui.incidental.site/kb/note/blog-chat-previews-real-code-undo-publish.md
+- Site builders now let your coding agent in: snapshot round-trip or live session — https://ui.incidental.site/kb/note/blog-site-builders-let-coding-agents-in-snapshot-vs-session.md

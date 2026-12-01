@@ -4310,4 +4310,121 @@ For every visual change I ask for in this chat:
 <p>UI Hub 相关阅读：<a href="../annotate-dont-describe-visual-prompts/">标注，而不是描述</a>、<a href="../design-on-running-code-dessn-doop-code-canvas/">在运行中的代码上做设计</a>、<a href="../parallel-design-directions-drafts-stitch-rapid/">让并行的设计方向可以比较</a>，以及<a href="../agents-restyle-apps-theme-contract/">给改应用样式的智能体一份主题约定</a>。</p>""",
  refs=[('Slint’s New AI Plugin','Slint Developers · Slint Blog','https://slint.dev/blog/slint-ai-plugin'),('AI Coding Assistants','Slint Docs','https://docs.slint.dev/latest/docs/slint/guide/tooling/ai-coding-assistants/'),('slint-ui/ai-plugins','Slint · GitHub','https://github.com/slint-ui/ai-plugins'),('GoodBarber MCP v2: change your app’s design by conversation','Dumè Siacci · GoodBarber Blog','https://www.goodbarber.com/blog/goodbarber-mcp-v2-change-your-app-s-design-by-conversation-a1688/'),('MCP Apps','Model Context Protocol','https://modelcontextprotocol.io/extensions/apps/overview'),('Build an MCP App','Model Context Protocol','https://modelcontextprotocol.io/extensions/apps/build'),('User Control and Freedom (Usability Heuristic #3)','Maria Rosala · Nielsen Norman Group','https://www.nngroup.com/articles/user-control-and-freedom/'),('10 Usability Heuristics for User Interface Design','Jakob Nielsen · Nielsen Norman Group','https://www.nngroup.com/articles/ten-usability-heuristics/')]),
 
+dict(slug='site-builders-let-coding-agents-in-snapshot-vs-session', date='2026-12-01', cat='workflow', series=None, featured=True, tags=['Wix Studio Two','Studio.Drop','MCP','export and import','permissions','site builders'],
+ t=T('Site builders now let your coding agent in: snapshot round-trip or live session',
+     '网站搭建工具开始让你的编程智能体进门：快照往返，还是实时会话',
+     '網站搭建工具開始讓你的程式設計智慧體進門：快照往返，還是即時工作階段',
+     'サイトビルダーが手元のコーディングエージェントを受け入れ始めた：スナップショット往復か、ライブセッションか',
+     '사이트 빌더가 내 코딩 에이전트를 들이기 시작했다: 스냅샷 왕복인가, 라이브 세션인가',
+     'Pembina laman kini membenarkan ejen pengekodan anda masuk: pusingan snapshot atau sesi langsung',
+     'Trình tạo website bắt đầu mở cửa cho agent lập trình của bạn: vòng snapshot hay phiên trực tiếp',
+     'Les créateurs de sites laissent entrer votre agent de code : aller-retour par instantané ou session en direct',
+     'Los creadores de sitios ya dejan entrar a tu agente de código: ida y vuelta por instantánea o sesión en vivo',
+     'Website-Baukästen lassen Ihren Coding-Agenten herein: Snapshot-Rundreise oder Live-Sitzung'),
+ s=T('On 30 November Wix published its guide to exporting a Wix Studio Two site as a standard React project, editing it with Claude, Codex, Cursor or any IDE and importing it back; the Japanese launch followed on 1 December. The same day Studio.Drop, from the Tokyo company behind Studio.Design, left beta with roles that limit what each member and their AI can touch, shared rules, reusable skills and an MCP connection for your own AI tools. Two ways to let an outside agent edit a visually built site, what each one replaces or locks, our take, a checklist and a prompt.',
+     '11 月 30 日，Wix 发布了一篇指南：把 Wix Studio Two 网站导出成标准 React 项目，用 Claude、Codex、Cursor 或任何 IDE 修改，再导入回编辑器；12 月 1 日日文版正式发布。同一天，Studio.Design 背后的东京公司推出的 Studio.Drop 结束测试，正式版带来了限定每位成员及其 AI 能动哪些内容的角色权限、共享规则、可复用的技能，以及让你自己的 AI 工具接入的 MCP 连接。本文比较让外部智能体修改可视化网站的两种方式：各自会覆盖什么、锁住什么，我们的看法，以及检查清单和提示词。',
+     '11 月 30 日，Wix 發布了一篇指南：把 Wix Studio Two 網站匯出成標準 React 專案，用 Claude、Codex、Cursor 或任何 IDE 修改，再匯入回編輯器；12 月 1 日日文版正式發布。同一天，Studio.Design 背後的東京公司推出的 Studio.Drop 結束測試，正式版帶來了限定每位成員及其 AI 能動哪些內容的角色權限、共用規則、可重用的技能，以及讓你自己的 AI 工具接入的 MCP 連線。本文比較讓外部智慧體修改視覺化網站的兩種方式：各自會覆蓋什麼、鎖住什麼，我們的看法，以及檢查清單和提示詞。',
+     '11月30日、WixはWix Studio Twoのサイトを標準的なReactプロジェクトとして書き出し、Claude、Codex、Cursorや任意のIDEで編集して取り込み直すガイドを公開し、12月1日には日本語での発表が続いた。同じ日、Studio.Designを運営する東京の会社のStudio.Dropが正式版になり、メンバーとそのAIが触れる範囲を決めるロール、共通のルール、再利用できるスキル、手元のAIツールをつなぐMCP接続をそろえた。外部のエージェントにビジュアルで作ったサイトを編集させる2つの方式、それぞれが何を置き換え何をロックするか、私たちの見方、チェックリストとプロンプトをまとめた。',
+     '11월 30일 Wix는 Wix Studio Two 사이트를 표준 React 프로젝트로 내보내 Claude, Codex, Cursor나 아무 IDE에서 고친 뒤 다시 가져오는 가이드를 공개했고, 12월 1일에는 일본어 발표가 이어졌다. 같은 날 Studio.Design을 만든 도쿄 회사의 Studio.Drop이 베타를 끝내고, 멤버와 그 AI가 건드릴 수 있는 범위를 정하는 역할, 공유 규칙, 재사용 가능한 스킬, 내 AI 도구를 잇는 MCP 연결을 갖춘 정식판을 냈다. 외부 에이전트가 비주얼로 만든 사이트를 고치게 하는 두 방식, 각각 무엇을 덮어쓰고 무엇을 잠그는지, 우리의 견해, 체크리스트와 프롬프트를 정리했다.',
+     'Pada 30 November Wix menerbitkan panduan untuk mengeksport laman Wix Studio Two sebagai projek React standard, menyuntingnya dengan Claude, Codex, Cursor atau mana-mana IDE dan mengimportnya semula; pelancaran bahasa Jepun menyusul pada 1 Disember. Pada hari yang sama Studio.Drop, daripada syarikat Tokyo di sebalik Studio.Design, keluar daripada beta dengan peranan yang mengehadkan apa yang boleh disentuh oleh setiap ahli dan AI mereka, peraturan dikongsi, kemahiran boleh guna semula dan sambungan MCP untuk alat AI anda sendiri. Dua cara membenarkan ejen luar menyunting laman yang dibina secara visual, apa yang setiap satu gantikan atau kunci, pandangan kami, senarai semak dan prompt.',
+     'Ngày 30/11, Wix công bố hướng dẫn xuất một website Wix Studio Two thành dự án React chuẩn, sửa bằng Claude, Codex, Cursor hoặc bất kỳ IDE nào rồi nhập lại; bản ra mắt tiếng Nhật theo sau vào ngày 1/12. Cùng ngày, Studio.Drop của công ty Tokyo đứng sau Studio.Design rời giai đoạn beta với vai trò giới hạn những gì mỗi thành viên và AI của họ được chạm vào, quy tắc dùng chung, kỹ năng tái sử dụng và kết nối MCP cho công cụ AI của riêng bạn. Hai cách để agent bên ngoài sửa một website dựng bằng trình kéo thả, mỗi cách thay thế hay khóa những gì, nhận định của chúng tôi, checklist và prompt.',
+     'Le 30 novembre, Wix a publié son guide pour exporter un site Wix Studio Two en projet React standard, le modifier avec Claude, Codex, Cursor ou n’importe quel IDE puis le réimporter ; le lancement japonais a suivi le 1er décembre. Le même jour, Studio.Drop, de la société tokyoïte derrière Studio.Design, est sorti de bêta avec des rôles qui limitent ce que chaque membre et son IA peuvent toucher, des règles partagées, des skills réutilisables et une connexion MCP pour vos propres outils d’IA. Deux façons de laisser un agent externe modifier un site construit visuellement, ce que chacune remplace ou verrouille, notre avis, une checklist et un prompt.',
+     'El 30 de noviembre Wix publicó su guía para exportar un sitio de Wix Studio Two como un proyecto React estándar, editarlo con Claude, Codex, Cursor o cualquier IDE e importarlo de vuelta; el lanzamiento en japonés llegó el 1 de diciembre. Ese mismo día Studio.Drop, de la empresa de Tokio detrás de Studio.Design, salió de beta con roles que limitan lo que cada miembro y su IA pueden tocar, reglas compartidas, skills reutilizables y una conexión MCP para tus propias herramientas de IA. Dos formas de dejar que un agente externo edite un sitio hecho de forma visual, qué reemplaza o bloquea cada una, nuestra opinión, una checklist y un prompt.',
+     'Am 30. November veröffentlichte Wix eine Anleitung, wie man eine Wix-Studio-Two-Website als Standard-React-Projekt exportiert, mit Claude, Codex, Cursor oder einer beliebigen IDE bearbeitet und wieder importiert; am 1. Dezember folgte der japanische Start. Am selben Tag verließ Studio.Drop, vom Tokioter Unternehmen hinter Studio.Design, die Beta – mit Rollen, die festlegen, was jedes Mitglied und seine KI anfassen darf, gemeinsamen Regeln, wiederverwendbaren Skills und einer MCP-Verbindung für Ihre eigenen KI-Tools. Zwei Wege, einen externen Agenten eine visuell gebaute Website bearbeiten zu lassen, was jeder ersetzt oder sperrt, unsere Einschätzung, eine Checkliste und ein Prompt.'),
+ en="""<p>For years the deal with visual site builders was simple: you designed on their canvas, and code stayed on their side of the wall. Two releases in the last day show that wall coming down in two quite different ways. On 30 November Wix published a step-by-step guide to <strong>exporting a Wix Studio Two site as a standard React project</strong>, editing it in Claude, Codex, Cursor or any IDE, previewing it locally and importing it back into the visual editor (Studio Two itself was announced on 2 November and is rolling out to Wix Partners first; the Japanese launch went out on 1 December). On 1 December <strong>Studio.Drop</strong>, a site platform from Studio Inc., the Tokyo company behind Studio.Design, left its closed beta, which it says had more than 2,200 users. The release adds per-member roles, shared rules, reusable skills and an MCP connection, so Claude Code, Cursor or another MCP client can edit a site under your account.</p>
+<p>Both answer the same question: <em>how does an agent you already use get to edit a site that people also design by hand?</em> They answer it differently, and the difference decides what you can lose.</p>
+<h2>Two models for letting an agent in</h2>
+<p><strong>Snapshot round-trip (Wix Studio Two).</strong> You take a copy out, change it elsewhere and bring it back. The export is a workspace with a site package (pages, shared sections such as header and footer, menus and the theme) and, if the site has one, a code package exported as a standard Wix CLI app for custom React components and data sources. Two details matter for design quality. The workspace ships <strong>instruction files for AI coding agents</strong> and a <strong>component catalog</strong> that lists every component the site can use, and the site package only lets you change components, their props and the CSS properties each component allows, plus colours, fonts and text styles. A local lint applies the import’s rules before you import. The catch is how changes merge back: <strong>they don’t</strong>. The export is a one-time snapshot, and the import replaces pages, shared sections, menus and theme with the exported version. Pages missing from the export are deleted, and editor changes made after the export are gone. Wix softens this by saving a site revision before and after each import, and the import never publishes.</p>
+<p><strong>Live session (Studio.Drop).</strong> The agent works on the hosted site itself, inside a session. You register an endpoint, approve the connection in the browser, and the agent then acts with <em>your</em> member permissions on every project you can reach. When it starts editing, the project locks: other members, the built-in AI and publishing all wait. When it finishes, the work is stored as one save in the history, which you can roll back. The chat records the work with an “MCP” badge and the icon of the member who approved it. Around that session sit three controls:</p>
+<ul><li><strong>Roles</strong>: what a member can touch, item by item. That covers editing (nothing, some directories or the whole site), adding or deleting images, restoring history, editing from local AI tools, and publishing. The AI follows the same role, so a blog-only role means a blog-only agent. A directory-limited role cannot change styles or scripts at all.</li>
+<li><strong>Rules</strong>: shared standing instructions, read in full before every request. Examples: tone, spelling, “buttons use the main colour only, add no new colours”, “never change the company page”. The editor can draft them from the current site’s palette, typefaces and tone, and connected MCP clients are told to read them before they edit. An explicit request in the chat still overrides a rule.</li>
+<li><strong>Skills</strong>: task procedures, such as writing an announcement or a pre-publish check. They are read only when a request matches their “when to use” description, or when called by name. Calling a skill never widens a member’s permissions.</li></ul>
+<h2>Our take</h2>
+<p><strong>Neither model merges. That is honest, and it puts the work on you.</strong> Git-style merging of visual edits and code edits is hard, and both products avoid it. Wix lets one copy win; Studio.Drop lets only one editor work at a time. Both are safer than a half-working merge. But they move the coordination problem to the team: someone has to decide <em>who edits where, and when</em>. Wix says it plainly: agree on where edits happen in each phase, and write down which parts of a client site live in code and which in the editor.</p>
+<p><strong>The component catalog is a design-system contract, and the best part of the Wix release.</strong> The usual failure of a coding agent on a styled site is invention: a new button, a one-off colour, a spacing value nobody chose. A catalog of allowed components, a fixed set of editable props and a lint that runs before import narrow that down to choices the system already supports. If you run your own stack, copy the pattern: give the agent a list of components it may use and a check that fails the build when it reaches past them.</p>
+<p><strong>Scope beats instructions.</strong> Studio.Drop’s rules are useful, but a rule is a request the model can misread or a chat message can override. A role cannot be overridden that way. If an agent should only touch <code>/blog/</code> and never publish, give the account it acts through a role that says so. Remember too that one MCP connection reaches every project that member can access, now and later. An agency owner who connects their own account hands the agent every client site.</p>
+<p><strong>Visual review still comes last.</strong> Both releases stop short of publishing on purpose. Wix asks you to review the imported site in the editor before publishing; Studio.Drop puts its preview between every save and the live site. That pause is the whole point. Use it to check states, breakpoints (a Wix import cannot add or change breakpoints), both themes and pages the agent did not mean to touch.</p>
+<h2>How to set it up</h2>
+<ol><li><strong>Pick the model per job.</strong> Use the snapshot round-trip for a bounded code task, such as a custom component, a data source or an agency pipeline, run in one go while nobody edits in the editor. Use a live session for small, frequent content and layout edits where locking and per-save history fit better.</li>
+<li><strong>Write the ownership note first.</strong> One short file in the project lists which pages, sections and components belong to code and which to the canvas, plus who holds the export at the moment.</li>
+<li><strong>Snapshot: export fresh, export to a new folder.</strong> Export again before every round of code changes. Re-exporting into the same folder wipes your local edits, so use a new folder or commit first.</li>
+<li><strong>Snapshot: point the agent at the catalog and the lint.</strong> Tell it to use only components from the catalog and only allowed props, put behaviour in the code package, and keep running the lint until it passes.</li>
+<li><strong>Snapshot: freeze the editor until import.</strong> Any canvas edit made after export will be overwritten. Announce the freeze, then import, then compare the before and after revisions in Site History.</li>
+<li><strong>Session: give the agent a narrow role.</strong> Connect through a member whose role covers only the directories it needs, with no publish and no image deletion. Keep owner accounts unconnected.</li>
+<li><strong>Session: put taste in rules and procedures in skills.</strong> Tokens and “never” items go in rules (one accent, no new colours, no changes to legal pages). Repeatable jobs go in skills (new post, pre-publish check of links and alt text).</li>
+<li><strong>Both: review in the visual editor, then publish by hand.</strong> Check light and dark, 390px and 1280px, keyboard focus and the pages the change could reach. Keep the revision ID so you can roll back.</li></ol>
+<h2>Checklist: letting a coding agent edit a visually built site</h2>
+<ul><li>Is it clear whether this job is a snapshot round-trip or a live session, and why?</li>
+<li>Does a written note say which parts live in code and which in the editor?</li>
+<li>Is the export fresh, and was it written to a new folder or committed first?</li>
+<li>Did the agent stay inside the component catalog and allowed props, and does the lint pass?</li>
+<li>Was nobody editing in the visual editor between export and import?</li>
+<li>Does the agent act through the narrowest role that works, with no publish right?</li>
+<li>Are tokens and no-go areas written as rules, and repeatable jobs as skills?</li>
+<li>Is there a revision or save to roll back to, and do you know which one?</li>
+<li>Did a person check states, breakpoints and both themes before publishing?</li></ul>
+<pre><code># Paste into your coding agent before it edits a site built in a visual editor
+Before you change anything:
+1. Read the instruction files and component catalog in this workspace
+   (or the project's rules and skills if you are connected over MCP).
+2. Use only components from the catalog and only their allowed props.
+   Do not add colours, fonts or spacing values that are not tokens.
+3. Tell me which pages, sections and components you will touch,
+   and confirm nobody else is editing them right now.
+While you work:
+4. Put behaviour in the code package; keep page files declarative.
+5. Run the project's lint and fix every error before you say "done".
+When you finish:
+6. Do not publish. List every changed page, the revision or save to roll
+   back to, and screenshots at 390px and 1280px in light and dark.</code></pre>
+<p>Related on UI Hub: <a href="../ai-design-tool-shutdowns-keep-work-portable/">keep your design work portable</a>, <a href="../agents-drive-design-tools-framer-weave-app-studio/">design tools that take orders from agents</a>, <a href="../lint-agents-onto-your-design-system/">lint agents onto your design system</a> and <a href="../chat-previews-real-code-undo-publish/">insist on real code, undoable steps and a draft you publish</a>.</p>""",
+ zh="""<p>多年来，可视化网站搭建工具的规矩很简单：你在它的画布上设计，代码留在墙的另一边。过去一天里的两次发布，让这堵墙以两种很不一样的方式倒下。11 月 30 日，Wix 发布了一篇分步指南，讲怎样<strong>把 Wix Studio Two 网站导出成标准 React 项目</strong>，在 Claude、Codex、Cursor 或任何 IDE 里修改，本地预览，再导入回可视化编辑器（Studio Two 本身在 11 月 2 日发布，先向 Wix 合作伙伴推出；12 月 1 日日文版正式发布）。12 月 1 日，<strong>Studio.Drop</strong> 结束封闭测试，它出自 Studio.Design 背后的东京公司 Studio 株式会社，官方称测试期有 2,200 多名用户参与。正式版加入了按成员设定的角色、共享规则、可复用的技能和 MCP 连接，Claude Code、Cursor 或其他 MCP 客户端都能以你的账号修改网站。</p>
+<p>两者回答的是同一个问题：<em>你已经在用的智能体，怎样去修改一个同时也有人在手工设计的网站？</em>答法不同，而这个不同决定了你可能丢掉什么。</p>
+<h2>让智能体进门的两种模式</h2>
+<p><strong>快照往返（Wix Studio Two）。</strong>拿一份副本出去，在别处改完再带回来。导出的是一个工作区，包含站点包（页面、页眉页脚等共享区块、菜单和主题），如果网站有代码项目，还有一个以标准 Wix CLI 应用形式导出的代码包，放自定义 React 组件和数据源。对设计质量有两点很关键。工作区自带<strong>给 AI 编程智能体的说明文件</strong>和一份<strong>组件目录</strong>，列出网站能用的每个组件；站点包只允许修改组件、组件属性和每个组件允许的 CSS 属性，以及颜色、字体和文字样式。本地的 lint 会在导入前套用导入规则。问题出在修改怎么合并回去：<strong>它不合并</strong>。导出是一次性快照，导入时会用导出版本替换页面、共享区块、菜单和主题。导出里没有的页面会被删除，导出之后在编辑器里做的修改也会消失。Wix 的缓冲办法是每次导入前后各保存一个站点版本，而且导入从不发布。</p>
+<p><strong>实时会话（Studio.Drop）。</strong>智能体直接在托管的网站上工作，在一个会话里完成。你登记一个端点，在浏览器里批准连接，之后智能体就以<em>你的</em>成员权限，处理你能访问的所有项目。它一开始编辑，项目就被锁住：其他成员、内置 AI 和发布都要等。它做完后，这些工作会存成历史里的一次保存，可以回退。聊天记录会给这些操作打上“MCP”标记，并显示批准连接的成员头像。围绕这个会话有三道控制：</p>
+<ul><li><strong>角色</strong>：按项目逐项决定成员能动什么，包括编辑（无、部分目录或整站）、添加或删除图片、从历史恢复、从本地 AI 工具编辑，以及发布。AI 遵守同一个角色，所以只能改博客的角色，对应的就是只能改博客的智能体。限定目录的角色完全不能改样式和脚本。</li>
+<li><strong>规则</strong>：共享的常驻指示，每次请求前都会被完整读取。例如语气、用字、“按钮只用主色，不加新颜色”、“不改公司介绍页”。编辑器可以根据当前网站的配色、字体和语气自动起草规则，通过 MCP 连接的客户端也会被告知在编辑前先读规则。不过，聊天里的明确要求仍然优先于规则。</li>
+<li><strong>技能</strong>：具体任务的步骤，比如写一篇公告或发布前检查。只有当请求符合技能里“何时使用”的描述，或被点名调用时才会读取。调用技能永远不会扩大成员的权限。</li></ul>
+<h2>我们的看法</h2>
+<p><strong>两种模式都不合并。这很诚实，但把活儿交给了你。</strong>像 Git 那样合并可视化修改和代码修改很难，两款产品都选择了绕开。Wix 让一份副本胜出，Studio.Drop 让同一时间只有一个编辑者。两者都比“合并到一半”安全。但协调问题转移给了团队：总得有人决定<em>谁在哪里改、什么时候改</em>。Wix 说得很直白：在项目的每个阶段约定在哪里修改，并写下客户网站哪些部分在代码里、哪些在编辑器里。</p>
+<p><strong>组件目录是一份设计系统约定，也是 Wix 这次发布里最好的部分。</strong>编程智能体在有样式的网站上最常见的失败是自己发明：新的按钮、一次性的颜色、没人选过的间距。允许使用的组件目录、固定的可改属性，加上导入前跑的 lint，把选择收窄到系统本来就支持的范围。如果你用的是自己的技术栈，可以照搬这个模式：给智能体一份允许使用的组件清单，再加一项检查，一旦越界就让构建失败。</p>
+<p><strong>权限范围比指示可靠。</strong>Studio.Drop 的规则很有用，但规则只是一个请求，模型可能误读，聊天消息也能覆盖它。角色不会这样被覆盖。如果智能体只该改 <code>/blog/</code> 而且永远不发布，就给它所用的账号一个这样写明的角色。还要记住，一个 MCP 连接能触达该成员现在和以后能访问的所有项目。代理公司负责人如果连接自己的账号，等于把所有客户网站都交给了智能体。</p>
+<p><strong>可视化检查仍然放在最后。</strong>两次发布都刻意在发布前停下。Wix 要求你在发布前先在编辑器里检查导入后的网站；Studio.Drop 在每次保存和线上网站之间放了一个预览。这个停顿正是关键。用它检查各种状态、断点（Wix 的导入不能新增或修改断点）、浅色和深色两套主题，以及智能体本不该碰的页面。</p>
+<h2>怎样设置</h2>
+<ol><li><strong>按任务选模式。</strong>边界清楚的代码任务用快照往返，比如一个自定义组件、一个数据源或代理公司的流水线，一次做完，期间没人在编辑器里改。频繁的小型内容和版式修改用实时会话，锁定和逐次保存的历史更合适。</li>
+<li><strong>先写归属说明。</strong>在项目里放一个短文件，列出哪些页面、区块和组件归代码、哪些归画布，以及当前导出副本在谁手上。</li>
+<li><strong>快照：每次重新导出，导出到新文件夹。</strong>每轮代码修改前都重新导出。导出到同一个文件夹会清掉你的本地修改，所以换一个新文件夹，或者先提交。</li>
+<li><strong>快照：让智能体对照组件目录和 lint。</strong>要求它只用目录里的组件和允许的属性，把行为放进代码包，并反复运行 lint 直到通过。</li>
+<li><strong>快照：导入前冻结编辑器。</strong>导出后在画布上做的任何修改都会被覆盖。先通知冻结，再导入，然后在站点历史里对比导入前后的版本。</li>
+<li><strong>会话：给智能体一个窄角色。</strong>通过一个角色只覆盖所需目录、没有发布权、不能删图片的成员来连接。不要用所有者账号连接。</li>
+<li><strong>会话：品味写进规则，步骤写进技能。</strong>Token 和“禁止”项写进规则（一个强调色、不加新颜色、不改法律页面）。可重复的任务写进技能（新文章、发布前检查链接和替代文本）。</li>
+<li><strong>两种模式：在可视化编辑器里检查，再手动发布。</strong>检查浅色和深色、390px 和 1280px、键盘焦点，以及修改可能波及的页面。记下版本编号，方便回退。</li></ol>
+<h2>检查清单：让编程智能体修改可视化搭建的网站</h2>
+<ul><li>这次任务用快照往返还是实时会话，理由清楚吗？</li>
+<li>是否有书面说明，写明哪些部分在代码里、哪些在编辑器里？</li>
+<li>导出是不是最新的，有没有导出到新文件夹或先提交？</li>
+<li>智能体是否只用了组件目录里的组件和允许的属性，lint 是否通过？</li>
+<li>从导出到导入之间，是否没有人在可视化编辑器里修改？</li>
+<li>智能体是否通过可行的最窄角色操作，并且没有发布权？</li>
+<li>Token 和禁区是否写成了规则，可重复的任务是否写成了技能？</li>
+<li>是否有可回退的版本或保存，你知道是哪一个吗？</li>
+<li>发布前，是否有人检查过各种状态、断点和两套主题？</li></ul>
+<pre><code># 在智能体修改可视化编辑器搭建的网站之前贴给它
+动手之前：
+1. 先读这个工作区里的说明文件和组件目录
+   （如果通过 MCP 连接，就读项目的规则和技能）。
+2. 只用组件目录里的组件，只改它们允许的属性。
+   不要加任何不属于 Token 的颜色、字体或间距值。
+3. 告诉我你会动哪些页面、区块和组件，
+   并确认此刻没有别人在改它们。
+工作中：
+4. 把行为放进代码包；页面文件保持声明式。
+5. 运行项目的 lint，修好每个错误之后再说“完成”。
+完成后：
+6. 不要发布。列出每个改动的页面、可回退的版本或保存，
+   以及浅色和深色下 390px 与 1280px 的截图。</code></pre>
+<p>UI Hub 相关阅读：<a href="../ai-design-tool-shutdowns-keep-work-portable/">让设计成果随时能带走</a>、<a href="../agents-drive-design-tools-framer-weave-app-studio/">设计工具开始听智能体指挥</a>、<a href="../lint-agents-onto-your-design-system/">用 lint 把智能体拉回设计系统</a>，以及<a href="../chat-previews-real-code-undo-publish/">坚持要真代码、可撤销的步骤和自己发布的草稿</a>。</p>""",
+ refs=[('How to export a Wix Studio Two site to React and import it back','Deborah Dagan Boucai · Wix Studio Blog','https://www.wix.com/studio/blog/wix-studio-two-export-import-react'),('Wix Introduces Studio Two, a Truly Open, AI-Native Visual Editor for Professional Web Creation','Wix Press Room','https://www.wix.com/press-room/home/post/wix-introduces-studio-two-a-truly-open-ai-native-visual-editor-for-professional-web-creation'),('Meet Wix Studio Two: The Open, AI-Native Editor','Gali Erez · Wix Blog','https://www.wix.com/blog/meet-wix-studio-two'),('Wix Studio Two Japanese launch announcement (1 Dec 2026)','Wix.com Ltd. · PR TIMES','https://prtimes.jp/main/html/rd/p/000000079.000025208.html'),('Studio.Drop official release (1 Dec 2026, Japanese)','Studio Inc. · Studio.Drop','https://drop.studio.design/ja/whats-new/261201-official-release'),('Permissions (Japanese)','Studio.Drop','https://drop.studio.design/ja/product/permissions/'),('Rules (Japanese)','Studio.Drop','https://drop.studio.design/ja/product/rules/'),('Skills (Japanese)','Studio.Drop','https://drop.studio.design/ja/product/skill/'),('Editing with your own AI over MCP (Japanese)','Studio.Drop Help','https://drop.studio.design/help/mcp')]),
+
 ]
