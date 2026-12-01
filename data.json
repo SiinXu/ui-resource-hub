@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-01",
- "count": 5256,
+ "count": 5257,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -198331,6 +198331,35 @@
    },
    "pub": "2026-11-30",
    "added": "2026-12-01"
+  },
+  {
+   "id": "gh-ydj515-ui-pattern-atlas",
+   "name": "ui-pattern-atlas",
+   "url": "https://ui-pattern-atlas.pages.dev/",
+   "note": "GitHub 新晋 UI 仓库：A practical UI pattern catalog with use cases, best practices, interactive examples, and reusable React & Tailwind CSS implementations.（GitHub ★187，MIT 许可，仓库 ydj515/ui-pattern-atlas）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: A practical UI pattern catalog with use cases, best practices, interactive examples, and reusable React & Tailwind CSS implementations. (★187, MIT, ydj515/ui-pattern-atlas)",
+   "added": "2026-12-01"
   }
  ],
  "guides": [
@@ -198533,5 +198562,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T04:10Z"
+ "updatedAt": "2026-12-01T16:01Z"
 }
