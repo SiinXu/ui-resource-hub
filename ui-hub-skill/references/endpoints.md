@@ -1,9 +1,9 @@
 # UI Hub endpoints
 
-- Resources (live, 5250+ items): https://ui.incidental.site/api/resources.json
+- Resources (live, 5256+ items): https://ui.incidental.site/api/resources.json
 - Skills + workflow: https://ui.incidental.site/api/skills.json
 - llms.txt: https://ui.incidental.site/llms.txt
 - Full text: https://ui.incidental.site/llms-full.txt
 - Human guide: https://ui.incidental.site/agents/
 
-Always fetch the live JSON; the bundled copy below is a snapshot (2026-11-30 10:30 UTC).
+Always fetch the live JSON; the bundled copy below is a snapshot (2026-12-01 04:10 UTC).

@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30",
- "count": 5250,
+ "generated": "2026-12-01",
+ "count": 5256,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -198036,6 +198036,301 @@
    ],
    "noteEn": "Listed in awesome-shadcn-ui: Free MIT SaaS landing page template built on shadcn/ui and Next.js 16, with a hero product mockup, pricing toggle, FAQ and light and dark themes.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "rd-yb741sq-interactive-empty-state",
+   "name": "Interactive Empty State",
+   "url": "https://x.com/mrncst/status/2127467372592173102",
+   "note": "An empty state for Profound's Knowledge Base section where clicking an isometric file cabinet illustration opens a contextual info modal about the feature.",
+   "noteEn": "An empty state for Profound's Knowledge Base section where clicking an isometric file cabinet illustration opens a contextual info modal about the feature.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@mrncst",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/yb741sq-interactive-empty-state",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Illustrative",
+    "Dark"
+   ],
+   "author": {
+    "name": "Mariana Castilho",
+    "handle": "@mrncst",
+    "url": "https://x.com/mrncst"
+   },
+   "x_post": "https://x.com/mrncst/status/2127467372592173102",
+   "xsrc": {
+    "post": "https://x.com/mrncst/status/2127467372592173102",
+    "author": "@mrncst",
+    "likes": 185,
+    "bookmarks": 101,
+    "reposts": 3,
+    "impressions": 4605,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "rd-gx2pxzs-supply-brand-identity",
+   "name": "Perplexity Supply",
+   "url": "https://x.com/apostraphi/status/2127409859041906913",
+   "note": "Perplexity supply featuring the logo applied across apparel, water bottles, slides, and tote bags with a halftone-textured, Y2K-influenced aesthetic.",
+   "noteEn": "Perplexity supply featuring the logo applied across apparel, water bottles, slides, and tote bags with a halftone-textured, Y2K-influenced aesthetic.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@apostraphi",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/gx2pxzs-supply-brand-identity",
+   "rdkind": "Design",
+   "rdcat": "Branding",
+   "rdstyle": [
+    "Geometric",
+    "Textured",
+    "Y2K",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Phi Hoang",
+    "handle": "@apostraphi",
+    "url": "https://x.com/apostraphi"
+   },
+   "x_post": "https://x.com/apostraphi/status/2127409859041906913",
+   "xsrc": {
+    "post": "https://x.com/apostraphi/status/2127409859041906913",
+    "author": "@apostraphi",
+    "likes": 75,
+    "bookmarks": 20,
+    "reposts": 3,
+    "impressions": 3057,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-11-30",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "rd-blic7gj-solana-game-boy-illustration",
+   "name": "Solana Game Boy Illustration",
+   "url": "https://x.com/solana/status/2127039882094641286",
+   "note": "Rendered transparent Game Boy with exposed pastel circuitry and the Solana logo on screen, set against a glitchy iridescent pixel background.",
+   "noteEn": "Rendered transparent Game Boy with exposed pastel circuitry and the Solana logo on screen, set against a glitchy iridescent pixel background.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@solana",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro",
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/blic7gj-solana-game-boy-illustration",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Retro",
+    "3D",
+    "Light",
+    "Pastel"
+   ],
+   "author": {
+    "name": "Solana",
+    "handle": "@solana",
+    "url": "https://x.com/solana"
+   },
+   "x_post": "https://x.com/solana/status/2127039882094641286",
+   "xsrc": {
+    "post": "https://x.com/solana/status/2127039882094641286",
+    "author": "@solana",
+    "likes": 1316,
+    "bookmarks": 88,
+    "reposts": 211,
+    "impressions": 110366,
+    "date": "2026-11-29"
+   },
+   "pub": "2026-11-30",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "rd-h3bg51x-nike-ny-vs-ny-typographic-drum",
+   "name": "Nike NY vs NY Typographic Drum",
+   "url": "https://x.com/FigsFromPlums/status/2127054996059382171",
+   "note": "A rotating typographic cylinder for Nike's 7th Annual NYC Summer Series wraps campaign slogans and sport photography across its entire surface in bold black-and-white type with gold accents.",
+   "noteEn": "A rotating typographic cylinder for Nike's 7th Annual NYC Summer Series wraps campaign slogans and sport photography across its entire surface in bold black-and-white type with gold accents.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@figsfromplums",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/h3bg51x-nike-ny-vs-ny-typographic-drum",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Typographic",
+    "Experimental",
+    "High Contrast",
+    "Black & White"
+   ],
+   "author": {
+    "name": "Figs From Plums",
+    "handle": "@figsfromplums",
+    "url": "https://x.com/figsfromplums"
+   },
+   "x_post": "https://x.com/FigsFromPlums/status/2127054996059382171",
+   "xsrc": {
+    "post": "https://x.com/FigsFromPlums/status/2127054996059382171",
+    "author": "@FigsFromPlums",
+    "likes": 397,
+    "bookmarks": 207,
+    "reposts": 27,
+    "impressions": 13523,
+    "date": "2026-11-29"
+   },
+   "pub": "2026-11-30",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "rd-8rgmywx-coin-flip-motion-study",
+   "name": "Coin Flip",
+   "url": "https://x.com/fredremotion/status/2126846950561698126",
+   "note": "A choreographed sequence of rendered crypto and tech objects, each scanned with HUD tracking overlays and glitch distortion as the camera rotates through each subject.",
+   "noteEn": "A choreographed sequence of rendered crypto and tech objects, each scanned with HUD tracking overlays and glitch distortion as the camera rotates through each subject.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@fredremotion",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/8rgmywx-coin-flip-motion-study",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Experimental",
+    "3D",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Frederico Ferreira",
+    "handle": "@fredremotion",
+    "url": "https://x.com/fredremotion"
+   },
+   "x_post": "https://x.com/fredremotion/status/2126846950561698126",
+   "xsrc": {
+    "post": "https://x.com/fredremotion/status/2126846950561698126",
+    "author": "@fredremotion",
+    "likes": 1001,
+    "bookmarks": 574,
+    "reposts": 54,
+    "impressions": 22928,
+    "date": "2026-11-29"
+   },
+   "pub": "2026-11-30",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "rd-l4fdlpj-position-health-screen",
+   "name": "Position Health Screen",
+   "url": "https://x.com/nickpyl/status/2127357423094731184",
+   "note": "Phantom mobile screen showing a margin buffer bar that animates through green, teal, blue, and red states as position health shifts from Healthy to Critical.",
+   "noteEn": "Phantom mobile screen showing a margin buffer bar that animates through green, teal, blue, and red states as position health shifts from Healthy to Critical.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@nickpyl",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/l4fdlpj-position-health-screen",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Dark"
+   ],
+   "author": {
+    "name": "Nick Pyl",
+    "handle": "@nickpyl",
+    "url": "https://x.com/nickpyl"
+   },
+   "x_post": "https://x.com/nickpyl/status/2127357423094731184",
+   "xsrc": {
+    "post": "https://x.com/nickpyl/status/2127357423094731184",
+    "author": "@nickpyl",
+    "likes": 405,
+    "bookmarks": 249,
+    "reposts": 11,
+    "impressions": 11922,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-11-30",
+   "added": "2026-12-01"
   }
  ],
  "guides": [
@@ -198238,5 +198533,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-30T10:30Z"
+ "updatedAt": "2026-12-01T04:10Z"
 }
