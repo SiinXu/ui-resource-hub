@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01",
- "count": 5257,
+ "generated": "2026-12-02",
+ "count": 5271,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -198360,6 +198360,699 @@
    ],
    "noteEn": "New GitHub UI repo: A practical UI pattern catalog with use cases, best practices, interactive examples, and reusable React & Tailwind CSS implementations. (★187, MIT, ydj515/ui-pattern-atlas)",
    "added": "2026-12-01"
+  },
+  {
+   "id": "rd-16tat7x-open-mono-typeface",
+   "name": "Open Mono Typeface",
+   "url": "https://x.com/iamdavidhill/status/2127871092387963383",
+   "note": "Open Mono is a monospaced typeface with 90 styles, 9 weights, 5 widths, and 55 programming ligatures, shown through animated bezier outlines and metric guides.",
+   "noteEn": "Open Mono is a monospaced typeface with 90 styles, 9 weights, 5 widths, and 55 programming ligatures, shown through animated bezier outlines and metric guides.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@iamdavidhill",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/16tat7x-open-mono-typeface",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Typographic",
+    "Dark",
+    "Black & White"
+   ],
+   "author": {
+    "name": "David Hill",
+    "handle": "@iamdavidhill",
+    "url": "https://x.com/iamdavidhill"
+   },
+   "x_post": "https://x.com/iamdavidhill/status/2127871092387963383",
+   "xsrc": {
+    "post": "https://x.com/iamdavidhill/status/2127871092387963383",
+    "author": "@iamdavidhill",
+    "likes": 493,
+    "bookmarks": 128,
+    "reposts": 17,
+    "impressions": 24806,
+    "date": "2026-12-01"
+   },
+   "pub": "2026-12-02",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-sto9sq7-route-map-card",
+   "name": "Route Map Card",
+   "url": "https://x.com/cabralorenzo/status/2127767768468430964",
+   "note": "An interactive card component displaying 3D topographic mountain routes with draggable waypoint pins, altitude tooltips, and an animated playback scrubber that orbits the contour-line peak.",
+   "noteEn": "An interactive card component displaying 3D topographic mountain routes with draggable waypoint pins, altitude tooltips, and an animated playback scrubber that orbits the contour-line peak.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@cabralorenzo",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/sto9sq7-route-map-card",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Lorenzo Cabra",
+    "handle": "@cabralorenzo",
+    "url": "https://x.com/cabralorenzo"
+   },
+   "x_post": "https://x.com/cabralorenzo/status/2127767768468430964",
+   "xsrc": {
+    "post": "https://x.com/cabralorenzo/status/2127767768468430964",
+    "author": "@cabralorenzo",
+    "likes": 23,
+    "bookmarks": 8,
+    "reposts": 1,
+    "impressions": 817,
+    "date": "2026-12-01"
+   },
+   "official": "https://bencho.dev",
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-few8uk7-fabric-map-component",
+   "name": "Fabric Map Component",
+   "url": "https://x.com/AdityaSur11/status/2127319220728074315",
+   "note": "An interactive map card that unfolds on click to reveal a dotted San Francisco walking map with route pins, tooltips, and contextual info panels, then folds back into a compact card.",
+   "noteEn": "An interactive map card that unfolds on click to reveal a dotted San Francisco walking map with route pins, tooltips, and contextual info panels, then folds back into a compact card.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@adityasur11",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/few8uk7-fabric-map-component",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Dark",
+    "Monochrome"
+   ],
+   "author": {
+    "name": "Adi",
+    "handle": "@adityasur11",
+    "url": "https://x.com/adityasur11"
+   },
+   "x_post": "https://x.com/AdityaSur11/status/2127319220728074315",
+   "xsrc": {
+    "post": "https://x.com/AdityaSur11/status/2127319220728074315",
+    "author": "@AdityaSur11",
+    "likes": 774,
+    "bookmarks": 431,
+    "reposts": 26,
+    "impressions": 15524,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-c6ko2nv-mood-reactive-border-beam",
+   "name": "Mood-Reactive Border Beam",
+   "url": "https://libraires.dev/beam",
+   "note": "Border beam UI library component with a dither pixel style that shifts color and intensity based on real-time mood detection, calming when frustration is detected.",
+   "noteEn": "Border beam UI library component with a dither pixel style that shifts color and intensity based on real-time mood detection, calming when frustration is detected.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@jakubantalik",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "site",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/c6ko2nv-mood-reactive-border-beam",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Experimental",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Jakub Antalik",
+    "handle": "@jakubantalik",
+    "url": "https://x.com/jakubantalik"
+   },
+   "x_post": "https://x.com/Jakubantalik/status/2127802404229759136",
+   "xsrc": {
+    "post": "https://x.com/Jakubantalik/status/2127802404229759136",
+    "author": "@Jakubantalik",
+    "likes": 93,
+    "bookmarks": 68,
+    "reposts": 1,
+    "impressions": 3008,
+    "date": "2026-12-01"
+   },
+   "official": "https://libraires.dev/beam",
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-8voknvu-x-com",
+   "name": "Microsoft Copilot Agent Mascots",
+   "url": "https://x.com/AndreaCopellino/status/2127452078159155486",
+   "note": "Four playful animated mascots built on geometric brand shapes morph between expressive faces and functional icons in a looping character animation.",
+   "noteEn": "Four playful animated mascots built on geometric brand shapes morph between expressive faces and functional icons in a looping character animation.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@msftcopilot",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/8voknvu-x-com",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Playful",
+    "Illustrative",
+    "Vibrant",
+    "Light"
+   ],
+   "author": {
+    "name": "Andrea Copellino",
+    "handle": "@msftcopilot",
+    "url": "https://x.com/msftcopilot"
+   },
+   "x_post": "https://x.com/AndreaCopellino/status/2127452078159155486",
+   "xsrc": {
+    "post": "https://x.com/AndreaCopellino/status/2127452078159155486",
+    "author": "@AndreaCopellino",
+    "likes": 316,
+    "bookmarks": 159,
+    "reposts": 8,
+    "impressions": 10680,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-vzs43d0-interactive-3d-cd-collection",
+   "name": "3D CD Collection",
+   "url": "https://x.com/yixiang6688/status/2127591909258584370",
+   "note": "Browser CD collection built with Three.js lets users browse Radiohead albums in four animated layouts, rotate jewel cases 360°, and open them to reveal a disc with a WebGL rainbow iridescence shader.",
+   "noteEn": "Browser CD collection built with Three.js lets users browse Radiohead albums in four animated layouts, rotate jewel cases 360°, and open them to reveal a disc with a WebGL rainbow iridescence shader.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@yixiang6688",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro",
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/vzs43d0-interactive-3d-cd-collection",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Retro",
+    "3D",
+    "Textured",
+    "Dark"
+   ],
+   "author": {
+    "name": "yi.xiang",
+    "handle": "@yixiang6688",
+    "url": "https://x.com/yixiang6688"
+   },
+   "x_post": "https://x.com/yixiang6688/status/2127591909258584370",
+   "xsrc": {
+    "post": "https://x.com/yixiang6688/status/2127591909258584370",
+    "author": "@yixiang6688",
+    "likes": 737,
+    "bookmarks": 555,
+    "reposts": 40,
+    "impressions": 59956,
+    "date": "2026-12-01"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-38tk78g-knobs-render-series",
+   "name": "Knobs Render Series",
+   "url": "https://x.com/alyx_so/status/2127515178392809600",
+   "note": "A gallery reel of close-up 3D-rendered audio hardware knobs, each showcasing a distinct material from brass and copper to iridescent titanium and amber resin.",
+   "noteEn": "A gallery reel of close-up 3D-rendered audio hardware knobs, each showcasing a distinct material from brass and copper to iridescent titanium and amber resin.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@alyx_so",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/38tk78g-knobs-render-series",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Textured",
+    "Light"
+   ],
+   "author": {
+    "name": "alyx",
+    "handle": "@alyx_so",
+    "url": "https://x.com/alyx_so"
+   },
+   "x_post": "https://x.com/alyx_so/status/2127515178392809600",
+   "xsrc": {
+    "post": "https://x.com/alyx_so/status/2127515178392809600",
+    "author": "@alyx_so",
+    "likes": 1816,
+    "bookmarks": 494,
+    "reposts": 69,
+    "impressions": 56093,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-urfkjxt-breach-system-disk",
+   "name": "Breach System Disk",
+   "url": "https://x.com/fredremotion/status/2127574655418728812",
+   "note": "A 3D rendered floppy disk morphs through glitch states into a wireframe cube with a glowing core, overlaid with cyberpunk HUD tracking labels throughout.",
+   "noteEn": "A 3D rendered floppy disk morphs through glitch states into a wireframe cube with a glowing core, overlaid with cyberpunk HUD tracking labels throughout.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@fredremotion",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/urfkjxt-breach-system-disk",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Experimental",
+    "3D",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Frederico Ferreira",
+    "handle": "@fredremotion",
+    "url": "https://x.com/fredremotion"
+   },
+   "x_post": "https://x.com/fredremotion/status/2127574655418728812",
+   "xsrc": {
+    "post": "https://x.com/fredremotion/status/2127574655418728812",
+    "author": "@fredremotion",
+    "likes": 427,
+    "bookmarks": 195,
+    "reposts": 34,
+    "impressions": 7333,
+    "date": "2026-12-01"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-skj9xg2-astronaut-portal-animation",
+   "name": "Astronaut Portal",
+   "url": "https://x.com/alex_barashkov/status/2127489097690427536",
+   "note": "A looping animated render of a 3D astronaut figure facing a glowing arched portal with a pulsing multicolor gradient, set against a black background.",
+   "noteEn": "A looping animated render of a 3D astronaut figure facing a glowing arched portal with a pulsing multicolor gradient, set against a black background.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@alex_barashkov",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "gradient"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/skj9xg2-astronaut-portal-animation",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Dark",
+    "Vibrant",
+    "Gradient"
+   ],
+   "author": {
+    "name": "Alex Barashkov",
+    "handle": "@alex_barashkov",
+    "url": "https://x.com/alex_barashkov"
+   },
+   "x_post": "https://x.com/alex_barashkov/status/2127489097690427536",
+   "xsrc": {
+    "post": "https://x.com/alex_barashkov/status/2127489097690427536",
+    "author": "@alex_barashkov",
+    "likes": 87,
+    "bookmarks": 9,
+    "reposts": 0,
+    "impressions": 2796,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-e4yk23h-morphing-tooltip-components",
+   "name": "Morphing Tooltips",
+   "url": "https://x.com/keviduk/status/2127773371941478877",
+   "note": "Eight dark tooltip variants covering label, multiline, list, icon, range, map, and progress use cases, each morphing into the next.",
+   "noteEn": "Eight dark tooltip variants covering label, multiline, list, icon, range, map, and progress use cases, each morphing into the next.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@keviduk",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/e4yk23h-morphing-tooltip-components",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Dark"
+   ],
+   "author": {
+    "name": "Kevin",
+    "handle": "@keviduk",
+    "url": "https://x.com/keviduk"
+   },
+   "x_post": "https://x.com/keviduk/status/2127773371941478877",
+   "xsrc": {
+    "post": "https://x.com/keviduk/status/2127773371941478877",
+    "author": "@keviduk",
+    "likes": 268,
+    "bookmarks": 191,
+    "reposts": 3,
+    "impressions": 5259,
+    "date": "2026-12-01"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-t3fj03r-ai-face-cursor-interaction",
+   "name": "AI Face",
+   "url": "https://marked.dev",
+   "note": "A minimal line-art AI avatar face that rotates toward the cursor and highlights blue when clicked, acting as an interactive UI element.",
+   "noteEn": "A minimal line-art AI avatar face that rotates toward the cursor and highlights blue when clicked, acting as an interactive UI element.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@noechague",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "site",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/t3fj03r-ai-face-cursor-interaction",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Geometric",
+    "Minimal",
+    "Light"
+   ],
+   "author": {
+    "name": "Noe",
+    "handle": "@noechague",
+    "url": "https://x.com/noechague"
+   },
+   "x_post": "https://x.com/noechague/status/2127477772360855850",
+   "xsrc": {
+    "post": "https://x.com/noechague/status/2127477772360855850",
+    "author": "@noechague",
+    "likes": 204,
+    "bookmarks": 180,
+    "reposts": 7,
+    "impressions": 9157,
+    "date": "2026-11-30"
+   },
+   "official": "https://marked.dev",
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-9o8elw9-pond-website-redesign",
+   "name": "Pond Website Redesign",
+   "url": "https://x.com/raphaelsalaja/status/2127762006115774770",
+   "note": "Updated landing page for Pond, a bookmark manager app, showing its hero headline and macOS interface with natural language search across a saved image library.",
+   "noteEn": "Updated landing page for Pond, a bookmark manager app, showing its hero headline and macOS interface with natural language search across a saved image library.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@raphaelsalaja",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/9o8elw9-pond-website-redesign",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Minimal",
+    "Light"
+   ],
+   "author": {
+    "name": "Raphael Salaja",
+    "handle": "@raphaelsalaja",
+    "url": "https://x.com/raphaelsalaja"
+   },
+   "x_post": "https://x.com/raphaelsalaja/status/2127762006115774770",
+   "xsrc": {
+    "post": "https://x.com/raphaelsalaja/status/2127762006115774770",
+    "author": "@raphaelsalaja",
+    "likes": 202,
+    "bookmarks": 123,
+    "reposts": 4,
+    "impressions": 7987,
+    "date": "2026-12-01"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-9ytatmc-aave-website-navigation",
+   "name": "Aave Website Navigation",
+   "url": "https://x.com/AnaArsonist/status/2127737170219958735",
+   "note": "The Aave website shown across blog, case study, and partners pages with smooth page-to-page transitions and a soft lavender palette throughout.",
+   "noteEn": "The Aave website shown across blog, case study, and partners pages with smooth page-to-page transitions and a soft lavender palette throughout.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@anaarsonist",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal",
+    "gradient"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/9ytatmc-aave-website-navigation",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Minimal",
+    "Light",
+    "Gradient"
+   ],
+   "author": {
+    "name": "ana howard",
+    "handle": "@anaarsonist",
+    "url": "https://x.com/anaarsonist"
+   },
+   "x_post": "https://x.com/AnaArsonist/status/2127737170219958735",
+   "xsrc": {
+    "post": "https://x.com/AnaArsonist/status/2127737170219958735",
+    "author": "@AnaArsonist",
+    "likes": 740,
+    "bookmarks": 516,
+    "reposts": 16,
+    "impressions": 23431,
+    "date": "2026-12-01"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rd-q44dx3t-remote-rebrand",
+   "name": "Remote Rebrand",
+   "url": "https://x.com/rebrandgallery/status/2127402462222954972",
+   "note": "Collins rebrand for Remote spans a custom rounded wordmark, vibrant multi-color palette, geometric cube motif, and applications across OOH, app icon, and product UI.",
+   "noteEn": "Collins rebrand for Remote spans a custom rounded wordmark, vibrant multi-color palette, geometric cube motif, and applications across OOH, app icon, and product UI.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@wearecollins",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/q44dx3t-remote-rebrand",
+   "rdkind": "Design",
+   "rdcat": "Branding",
+   "rdstyle": [
+    "Typographic",
+    "Geometric",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Rebrand",
+    "handle": "@wearecollins",
+    "url": "https://x.com/wearecollins"
+   },
+   "x_post": "https://x.com/rebrandgallery/status/2127402462222954972",
+   "xsrc": {
+    "post": "https://x.com/rebrandgallery/status/2127402462222954972",
+    "author": "@rebrandgallery",
+    "likes": 662,
+    "bookmarks": 390,
+    "reposts": 34,
+    "impressions": 22880,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-01",
+   "added": "2026-12-02"
   }
  ],
  "guides": [
@@ -198562,5 +199255,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T16:01Z"
+ "updatedAt": "2026-12-02T11:58Z"
 }
