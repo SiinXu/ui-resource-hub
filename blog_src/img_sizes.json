@@ -766,5 +766,21 @@
   "site-builders-let-coding-agents-in-snapshot-vs-session-cover": [
     1200,
     630
+  ],
+  "unlimited-svg-redraw-raster-assets-cleanup-1": [
+    1280,
+    800
+  ],
+  "unlimited-svg-redraw-raster-assets-cleanup-2": [
+    1200,
+    675
+  ],
+  "unlimited-svg-redraw-raster-assets-cleanup-3": [
+    1200,
+    675
+  ],
+  "unlimited-svg-redraw-raster-assets-cleanup-cover": [
+    1200,
+    630
   ]
 }

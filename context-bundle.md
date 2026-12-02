@@ -433,3 +433,4 @@ curl -s https://ui.incidental.site/api/resources.json | jq --arg d "$(date -u -d
 - Magic UI alternatives (and Aceternity alternatives) already in this Hub — https://ui.incidental.site/kb/note/blog-magic-ui-alternatives.md
 - Design changes now preview inside the chat: insist on real code, undoable steps and a draft you publish — https://ui.incidental.site/kb/note/blog-chat-previews-real-code-undo-publish.md
 - Site builders now let your coding agent in: snapshot round-trip or live session — https://ui.incidental.site/kb/note/blog-site-builders-let-coding-agents-in-snapshot-vs-session.md
+- Baidu’s Unlimited SVG redraws images as layered SVG: the cleanup pass before it ships in your UI — https://ui.incidental.site/kb/note/blog-unlimited-svg-redraw-raster-assets-cleanup.md

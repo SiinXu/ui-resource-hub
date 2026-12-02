@@ -1,0 +1,51 @@
+<p>12 月 1 日，百度文心多模态团队以 MIT 许可证开源了 <strong>Unlimited SVG</strong>。给它一张图片，比如截图、图表、户型图、插画或照片，它会写出一段 SVG 代码把这张图重画出来。模型基于 DeepSeek-OCR：编码器把 2048 × 2048 的图片压缩成 1,024 个视觉 token，混合专家解码器每个 token 只激活约 0.5B 参数，所以能以接近实时的速度写出超过 10,000 个 token 的 SVG。权重发布在 Hugging Face 和 GitHub（到 12 月 2 日约 1,800 星），另有一个演示 Space。不到一天，社区就做出了本地一键启动包（作者称 NVIDIA 显卡约需 8 GB 显存），以及面向 Apple Silicon 的量化 MLX 版本。</p><figure><img src="../../blog/img/unlimited-svg-redraw-raster-assets-cleanup-1.webp" alt="Unlimited SVG 项目页的案例：左边是一张城市街道照片，中间是正在绘制的 SVG 重画结果，右边是实时输出的 SVG 源代码" loading="lazy" decoding="async" width="1280" height="800"><figcaption>Unlimited SVG 项目页的案例：左边是一张城市街道照片，中间是正在绘制的 SVG 重画结果，右边是实时输出的 SVG 源代码 · 截图：Baidu ERNIE · Unlimited SVG Works（<a href="https://unlimited-svg.github.io/" rel="noopener" target="_blank">unlimited-svg.github.io</a>），2026-12-02 截取，版权归原站所有</figcaption></figure>
+<p>我们在 10 月写过“根据提示词生成 SVG”的工具。这次发布对应的是另一件事：<em>把你手上已有的位图素材，变成真正能用来做设计的矢量图。</em>百度宣传里关键的词不是“矢量”，而是“重画”。</p>
+<h2>描摹和重画：实际得到的是什么</h2>
+<p>VTracer、Potrace 这类传统描摹工具按颜色把像素分组，再沿每组的边缘拟合曲线。为了看清这对界面素材意味着什么，我们用 VTracer 1.0 的默认设置处理了一张自己画的 1024 × 768 界面卡片，上面有标题、一条折线图和两个按钮。结果是 <strong>98 条匿名路径，用了 80 种不同的填充色</strong>，因为每一处抗锯齿边缘都变成了一种单独的颜色。文件 35 KB，没有 <code>viewBox</code>，按钮上的文字也变成了形状。看上去没问题，但没有任何东西可以设置样式、跟随主题或做动画。</p>
+<p>Unlimited SVG 写出的是人会写的文件。百度演示 Space 自带的示例结果只有 <strong>1.4 KB</strong>：有 <code>viewBox</code>，有一个圆形画框的裁剪路径，还有九个分组，分别叫 <code>background</code>、<code>sky</code>、<code>sun</code>、<code>mountains</code>、<code>snowcap</code>、<code>foreground-ridge</code> 等。它的输入是另一张更简单的图，所以这不是一次基准测试。重点在于文件的<em>结构</em>：命名的分组可以用 CSS 选中，可以换成 Token 颜色，也可以单独做动画。</p>
+<p>细节仍然重要：</p>
+<ul><li><strong>输入。</strong>每张图都会被补边放到一块灰色的 2048 × 2048 画布上，透明像素会先合成到白色上。</li>
+<li><strong>温度。</strong>README 建议示意图、图表和需要精确几何的内容用 0–0.3，照片用 0.5–0.8。</li>
+<li><strong>坐标。</strong>演示自带的示例和 i10X 的独立测试，坐标空间都是 1024 单位，是输入画布的一半。</li>
+<li><strong>文字。</strong>在那次测试里，户型图上的房间名作为真正可编辑的 <code>&lt;text&gt;</code> 返回，但徽章上的文字变成了轮廓，无障碍标签也写错了。</li>
+<li><strong>命名。</strong>图层名由模型自己起，不一定合理：测试里有一个分组莫名其妙地叫“diagonal-countermeasure”。</li></ul><figure><img src="../../blog/img/unlimited-svg-redraw-raster-assets-cleanup-2.webp" alt="两个 SVG 文件的对比：VTracer 处理我们的界面卡片，得到 98 条匿名路径、80 种颜色、35 KB、没有 viewBox、文字变成形状；Unlimited SVG 演示自带的示例结果只有 1.4 KB，有 viewBox 和命名分组，但也有白色背景形状、写死的十六进制颜色和固定尺寸" loading="lazy" decoding="async" width="1200" height="675"><figcaption>两个 SVG 文件的对比：VTracer 处理我们的界面卡片，得到 98 条匿名路径、80 种颜色、35 KB、没有 viewBox、文字变成形状；Unlimited SVG 演示自带的示例结果只有 1.4 KB，有 viewBox 和命名分组，但也有白色背景形状、写死的十六进制颜色和固定尺寸 · 示意图：UI Hub 原创，CC BY 4.0</figcaption></figure>
+<p>12 月 2 日我们想用公开的演示 Space 跑一下自己的卡片，但它拒绝了匿名运行，因为请求的 GPU 时长超过了免费 ZeroGPU 的上限。如果要依赖它，请准备在本地运行。</p>
+<h2>我们的看法</h2>
+<p><strong>在界面工作里，最有价值的用法是迁移旧素材。</strong>每个产品都有旧文档里的 PNG 示意图、源文件早已丢失的插画，以及几年前按单一尺寸导出的图标。带命名图层的重画能把它们变成跟随主题的素材。这是实实在在的收获，而本地小模型让整批处理一个文件夹也足够便宜。</p>
+<p><strong>已有矢量源、或者有规范约束的图形，不要用它。</strong>如果你有官方的 Logo SVG，就用官方文件，因为重画只是对品牌几何的近似。一套图标共享网格、描边粗细和圆角，模型重画一张 PNG 时守不住这些规则，应该从你的图标库里挑一个匹配的。照片会变成很大的文件，看起来像色调分离的油画。</p>
+<p><strong>“可编辑”不等于“能进你的设计系统”。</strong>示例文件就体现了这一点：颜色是写死的十六进制值，所有内容下面垫着一个白色背景形状，宽高是固定的，而像 <code>round-scene</code> 这样的 id，同一个 SVG 在页面上内联两次就会冲突。这些都不是 bug，而是“忠实的图片”和“组件”之间的差距，补上它是设计系统的工作。</p>
+<p><strong>本地运行适合客户项目，但有两点要注意。</strong>素材不离开你的机器，这对未发布的产品很重要。但官方方式用 <code>trust_remote_code</code> 加载模型，会运行厂商提供的代码，所以请放在容器或隔离的机器里。另外，MIT 许可证覆盖的是模型，不是你的输入。把别人的插画重画一遍，并不会让它变成你的。</p>
+<h2>怎样做清理</h2>
+<ol><li><strong>准备输入。</strong>把图裁到素材边缘，尽量接近正方形，这样画布上的灰色补边更少。放在纯色背景上，并记住透明区域会变成白色。</li>
+<li><strong>选温度。</strong>图标、示意图、图表和界面用 0。只有照片才调高，并且同一个文件跑两次，看结果是否稳定。</li>
+<li><strong>删掉不属于素材的部分。</strong>删除背景形状和补边带来的色带。放大检查边缘，看有没有残留的细条。</li>
+<li><strong>修好画框。</strong>保留 <code>viewBox</code>，去掉固定的 <code>width</code> 和 <code>height</code>，让 CSS 决定尺寸。如果坐标必须和原图一致，就从 1024 单位的空间换算回去。如果用 SVGO，不要开启 <code>removeViewBox</code>。</li>
+<li><strong>把颜色映射到 Token。</strong>先合并相近的颜色，再把十六进制值换成 <code>currentColor</code> 或 <code>var(--accent)</code> 这样的 CSS 变量。在浅色和深色主题下都检查一遍。</li>
+<li><strong>重命名并给 id 加前缀。</strong>分组名要说明画的是什么。用 SVGO 的 <code>prefixIds</code> 或构建步骤，确保同一页面上的两份副本不会共用同一个裁剪路径或渐变 id。</li>
+<li><strong>把文字从图里拿出来。</strong>界面文字应该放在 HTML 里，才能翻译、被读屏读出、跟随字号缩放。删掉变成轮廓的文字，改用真正的文本。如果返回的是 <code>&lt;text&gt;</code>，检查措辞和字体。</li>
+<li><strong>自己设置无障碍属性。</strong>装饰性图形加 <code>aria-hidden="true"</code>。有含义的图形加 <code>role="img"</code> 和一个由你来写的 <code>&lt;title&gt;</code>，不要用模型猜的标签。</li>
+<li><strong>目视对比。</strong>把清理后的 SVG 和原图并排放，看 1× 和 2×、390px 和 1280px、两套主题。把源 PNG 和 SVG 一起提交，下次重画时从同一份输入开始。</li></ol>
+<figure><img src="../../blog/img/unlimited-svg-redraw-raster-assets-cleanup-3.webp" alt="四格网格，列出清理步骤：删除背景和补边形状；保留 viewBox、去掉固定尺寸；把颜色映射到 Token 或 currentColor；重命名并给 id 加前缀，同时把文字移到 HTML 并设置无障碍属性" loading="lazy" decoding="async" width="1200" height="675"><figcaption>四格网格，列出清理步骤：删除背景和补边形状；保留 viewBox、去掉固定尺寸；把颜色映射到 Token 或 currentColor；重命名并给 id 加前缀，同时把文字移到 HTML 并设置无障碍属性 · 示意图：UI Hub 原创，CC BY 4.0</figcaption></figure><h2>检查清单：让 AI 重画的 SVG 能放进界面</h2>
+<ul><li>这是没有矢量源的旧素材，而不是 Logo 或图标库里的图标吗？</li>
+<li>输入是否已裁剪、接近正方形、放在纯色背景上，界面素材是否用了温度 0？</li>
+<li>背景形状和补边色带删掉了吗？</li>
+<li>文件是否保留了 <code>viewBox</code>，并去掉了固定宽高？</li>
+<li>颜色是否已合并并映射到 Token 或 <code>currentColor</code>，两套主题都检查过吗？</li>
+<li>分组名有意义吗？id 加了前缀、内联时不会冲突吗？</li>
+<li>界面文字是真正的 HTML 文本，而不是轮廓吗？</li>
+<li>图形要么 <code>aria-hidden</code>，要么有一个你自己写的 <code>&lt;title&gt;</code> 吗？</li>
+<li>模型是在隔离环境里运行的吗？你拥有输入图片的权利吗？</li></ul>
+<pre><code># 把 AI 重画的 SVG 交给编程智能体时一起贴上
+清理这个 SVG，让它能放进我们的界面。不要改动图形本身。
+1. 删除铺满画布的背景形状和补边色带。
+2. 保留 viewBox，去掉固定的 width 和 height。
+3. 合并差异小于 3% 的颜色，把每种颜色映射到现有 Token
+   （var(--…)）或 currentColor。没有对应 Token 的颜色列出来，
+   不要自己新增。
+4. 按画的内容重命名分组，给每个 id 加上 "{素材名}-" 前缀，
+   保证内联多份时不会冲突。
+5. 删除被画成轮廓的文字，把文字内容告诉我，我会放进 HTML。
+6. 除非我说明图形有含义，否则加上 aria-hidden="true"。
+完成后：给出清理前后在浅色和深色下 1x 与 2x 的对比，
+并报告清理前后的文件大小。</code></pre>
+<p>UI Hub 相关阅读：<a href="../ai-svg-for-ui-ideogram-vector/">给界面用的 AI 矢量图，以及 SVG 上线前要查什么</a>、<a href="../figma-agent-vector-strokes-icons/">智能体画出带真实描边的矢量图</a>、<a href="../design-tokens-for-agents/">给智能体的设计 Token</a>，以及<a href="../dark-mode-done-right/">把深色模式做对</a>。</p>

@@ -4427,4 +4427,130 @@ When you finish:
 <p>UI Hub 相关阅读：<a href="../ai-design-tool-shutdowns-keep-work-portable/">让设计成果随时能带走</a>、<a href="../agents-drive-design-tools-framer-weave-app-studio/">设计工具开始听智能体指挥</a>、<a href="../lint-agents-onto-your-design-system/">用 lint 把智能体拉回设计系统</a>，以及<a href="../chat-previews-real-code-undo-publish/">坚持要真代码、可撤销的步骤和自己发布的草稿</a>。</p>""",
  refs=[('How to export a Wix Studio Two site to React and import it back','Deborah Dagan Boucai · Wix Studio Blog','https://www.wix.com/studio/blog/wix-studio-two-export-import-react'),('Wix Introduces Studio Two, a Truly Open, AI-Native Visual Editor for Professional Web Creation','Wix Press Room','https://www.wix.com/press-room/home/post/wix-introduces-studio-two-a-truly-open-ai-native-visual-editor-for-professional-web-creation'),('Meet Wix Studio Two: The Open, AI-Native Editor','Gali Erez · Wix Blog','https://www.wix.com/blog/meet-wix-studio-two'),('Wix Studio Two Japanese launch announcement (1 Dec 2026)','Wix.com Ltd. · PR TIMES','https://prtimes.jp/main/html/rd/p/000000079.000025208.html'),('Studio.Drop official release (1 Dec 2026, Japanese)','Studio Inc. · Studio.Drop','https://drop.studio.design/ja/whats-new/261201-official-release'),('Permissions (Japanese)','Studio.Drop','https://drop.studio.design/ja/product/permissions/'),('Rules (Japanese)','Studio.Drop','https://drop.studio.design/ja/product/rules/'),('Skills (Japanese)','Studio.Drop','https://drop.studio.design/ja/product/skill/'),('Editing with your own AI over MCP (Japanese)','Studio.Drop Help','https://drop.studio.design/help/mcp')]),
 
+dict(slug='unlimited-svg-redraw-raster-assets-cleanup', date='2026-12-02', cat='tools', series=None, featured=True, tags=['Unlimited SVG','Baidu ERNIE','SVG','image to vector','open source','icons'],
+ t=T('Baidu’s Unlimited SVG redraws images as layered SVG: the cleanup pass before it ships in your UI',
+     '百度 Unlimited SVG 把图片重画成分层 SVG：放进界面之前的清理流程',
+     '百度 Unlimited SVG 把圖片重畫成分層 SVG：放進介面之前的清理流程',
+     '百度のUnlimited SVGは画像をレイヤー付きSVGに描き直す：UIに入れる前のクリーンアップ手順',
+     '바이두 Unlimited SVG는 이미지를 레이어가 있는 SVG로 다시 그린다: UI에 넣기 전 정리 단계',
+     'Unlimited SVG Baidu melukis semula imej sebagai SVG berlapis: langkah pembersihan sebelum ia masuk ke UI anda',
+     'Unlimited SVG của Baidu vẽ lại ảnh thành SVG nhiều lớp: bước dọn dẹp trước khi đưa vào giao diện',
+     'Unlimited SVG de Baidu redessine les images en SVG à calques : le nettoyage avant de l’intégrer à votre interface',
+     'Unlimited SVG de Baidu redibuja imágenes como SVG por capas: la limpieza antes de llevarlo a tu interfaz',
+     'Baidus Unlimited SVG zeichnet Bilder als geschichtetes SVG neu: die Aufräumrunde, bevor es in Ihre UI kommt'),
+ s=T('On 1 December Baidu’s ERNIE team open-sourced Unlimited SVG under the MIT licence: a small model (about 0.5B active parameters) that redraws a screenshot, diagram or illustration as SVG code with named layers, and within a day there were local launchers and Apple Silicon ports. We compared what a classic tracer and a redraw actually return, then wrote the cleanup pass an AI-redrawn SVG needs before it belongs in an interface: background, viewBox, colour tokens, ids, text and accessibility. Our take, a checklist and a prompt.',
+     '12 月 1 日，百度文心团队以 MIT 许可证开源了 Unlimited SVG：一个激活参数约 0.5B 的小模型，能把截图、示意图或插画重画成带命名图层的 SVG 代码；不到一天，社区就做出了本地一键启动包和 Apple Silicon 版本。我们比较了传统描摹工具和“重画”实际给出的文件，并整理出 AI 重画的 SVG 放进界面前需要的清理流程：背景、viewBox、颜色 Token、id、文字和无障碍。附我们的看法、检查清单和提示词。',
+     '12 月 1 日，百度文心團隊以 MIT 授權開源了 Unlimited SVG：一個啟用參數約 0.5B 的小模型，能把截圖、示意圖或插畫重畫成帶命名圖層的 SVG 程式碼；不到一天，社群就做出了本機一鍵啟動包和 Apple Silicon 版本。我們比較了傳統描摹工具和「重畫」實際給出的檔案，並整理出 AI 重畫的 SVG 放進介面前需要的清理流程：背景、viewBox、顏色 Token、id、文字和無障礙。附我們的看法、檢查清單和提示詞。',
+     '12月1日、百度のERNIEチームはUnlimited SVGをMITライセンスで公開した。アクティブパラメータ約0.5Bの小さなモデルで、スクリーンショットや図、イラストを名前付きレイヤーを持つSVGコードに描き直す。1日もたたずにローカル用ランチャーやApple Silicon版も登場した。従来のトレースツールと「描き直し」が実際に返すファイルを比べ、AIが描き直したSVGをUIに入れる前に必要なクリーンアップ（背景、viewBox、カラートークン、id、テキスト、アクセシビリティ）をまとめた。私たちの見方、チェックリストとプロンプト付き。',
+     '12월 1일 바이두 ERNIE 팀이 Unlimited SVG를 MIT 라이선스로 공개했다. 활성 파라미터 약 0.5B의 작은 모델로, 스크린샷·다이어그램·일러스트를 이름 붙은 레이어가 있는 SVG 코드로 다시 그린다. 하루도 안 돼 로컬 실행 런처와 Apple Silicon 포트가 나왔다. 기존 트레이서와 ‘다시 그리기’가 실제로 내놓는 파일을 비교하고, AI가 다시 그린 SVG를 인터페이스에 넣기 전에 필요한 정리 단계(배경, viewBox, 색상 토큰, id, 텍스트, 접근성)를 정리했다. 우리의 견해, 체크리스트와 프롬프트 포함.',
+     'Pada 1 Disember pasukan ERNIE Baidu menjadikan Unlimited SVG sumber terbuka di bawah lesen MIT: model kecil (kira-kira 0.5B parameter aktif) yang melukis semula tangkapan skrin, rajah atau ilustrasi sebagai kod SVG dengan lapisan bernama, dan dalam sehari sudah ada pelancar tempatan dan port Apple Silicon. Kami membandingkan apa yang sebenarnya dihasilkan oleh penjejak klasik dan lukisan semula, kemudian menulis langkah pembersihan yang diperlukan SVG lukisan semula AI sebelum masuk ke antara muka: latar, viewBox, token warna, id, teks dan kebolehcapaian. Pandangan kami, senarai semak dan prompt.',
+     'Ngày 1/12, nhóm ERNIE của Baidu mở mã nguồn Unlimited SVG theo giấy phép MIT: một mô hình nhỏ (khoảng 0,5B tham số hoạt động) vẽ lại ảnh chụp màn hình, sơ đồ hay minh hoạ thành mã SVG có các lớp được đặt tên; chưa đầy một ngày đã có trình chạy cục bộ và bản cho Apple Silicon. Chúng tôi so sánh file mà công cụ trace truyền thống và cách “vẽ lại” thực sự trả về, rồi viết bước dọn dẹp mà SVG do AI vẽ lại cần trước khi vào giao diện: nền, viewBox, token màu, id, chữ và khả năng truy cập. Kèm nhận định, checklist và prompt.',
+     'Le 1er décembre, l’équipe ERNIE de Baidu a publié Unlimited SVG en open source sous licence MIT : un petit modèle (environ 0,5 Md de paramètres actifs) qui redessine une capture, un schéma ou une illustration en code SVG avec des calques nommés ; en un jour sont apparus des lanceurs locaux et des portages Apple Silicon. Nous avons comparé ce que rendent réellement un vectoriseur classique et un redessin, puis écrit le nettoyage qu’un SVG redessiné par IA demande avant d’entrer dans une interface : fond, viewBox, tokens de couleur, ids, texte et accessibilité. Notre avis, une checklist et un prompt.',
+     'El 1 de diciembre el equipo ERNIE de Baidu publicó Unlimited SVG como código abierto con licencia MIT: un modelo pequeño (unos 0,5B de parámetros activos) que redibuja una captura, un diagrama o una ilustración como código SVG con capas con nombre; en un día ya había lanzadores locales y versiones para Apple Silicon. Comparamos lo que devuelven de verdad un vectorizador clásico y un redibujado, y escribimos la limpieza que necesita un SVG redibujado por IA antes de entrar en una interfaz: fondo, viewBox, tokens de color, ids, texto y accesibilidad. Nuestra opinión, una checklist y un prompt.',
+     'Am 1. Dezember hat Baidus ERNIE-Team Unlimited SVG unter MIT-Lizenz als Open Source veröffentlicht: ein kleines Modell (rund 0,5 Mrd. aktive Parameter), das Screenshots, Diagramme oder Illustrationen als SVG-Code mit benannten Ebenen neu zeichnet; binnen eines Tages gab es lokale Starter und Apple-Silicon-Portierungen. Wir haben verglichen, was ein klassischer Vektorisierer und ein Neuzeichnen tatsächlich liefern, und die Aufräumrunde beschrieben, die ein KI-neu gezeichnetes SVG vor dem Einsatz in einer Oberfläche braucht: Hintergrund, viewBox, Farb-Tokens, IDs, Text und Barrierefreiheit. Unsere Einschätzung, eine Checkliste und ein Prompt.'),
+ en="""<p>On 1 December the ERNIE multimodal team at Baidu open-sourced <strong>Unlimited SVG</strong> under the MIT licence. You give it a picture, such as a screenshot, a chart, a floor plan, an illustration or a photo, and it writes SVG code that redraws it. The model is built on DeepSeek-OCR. Its encoder squeezes a 2048 × 2048 image into 1,024 vision tokens, and a mixture-of-experts decoder activates only about 0.5B parameters per token, so it can keep writing past 10,000 tokens of SVG at interactive speed. Weights are on Hugging Face and GitHub (about 1,800 stars by 2 December), with a demo Space. Within a day the community had shipped a one-click local launcher that its author says needs around 8 GB of VRAM on NVIDIA cards, and quantised MLX ports for Apple Silicon.</p>
+<p>We covered prompt-to-SVG generators in October. This release matters for a different job: <em>turning raster assets you already have into vectors you can actually design with.</em> The interesting word in Baidu’s pitch is not “vector” but “redraw”.</p>
+<h2>Trace versus redraw: what actually comes back</h2>
+<p>Classic tracers such as VTracer or Potrace group pixels by colour and fit curves around each group. To see what that means for UI assets, we ran VTracer 1.0 with default settings on a 1024 × 768 interface card we drew ourselves: a title, a line chart and two buttons. The result was <strong>98 anonymous paths in 80 different fill colours</strong>, because every anti-aliased edge became a colour of its own. The file was 35 KB with no <code>viewBox</code>, and the button labels came back as shapes. It looks right, but there is nothing to style, theme or animate.</p>
+<p>Unlimited SVG writes the file a person would write. The example result that ships with Baidu’s demo Space is <strong>1.4 KB</strong>: a <code>viewBox</code>, a clip path for the round frame, and nine groups named <code>background</code>, <code>sky</code>, <code>sun</code>, <code>mountains</code>, <code>snowcap</code>, <code>foreground-ridge</code> and so on. The input is a different and simpler image, so this is not a benchmark. The point is the <em>shape</em> of the file. Named groups are things you can select with CSS, recolour with a token or animate on their own.</p>
+<p>The details still matter:</p>
+<ul><li><strong>Input.</strong> Every image is padded onto a grey 2048 × 2048 canvas, and transparent pixels are flattened onto white first.</li>
+<li><strong>Temperature.</strong> The README suggests 0–0.3 for diagrams, charts and anything with exact geometry, and 0.5–0.8 for photos.</li>
+<li><strong>Coordinates.</strong> Both the bundled sample and an independent test by i10X came back in a 1024-unit space, half the input canvas.</li>
+<li><strong>Text.</strong> In that test, floor-plan labels came back as real, editable <code>&lt;text&gt;</code>, but a badge wordmark came back as outlines with a wrong accessible label.</li>
+<li><strong>Names.</strong> The model names its own layers, and not always sensibly: one group in the test was called “diagonal-countermeasure”.</li></ul>
+<p>We tried to run our own card through the public demo Space on 2 December, but it refused anonymous runs because the requested GPU time was above the free ZeroGPU limit. Plan on running it locally if you depend on it.</p>
+<h2>Our take</h2>
+<p><strong>The best use in interface work is migrating legacy assets.</strong> Every product has PNG diagrams in old docs, illustrations whose source files are gone and icons exported years ago at one size. A redraw with named layers turns those into assets that follow your theme. That is a real gain, and a small local model makes it cheap enough to run on a whole folder.</p>
+<p><strong>Do not use it where a vector already exists, or where a system governs the drawing.</strong> If you have the official logo SVG, use it, because a redraw is an approximation of brand geometry. Icons in a set share a grid, stroke width and corner radius. A model redrawing one PNG will not hold those rules, so pick a matching icon from your set instead. Photos become heavy files that look like posterised paintings.</p>
+<p><strong>“Editable” is not “ready for your system”.</strong> The sample shows the pattern. Colours are hard-coded hex, a white background shape sits under everything, the width and height are fixed, and an id like <code>round-scene</code> will collide when the same SVG is inlined twice on one page. None of this is a bug. It is the gap between a faithful picture and a component, and closing it is a design-system task.</p>
+<p><strong>Local is good for client work, with two caveats.</strong> Assets never leave your machine, which matters for unreleased products. But the official path loads the model with <code>trust_remote_code</code>, which runs the vendor’s code, so use a container or a sandboxed machine. The MIT licence also covers the model, not your input. Redrawing someone else’s illustration does not make it yours.</p>
+<h2>How to run the cleanup pass</h2>
+<ol><li><strong>Prepare the input.</strong> Crop tightly to the asset and keep it close to square so less of the canvas is grey padding. Put it on a flat background, and remember that transparency turns white.</li>
+<li><strong>Pick the temperature.</strong> Use 0 for icons, diagrams, charts and UI. Raise it only for photos, and run the same file twice to see how stable the result is.</li>
+<li><strong>Delete what is not the asset.</strong> Remove the background shape and any bands from the padding. Check the edges at high zoom for leftover slivers.</li>
+<li><strong>Fix the frame.</strong> Keep the <code>viewBox</code> and drop the fixed <code>width</code> and <code>height</code> so CSS sizes the graphic. If coordinates must match the original, scale them back from the 1024-unit space. If you run SVGO, do not enable <code>removeViewBox</code>.</li>
+<li><strong>Map colours to tokens.</strong> Merge near-duplicate colours, then replace hex values with <code>currentColor</code> or CSS variables such as <code>var(--accent)</code>. Check the result in light and dark themes.</li>
+<li><strong>Rename and prefix ids.</strong> Give groups names that describe what they are. Use SVGO’s <code>prefixIds</code> or a build step so two copies on one page never share a clip path or gradient id.</li>
+<li><strong>Move words out of the drawing.</strong> Interface text belongs in HTML, where it can be translated, read and resized. Delete outlined labels and set them as real text. If <code>&lt;text&gt;</code> came back, check the wording and font.</li>
+<li><strong>Set accessibility yourself.</strong> Mark decorative graphics <code>aria-hidden="true"</code>. Give meaningful ones <code>role="img"</code> and a <code>&lt;title&gt;</code> that you write, not the label the model guessed.</li>
+<li><strong>Compare visually.</strong> Put the cleaned SVG next to the original at 1× and 2×, at 390px and 1280px, in both themes. Commit the source PNG next to the SVG so the next redraw starts from the same input.</li></ol>
+<h2>Checklist: an AI-redrawn SVG ready for an interface</h2>
+<ul><li>Is this a legacy asset with no vector source, rather than a logo or an icon from a set?</li>
+<li>Was the input cropped, near square and on a flat background, at temperature 0 for UI work?</li>
+<li>Are the background shape and padding bands gone?</li>
+<li>Does the file keep its <code>viewBox</code>, with no fixed width or height?</li>
+<li>Are colours merged and mapped to tokens or <code>currentColor</code>, and checked in both themes?</li>
+<li>Are group names meaningful and ids prefixed, so nothing collides when inlined?</li>
+<li>Is interface text real HTML text rather than outlines?</li>
+<li>Is it either <code>aria-hidden</code> or labelled with a <code>&lt;title&gt;</code> you wrote?</li>
+<li>Was the model run in a sandbox, and do you have the rights to the input image?</li></ul>
+<pre><code># Paste into your coding agent with an AI-redrawn SVG
+Clean this SVG so it can ship in our UI. Do not change the drawing.
+1. Remove any full-canvas background shape and padding bands.
+2. Keep the viewBox; remove fixed width and height.
+3. Merge colours that differ by less than 3% and map each one to
+   an existing token (var(--…)) or currentColor. List any colour
+   that has no token instead of inventing one.
+4. Rename groups to describe what they draw, and prefix every id
+   with "{asset-name}-" so inlined copies cannot collide.
+5. Delete text that was drawn as outlines; tell me the words so
+   I can set them in HTML.
+6. Add aria-hidden="true" unless I say the graphic carries meaning.
+When you finish: show the before and after at 1x and 2x in light
+and dark, and report the file size before and after.</code></pre>
+<p>Related on UI Hub: <a href="../ai-svg-for-ui-ideogram-vector/">AI vectors for UI and the checks before an SVG ships</a>, <a href="../figma-agent-vector-strokes-icons/">agent-drawn vectors with real strokes</a>, <a href="../design-tokens-for-agents/">design tokens for agents</a> and <a href="../dark-mode-done-right/">dark mode done right</a>.</p>""",
+ zh="""<p>12 月 1 日，百度文心多模态团队以 MIT 许可证开源了 <strong>Unlimited SVG</strong>。给它一张图片，比如截图、图表、户型图、插画或照片，它会写出一段 SVG 代码把这张图重画出来。模型基于 DeepSeek-OCR：编码器把 2048 × 2048 的图片压缩成 1,024 个视觉 token，混合专家解码器每个 token 只激活约 0.5B 参数，所以能以接近实时的速度写出超过 10,000 个 token 的 SVG。权重发布在 Hugging Face 和 GitHub（到 12 月 2 日约 1,800 星），另有一个演示 Space。不到一天，社区就做出了本地一键启动包（作者称 NVIDIA 显卡约需 8 GB 显存），以及面向 Apple Silicon 的量化 MLX 版本。</p>
+<p>我们在 10 月写过“根据提示词生成 SVG”的工具。这次发布对应的是另一件事：<em>把你手上已有的位图素材，变成真正能用来做设计的矢量图。</em>百度宣传里关键的词不是“矢量”，而是“重画”。</p>
+<h2>描摹和重画：实际得到的是什么</h2>
+<p>VTracer、Potrace 这类传统描摹工具按颜色把像素分组，再沿每组的边缘拟合曲线。为了看清这对界面素材意味着什么，我们用 VTracer 1.0 的默认设置处理了一张自己画的 1024 × 768 界面卡片，上面有标题、一条折线图和两个按钮。结果是 <strong>98 条匿名路径，用了 80 种不同的填充色</strong>，因为每一处抗锯齿边缘都变成了一种单独的颜色。文件 35 KB，没有 <code>viewBox</code>，按钮上的文字也变成了形状。看上去没问题，但没有任何东西可以设置样式、跟随主题或做动画。</p>
+<p>Unlimited SVG 写出的是人会写的文件。百度演示 Space 自带的示例结果只有 <strong>1.4 KB</strong>：有 <code>viewBox</code>，有一个圆形画框的裁剪路径，还有九个分组，分别叫 <code>background</code>、<code>sky</code>、<code>sun</code>、<code>mountains</code>、<code>snowcap</code>、<code>foreground-ridge</code> 等。它的输入是另一张更简单的图，所以这不是一次基准测试。重点在于文件的<em>结构</em>：命名的分组可以用 CSS 选中，可以换成 Token 颜色，也可以单独做动画。</p>
+<p>细节仍然重要：</p>
+<ul><li><strong>输入。</strong>每张图都会被补边放到一块灰色的 2048 × 2048 画布上，透明像素会先合成到白色上。</li>
+<li><strong>温度。</strong>README 建议示意图、图表和需要精确几何的内容用 0–0.3，照片用 0.5–0.8。</li>
+<li><strong>坐标。</strong>演示自带的示例和 i10X 的独立测试，坐标空间都是 1024 单位，是输入画布的一半。</li>
+<li><strong>文字。</strong>在那次测试里，户型图上的房间名作为真正可编辑的 <code>&lt;text&gt;</code> 返回，但徽章上的文字变成了轮廓，无障碍标签也写错了。</li>
+<li><strong>命名。</strong>图层名由模型自己起，不一定合理：测试里有一个分组莫名其妙地叫“diagonal-countermeasure”。</li></ul>
+<p>12 月 2 日我们想用公开的演示 Space 跑一下自己的卡片，但它拒绝了匿名运行，因为请求的 GPU 时长超过了免费 ZeroGPU 的上限。如果要依赖它，请准备在本地运行。</p>
+<h2>我们的看法</h2>
+<p><strong>在界面工作里，最有价值的用法是迁移旧素材。</strong>每个产品都有旧文档里的 PNG 示意图、源文件早已丢失的插画，以及几年前按单一尺寸导出的图标。带命名图层的重画能把它们变成跟随主题的素材。这是实实在在的收获，而本地小模型让整批处理一个文件夹也足够便宜。</p>
+<p><strong>已有矢量源、或者有规范约束的图形，不要用它。</strong>如果你有官方的 Logo SVG，就用官方文件，因为重画只是对品牌几何的近似。一套图标共享网格、描边粗细和圆角，模型重画一张 PNG 时守不住这些规则，应该从你的图标库里挑一个匹配的。照片会变成很大的文件，看起来像色调分离的油画。</p>
+<p><strong>“可编辑”不等于“能进你的设计系统”。</strong>示例文件就体现了这一点：颜色是写死的十六进制值，所有内容下面垫着一个白色背景形状，宽高是固定的，而像 <code>round-scene</code> 这样的 id，同一个 SVG 在页面上内联两次就会冲突。这些都不是 bug，而是“忠实的图片”和“组件”之间的差距，补上它是设计系统的工作。</p>
+<p><strong>本地运行适合客户项目，但有两点要注意。</strong>素材不离开你的机器，这对未发布的产品很重要。但官方方式用 <code>trust_remote_code</code> 加载模型，会运行厂商提供的代码，所以请放在容器或隔离的机器里。另外，MIT 许可证覆盖的是模型，不是你的输入。把别人的插画重画一遍，并不会让它变成你的。</p>
+<h2>怎样做清理</h2>
+<ol><li><strong>准备输入。</strong>把图裁到素材边缘，尽量接近正方形，这样画布上的灰色补边更少。放在纯色背景上，并记住透明区域会变成白色。</li>
+<li><strong>选温度。</strong>图标、示意图、图表和界面用 0。只有照片才调高，并且同一个文件跑两次，看结果是否稳定。</li>
+<li><strong>删掉不属于素材的部分。</strong>删除背景形状和补边带来的色带。放大检查边缘，看有没有残留的细条。</li>
+<li><strong>修好画框。</strong>保留 <code>viewBox</code>，去掉固定的 <code>width</code> 和 <code>height</code>，让 CSS 决定尺寸。如果坐标必须和原图一致，就从 1024 单位的空间换算回去。如果用 SVGO，不要开启 <code>removeViewBox</code>。</li>
+<li><strong>把颜色映射到 Token。</strong>先合并相近的颜色，再把十六进制值换成 <code>currentColor</code> 或 <code>var(--accent)</code> 这样的 CSS 变量。在浅色和深色主题下都检查一遍。</li>
+<li><strong>重命名并给 id 加前缀。</strong>分组名要说明画的是什么。用 SVGO 的 <code>prefixIds</code> 或构建步骤，确保同一页面上的两份副本不会共用同一个裁剪路径或渐变 id。</li>
+<li><strong>把文字从图里拿出来。</strong>界面文字应该放在 HTML 里，才能翻译、被读屏读出、跟随字号缩放。删掉变成轮廓的文字，改用真正的文本。如果返回的是 <code>&lt;text&gt;</code>，检查措辞和字体。</li>
+<li><strong>自己设置无障碍属性。</strong>装饰性图形加 <code>aria-hidden="true"</code>。有含义的图形加 <code>role="img"</code> 和一个由你来写的 <code>&lt;title&gt;</code>，不要用模型猜的标签。</li>
+<li><strong>目视对比。</strong>把清理后的 SVG 和原图并排放，看 1× 和 2×、390px 和 1280px、两套主题。把源 PNG 和 SVG 一起提交，下次重画时从同一份输入开始。</li></ol>
+<h2>检查清单：让 AI 重画的 SVG 能放进界面</h2>
+<ul><li>这是没有矢量源的旧素材，而不是 Logo 或图标库里的图标吗？</li>
+<li>输入是否已裁剪、接近正方形、放在纯色背景上，界面素材是否用了温度 0？</li>
+<li>背景形状和补边色带删掉了吗？</li>
+<li>文件是否保留了 <code>viewBox</code>，并去掉了固定宽高？</li>
+<li>颜色是否已合并并映射到 Token 或 <code>currentColor</code>，两套主题都检查过吗？</li>
+<li>分组名有意义吗？id 加了前缀、内联时不会冲突吗？</li>
+<li>界面文字是真正的 HTML 文本，而不是轮廓吗？</li>
+<li>图形要么 <code>aria-hidden</code>，要么有一个你自己写的 <code>&lt;title&gt;</code> 吗？</li>
+<li>模型是在隔离环境里运行的吗？你拥有输入图片的权利吗？</li></ul>
+<pre><code># 把 AI 重画的 SVG 交给编程智能体时一起贴上
+清理这个 SVG，让它能放进我们的界面。不要改动图形本身。
+1. 删除铺满画布的背景形状和补边色带。
+2. 保留 viewBox，去掉固定的 width 和 height。
+3. 合并差异小于 3% 的颜色，把每种颜色映射到现有 Token
+   （var(--…)）或 currentColor。没有对应 Token 的颜色列出来，
+   不要自己新增。
+4. 按画的内容重命名分组，给每个 id 加上 "{素材名}-" 前缀，
+   保证内联多份时不会冲突。
+5. 删除被画成轮廓的文字，把文字内容告诉我，我会放进 HTML。
+6. 除非我说明图形有含义，否则加上 aria-hidden="true"。
+完成后：给出清理前后在浅色和深色下 1x 与 2x 的对比，
+并报告清理前后的文件大小。</code></pre>
+<p>UI Hub 相关阅读：<a href="../ai-svg-for-ui-ideogram-vector/">给界面用的 AI 矢量图，以及 SVG 上线前要查什么</a>、<a href="../figma-agent-vector-strokes-icons/">智能体画出带真实描边的矢量图</a>、<a href="../design-tokens-for-agents/">给智能体的设计 Token</a>，以及<a href="../dark-mode-done-right/">把深色模式做对</a>。</p>""",
+ refs=[('Unlimited SVG Works: Trace On (project page)','Baidu ERNIE Multimodal Team','https://unlimited-svg.github.io/'),('baidu/Unlimited-SVG','Baidu · GitHub','https://github.com/baidu/Unlimited-SVG'),('baidu/Unlimited-SVG model card','Baidu · Hugging Face','https://huggingface.co/baidu/Unlimited-SVG'),('Unlimited SVG Studio (demo Space)','Baidu · Hugging Face Spaces','https://huggingface.co/spaces/baidu/Unlimited-SVG'),('Introducing Unlimited SVG (1 Dec 2026)','Baidu Research · X','https://x.com/BaiduResearch/status/2127642642498666781'),('Baidu opens image-to-vector model built on DeepSeek-OCR','TechNode','https://technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr/'),('Baidu Unlimited SVG tested: image to SVG','i10X News','https://i10x.ai/news/baidu-ernie-unlimited-svg-open-source-image-to-svg-model-tested'),('Unlimited SVG local 1-click launcher','cocktail peanut · X','https://x.com/cocktailpeanut/status/2127900287406837788'),('mlx-unlimited-svg','vanch007 · GitHub','https://github.com/vanch007/mlx-unlimited-svg'),('VTracer','visioncortex · GitHub','https://github.com/visioncortex/vtracer'),('removeViewBox','SVGO docs','https://svgo.dev/docs/plugins/removeViewBox/'),('prefixIds','SVGO docs','https://svgo.dev/docs/plugins/prefixIds/'),('<title> (SVG element)','MDN Web Docs','https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/title')]),
+
 ]

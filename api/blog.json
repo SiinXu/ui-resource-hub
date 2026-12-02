@@ -1,5 +1,5 @@
 {
- "count": 68,
+ "count": 69,
  "rss": "https://ui.incidental.site/blog/rss.xml",
  "categories": {
   "tools": "Tools",
@@ -18,6 +18,118 @@
   "weekly": "Series: Weekly roundup"
  },
  "posts": [
+  {
+   "slug": "unlimited-svg-redraw-raster-assets-cleanup",
+   "url": "https://ui.incidental.site/blog/unlimited-svg-redraw-raster-assets-cleanup/",
+   "date": "2026-12-02",
+   "category": "tools",
+   "series": null,
+   "featured": true,
+   "tags": [
+    "Unlimited SVG",
+    "Baidu ERNIE",
+    "SVG",
+    "image to vector",
+    "open source",
+    "icons"
+   ],
+   "title": {
+    "en": "Baidu’s Unlimited SVG redraws images as layered SVG: the cleanup pass before it ships in your UI",
+    "zh": "百度 Unlimited SVG 把图片重画成分层 SVG：放进界面之前的清理流程",
+    "zht": "百度 Unlimited SVG 把圖片重畫成分層 SVG：放進介面之前的清理流程",
+    "ja": "百度のUnlimited SVGは画像をレイヤー付きSVGに描き直す：UIに入れる前のクリーンアップ手順",
+    "ko": "바이두 Unlimited SVG는 이미지를 레이어가 있는 SVG로 다시 그린다: UI에 넣기 전 정리 단계",
+    "ms": "Unlimited SVG Baidu melukis semula imej sebagai SVG berlapis: langkah pembersihan sebelum ia masuk ke UI anda",
+    "vi": "Unlimited SVG của Baidu vẽ lại ảnh thành SVG nhiều lớp: bước dọn dẹp trước khi đưa vào giao diện",
+    "fr": "Unlimited SVG de Baidu redessine les images en SVG à calques : le nettoyage avant de l’intégrer à votre interface",
+    "es": "Unlimited SVG de Baidu redibuja imágenes como SVG por capas: la limpieza antes de llevarlo a tu interfaz",
+    "de": "Baidus Unlimited SVG zeichnet Bilder als geschichtetes SVG neu: die Aufräumrunde, bevor es in Ihre UI kommt"
+   },
+   "summary": {
+    "en": "On 1 December Baidu’s ERNIE team open-sourced Unlimited SVG under the MIT licence: a small model (about 0.5B active parameters) that redraws a screenshot, diagram or illustration as SVG code with named layers, and within a day there were local launchers and Apple Silicon ports. We compared what a classic tracer and a redraw actually return, then wrote the cleanup pass an AI-redrawn SVG needs before it belongs in an interface: background, viewBox, colour tokens, ids, text and accessibility. Our take, a checklist and a prompt.",
+    "zh": "12 月 1 日，百度文心团队以 MIT 许可证开源了 Unlimited SVG：一个激活参数约 0.5B 的小模型，能把截图、示意图或插画重画成带命名图层的 SVG 代码；不到一天，社区就做出了本地一键启动包和 Apple Silicon 版本。我们比较了传统描摹工具和“重画”实际给出的文件，并整理出 AI 重画的 SVG 放进界面前需要的清理流程：背景、viewBox、颜色 Token、id、文字和无障碍。附我们的看法、检查清单和提示词。",
+    "zht": "12 月 1 日，百度文心團隊以 MIT 授權開源了 Unlimited SVG：一個啟用參數約 0.5B 的小模型，能把截圖、示意圖或插畫重畫成帶命名圖層的 SVG 程式碼；不到一天，社群就做出了本機一鍵啟動包和 Apple Silicon 版本。我們比較了傳統描摹工具和「重畫」實際給出的檔案，並整理出 AI 重畫的 SVG 放進介面前需要的清理流程：背景、viewBox、顏色 Token、id、文字和無障礙。附我們的看法、檢查清單和提示詞。",
+    "ja": "12月1日、百度のERNIEチームはUnlimited SVGをMITライセンスで公開した。アクティブパラメータ約0.5Bの小さなモデルで、スクリーンショットや図、イラストを名前付きレイヤーを持つSVGコードに描き直す。1日もたたずにローカル用ランチャーやApple Silicon版も登場した。従来のトレースツールと「描き直し」が実際に返すファイルを比べ、AIが描き直したSVGをUIに入れる前に必要なクリーンアップ（背景、viewBox、カラートークン、id、テキスト、アクセシビリティ）をまとめた。私たちの見方、チェックリストとプロンプト付き。",
+    "ko": "12월 1일 바이두 ERNIE 팀이 Unlimited SVG를 MIT 라이선스로 공개했다. 활성 파라미터 약 0.5B의 작은 모델로, 스크린샷·다이어그램·일러스트를 이름 붙은 레이어가 있는 SVG 코드로 다시 그린다. 하루도 안 돼 로컬 실행 런처와 Apple Silicon 포트가 나왔다. 기존 트레이서와 ‘다시 그리기’가 실제로 내놓는 파일을 비교하고, AI가 다시 그린 SVG를 인터페이스에 넣기 전에 필요한 정리 단계(배경, viewBox, 색상 토큰, id, 텍스트, 접근성)를 정리했다. 우리의 견해, 체크리스트와 프롬프트 포함.",
+    "ms": "Pada 1 Disember pasukan ERNIE Baidu menjadikan Unlimited SVG sumber terbuka di bawah lesen MIT: model kecil (kira-kira 0.5B parameter aktif) yang melukis semula tangkapan skrin, rajah atau ilustrasi sebagai kod SVG dengan lapisan bernama, dan dalam sehari sudah ada pelancar tempatan dan port Apple Silicon. Kami membandingkan apa yang sebenarnya dihasilkan oleh penjejak klasik dan lukisan semula, kemudian menulis langkah pembersihan yang diperlukan SVG lukisan semula AI sebelum masuk ke antara muka: latar, viewBox, token warna, id, teks dan kebolehcapaian. Pandangan kami, senarai semak dan prompt.",
+    "vi": "Ngày 1/12, nhóm ERNIE của Baidu mở mã nguồn Unlimited SVG theo giấy phép MIT: một mô hình nhỏ (khoảng 0,5B tham số hoạt động) vẽ lại ảnh chụp màn hình, sơ đồ hay minh hoạ thành mã SVG có các lớp được đặt tên; chưa đầy một ngày đã có trình chạy cục bộ và bản cho Apple Silicon. Chúng tôi so sánh file mà công cụ trace truyền thống và cách “vẽ lại” thực sự trả về, rồi viết bước dọn dẹp mà SVG do AI vẽ lại cần trước khi vào giao diện: nền, viewBox, token màu, id, chữ và khả năng truy cập. Kèm nhận định, checklist và prompt.",
+    "fr": "Le 1er décembre, l’équipe ERNIE de Baidu a publié Unlimited SVG en open source sous licence MIT : un petit modèle (environ 0,5 Md de paramètres actifs) qui redessine une capture, un schéma ou une illustration en code SVG avec des calques nommés ; en un jour sont apparus des lanceurs locaux et des portages Apple Silicon. Nous avons comparé ce que rendent réellement un vectoriseur classique et un redessin, puis écrit le nettoyage qu’un SVG redessiné par IA demande avant d’entrer dans une interface : fond, viewBox, tokens de couleur, ids, texte et accessibilité. Notre avis, une checklist et un prompt.",
+    "es": "El 1 de diciembre el equipo ERNIE de Baidu publicó Unlimited SVG como código abierto con licencia MIT: un modelo pequeño (unos 0,5B de parámetros activos) que redibuja una captura, un diagrama o una ilustración como código SVG con capas con nombre; en un día ya había lanzadores locales y versiones para Apple Silicon. Comparamos lo que devuelven de verdad un vectorizador clásico y un redibujado, y escribimos la limpieza que necesita un SVG redibujado por IA antes de entrar en una interfaz: fondo, viewBox, tokens de color, ids, texto y accesibilidad. Nuestra opinión, una checklist y un prompt.",
+    "de": "Am 1. Dezember hat Baidus ERNIE-Team Unlimited SVG unter MIT-Lizenz als Open Source veröffentlicht: ein kleines Modell (rund 0,5 Mrd. aktive Parameter), das Screenshots, Diagramme oder Illustrationen als SVG-Code mit benannten Ebenen neu zeichnet; binnen eines Tages gab es lokale Starter und Apple-Silicon-Portierungen. Wir haben verglichen, was ein klassischer Vektorisierer und ein Neuzeichnen tatsächlich liefern, und die Aufräumrunde beschrieben, die ein KI-neu gezeichnetes SVG vor dem Einsatz in einer Oberfläche braucht: Hintergrund, viewBox, Farb-Tokens, IDs, Text und Barrierefreiheit. Unsere Einschätzung, eine Checkliste und ein Prompt."
+   },
+   "reading_minutes": {
+    "en": 6,
+    "zh": 8
+   },
+   "cover": "https://ui.incidental.site/blog/img/unlimited-svg-redraw-raster-assets-cleanup-cover.webp",
+   "references": [
+    {
+     "title": "Unlimited SVG Works: Trace On (project page)",
+     "by": "Baidu ERNIE Multimodal Team",
+     "url": "https://unlimited-svg.github.io/"
+    },
+    {
+     "title": "baidu/Unlimited-SVG",
+     "by": "Baidu · GitHub",
+     "url": "https://github.com/baidu/Unlimited-SVG"
+    },
+    {
+     "title": "baidu/Unlimited-SVG model card",
+     "by": "Baidu · Hugging Face",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+     "title": "Unlimited SVG Studio (demo Space)",
+     "by": "Baidu · Hugging Face Spaces",
+     "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG"
+    },
+    {
+     "title": "Introducing Unlimited SVG (1 Dec 2026)",
+     "by": "Baidu Research · X",
+     "url": "https://x.com/BaiduResearch/status/2127642642498666781"
+    },
+    {
+     "title": "Baidu opens image-to-vector model built on DeepSeek-OCR",
+     "by": "TechNode",
+     "url": "https://technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr/"
+    },
+    {
+     "title": "Baidu Unlimited SVG tested: image to SVG",
+     "by": "i10X News",
+     "url": "https://i10x.ai/news/baidu-ernie-unlimited-svg-open-source-image-to-svg-model-tested"
+    },
+    {
+     "title": "Unlimited SVG local 1-click launcher",
+     "by": "cocktail peanut · X",
+     "url": "https://x.com/cocktailpeanut/status/2127900287406837788"
+    },
+    {
+     "title": "mlx-unlimited-svg",
+     "by": "vanch007 · GitHub",
+     "url": "https://github.com/vanch007/mlx-unlimited-svg"
+    },
+    {
+     "title": "VTracer",
+     "by": "visioncortex · GitHub",
+     "url": "https://github.com/visioncortex/vtracer"
+    },
+    {
+     "title": "removeViewBox",
+     "by": "SVGO docs",
+     "url": "https://svgo.dev/docs/plugins/removeViewBox/"
+    },
+    {
+     "title": "prefixIds",
+     "by": "SVGO docs",
+     "url": "https://svgo.dev/docs/plugins/prefixIds/"
+    },
+    {
+     "title": "<title> (SVG element)",
+     "by": "MDN Web Docs",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/title"
+    }
+   ]
+  },
   {
    "slug": "site-builders-let-coding-agents-in-snapshot-vs-session",
    "url": "https://ui.incidental.site/blog/site-builders-let-coding-agents-in-snapshot-vs-session/",
