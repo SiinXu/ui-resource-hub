@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-02",
- "count": 5271,
+ "count": 5273,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199053,6 +199053,64 @@
    },
    "pub": "2026-12-01",
    "added": "2026-12-02"
+  },
+  {
+   "id": "gh-mocasus-unprompted",
+   "name": "unprompted",
+   "url": "https://mocasus.github.io/unprompted/",
+   "note": "GitHub 新晋 UI 仓库：Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.（GitHub ★524，MIT 许可，仓库 mocasus/unprompted）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server. (★524, MIT, mocasus/unprompted)",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "gh-orderg-x-dsh-design-studio",
+   "name": "dsh-design-studio",
+   "url": "https://orderg-x.github.io",
+   "note": "GitHub 新晋 UI 仓库：DSH 右侧栏 AI 设计工作台：100 套模板、46 套风格墙与 122 个真组件，点选即改、一键转代码 · AI design workbench for DeepSeek Harness (DSH): 100 templates, 46 try-on styles, 122 interactive components, click/draw edit（GitHub ★208，MIT 许可，仓库 OrderG-X/dsh-design-studio）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: DSH 右侧栏 AI 设计工作台：100 套模板、46 套风格墙与 122 个真组件，点选即改、一键转代码 · AI design workbench for DeepSeek Harness (DSH): 100 templates, 46 try-on styles, 122 interactive components, click/draw edit (★208, MIT, OrderG-X/dsh-design-studio)",
+   "added": "2026-12-02"
   }
  ],
  "guides": [
@@ -199255,5 +199313,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-02T11:58Z"
+ "updatedAt": "2026-12-02T21:31Z"
 }
