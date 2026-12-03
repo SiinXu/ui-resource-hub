@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02",
- "count": 5273,
+ "generated": "2026-12-03",
+ "count": 5276,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199111,6 +199111,157 @@
    ],
    "noteEn": "New GitHub UI repo: DSH 右侧栏 AI 设计工作台：100 套模板、46 套风格墙与 122 个真组件，点选即改、一键转代码 · AI design workbench for DeepSeek Harness (DSH): 100 templates, 46 try-on styles, 122 interactive components, click/draw edit (★208, MIT, OrderG-X/dsh-design-studio)",
    "added": "2026-12-02"
+  },
+  {
+   "id": "rd-1o07lcg-immersive-seat-view",
+   "name": "Immersive Seat View",
+   "url": "https://x.com/builtbysasha/status/2127474957739336084",
+   "note": "A ticket app concept that animates from an arena seat map into a 3D section view, then into an immersive live seat-perspective showing the court from Section 104 Row 7.",
+   "noteEn": "A ticket app concept that animates from an arena seat map into a 3D section view, then into an immersive live seat-perspective showing the court from Section 104 Row 7.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@builtbysasha",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/1o07lcg-immersive-seat-view",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Sasha",
+    "handle": "@builtbysasha",
+    "url": "https://x.com/builtbysasha"
+   },
+   "x_post": "https://x.com/builtbysasha/status/2127474957739336084",
+   "xsrc": {
+    "post": "https://x.com/builtbysasha/status/2127474957739336084",
+    "author": "@builtbysasha",
+    "likes": 302,
+    "bookmarks": 181,
+    "reposts": 15,
+    "impressions": 9928,
+    "date": "2026-11-30"
+   },
+   "pub": "2026-12-03",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rd-or3qdo5-wafer-ai-motion-studies",
+   "name": "Wafer AI Motion Studies",
+   "url": "https://x.com/eugene_reuka/status/2128172721351823615",
+   "note": "Three animated dot-matrix render studies for Wafer show organic 3D forms rotating on black, each paired with a refractive liquid glass orb and rotating crosshair data labels.",
+   "noteEn": "Three animated dot-matrix render studies for Wafer show organic 3D forms rotating on black, each paired with a refractive liquid glass orb and rotating crosshair data labels.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@eugene_reuka",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "glass"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/or3qdo5-wafer-ai-motion-studies",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Abstract",
+    "3D",
+    "Glassmorphism",
+    "Dark"
+   ],
+   "author": {
+    "name": "Eugene",
+    "handle": "@eugene_reuka",
+    "url": "https://x.com/eugene_reuka"
+   },
+   "x_post": "https://x.com/eugene_reuka/status/2128172721351823615",
+   "xsrc": {
+    "post": "https://x.com/eugene_reuka/status/2128172721351823615",
+    "author": "@eugene_reuka",
+    "likes": 467,
+    "bookmarks": 290,
+    "reposts": 24,
+    "impressions": 11072,
+    "date": "2026-12-02"
+   },
+   "pub": "2026-12-03",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rd-qif4jsh-speculative-branding-logos",
+   "name": "Speculative Branding Logos",
+   "url": "https://x.com/DmitryKurash/status/2128155009279734114",
+   "note": "A set of fictional brand identities pairing holographic gradient marks with geometric orange icons, all set on dark textured grounds with spaced Latin typography.",
+   "noteEn": "A set of fictional brand identities pairing holographic gradient marks with geometric orange icons, all set on dark textured grounds with spaced Latin typography.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@dmitrykurash",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "gradient"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/qif4jsh-speculative-branding-logos",
+   "rdkind": "Design",
+   "rdcat": "Branding",
+   "rdstyle": [
+    "Typographic",
+    "Geometric",
+    "Experimental",
+    "Textured",
+    "Dark",
+    "Vibrant",
+    "Gradient"
+   ],
+   "author": {
+    "name": "Dmitry Kurash",
+    "handle": "@dmitrykurash",
+    "url": "https://x.com/dmitrykurash"
+   },
+   "x_post": "https://x.com/DmitryKurash/status/2128155009279734114",
+   "xsrc": {
+    "post": "https://x.com/DmitryKurash/status/2128155009279734114",
+    "author": "@DmitryKurash",
+    "likes": 336,
+    "bookmarks": 156,
+    "reposts": 10,
+    "impressions": 7313,
+    "date": "2026-12-02"
+   },
+   "pub": "2026-12-03",
+   "added": "2026-12-03"
   }
  ],
  "guides": [
@@ -199313,5 +199464,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-02T21:31Z"
+ "updatedAt": "2026-12-03T16:02Z"
 }
