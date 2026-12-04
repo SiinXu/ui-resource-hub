@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03",
- "count": 5276,
+ "generated": "2026-12-04",
+ "count": 5277,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199262,6 +199262,32 @@
    },
    "pub": "2026-12-03",
    "added": "2026-12-03"
+  },
+  {
+   "id": "gh-xintu1314-screenbench",
+   "name": "screenbench",
+   "url": "https://screenbench.dev",
+   "note": "GitHub 新晋 UI 仓库：Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.（GitHub ★205，MIT 许可，仓库 xintu1314/screenbench）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity. (★205, MIT, xintu1314/screenbench)",
+   "added": "2026-12-04"
   }
  ],
  "guides": [
@@ -199464,5 +199490,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-03T16:02Z"
+ "updatedAt": "2026-12-04T01:03Z"
 }

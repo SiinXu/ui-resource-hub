@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5276 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-03 16:02 UTC.
+> Curated, multilingual directory of 5277 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-04 01:03 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5276 public UI resources: 267 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5277 public UI resources: 268 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-03 16:02 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-04 01:03 UTC.
 
 
 # Blog posts (full text, English)
@@ -6853,6 +6853,7 @@ Get Hyped. Get Noticed. Get Results.
 - Immersive Seat View | inspiration | https://x.com/builtbysasha/status/2127474957739336084 | A ticket app concept that animates from an arena seat map into a 3D section view, then into an immersive live seat-perspective showing the court from Section 10
 - Wafer AI Motion Studies | inspiration | https://x.com/eugene_reuka/status/2128172721351823615 | Three animated dot-matrix render studies for Wafer show organic 3D forms rotating on black, each paired with a refractive liquid glass orb and rotating crosshai
 - Speculative Branding Logos | inspiration | https://x.com/DmitryKurash/status/2128155009279734114 | A set of fictional brand identities pairing holographic gradient marks with geometric orange icons, all set on dark textured grounds with spaced Latin typograph
+- screenbench | library | https://screenbench.dev | New GitHub UI repo: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity. (★205, MIT, xintu1314/screenbench)
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 
