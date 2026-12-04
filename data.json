@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04",
- "count": 5277,
+ "count": 5278,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199288,6 +199288,57 @@
    ],
    "noteEn": "New GitHub UI repo: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity. (★205, MIT, xintu1314/screenbench)",
    "added": "2026-12-04"
+  },
+  {
+   "id": "rd-vd48aqq-ballogy-achievement-badges",
+   "name": "Ballogy Achievement Badges",
+   "url": "https://x.com/adriankuleszo/status/2128610286575955989",
+   "note": "Animated badge unlock reveals for the Ballogy app, each transitioning from a dark grayscale state to a vibrant colored badge with confetti and radial light rays.",
+   "noteEn": "Animated badge unlock reveals for the Ballogy app, each transitioning from a dark grayscale state to a vibrant colored badge with confetti and radial light rays.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@adriankuleszo",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/vd48aqq-ballogy-achievement-badges",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Playful",
+    "Illustrative",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Adrian",
+    "handle": "@adriankuleszo",
+    "url": "https://x.com/adriankuleszo"
+   },
+   "x_post": "https://x.com/adriankuleszo/status/2128610286575955989",
+   "xsrc": {
+    "post": "https://x.com/adriankuleszo/status/2128610286575955989",
+    "author": "@adriankuleszo",
+    "likes": 125,
+    "bookmarks": 64,
+    "reposts": 3,
+    "impressions": 4922,
+    "date": "2026-12-03"
+   },
+   "pub": "2026-12-04",
+   "added": "2026-12-04"
   }
  ],
  "guides": [
@@ -199490,5 +199541,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-04T01:03Z"
+ "updatedAt": "2026-12-04T13:36Z"
 }
