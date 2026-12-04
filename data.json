@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04",
- "count": 5278,
+ "count": 5279,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199339,6 +199339,54 @@
    },
    "pub": "2026-12-04",
    "added": "2026-12-04"
+  },
+  {
+   "id": "rd-p7exi4n-micro-ai-card-interaction",
+   "name": "Micro AI Cards",
+   "url": "https://x.com/gabriell_lab/status/2128843247476732251",
+   "note": "An interactive card stack fans microscopy images like book pages, cycling through biological cell photography with a fluid open-and-close gesture interaction.",
+   "noteEn": "An interactive card stack fans microscopy images like book pages, cycling through biological cell photography with a fluid open-and-close gesture interaction.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@gabriell_lab",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/p7exi4n-micro-ai-card-interaction",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Vibrant",
+    "Light"
+   ],
+   "author": {
+    "name": "Gabriel",
+    "handle": "@gabriell_lab",
+    "url": "https://x.com/gabriell_lab"
+   },
+   "x_post": "https://x.com/gabriell_lab/status/2128843247476732251",
+   "xsrc": {
+    "post": "https://x.com/gabriell_lab/status/2128843247476732251",
+    "author": "@gabriell_lab",
+    "likes": 168,
+    "bookmarks": 93,
+    "reposts": 2,
+    "impressions": 4192,
+    "date": "2026-12-04"
+   },
+   "pub": "2026-12-04",
+   "added": "2026-12-04"
   }
  ],
  "guides": [
@@ -199541,5 +199589,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-04T13:36Z"
+ "updatedAt": "2026-12-04T21:37Z"
 }
