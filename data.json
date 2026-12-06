@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06",
- "count": 5280,
+ "count": 5281,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199438,6 +199438,53 @@
    },
    "pub": "2026-12-05",
    "added": "2026-12-05"
+  },
+  {
+   "id": "rd-y7fky88-save-button-film-peel",
+   "name": "Button Film Peel",
+   "url": "https://x.com/ozkanhancioglu/status/2129511665926361455",
+   "note": "A Save button concept where a protective film is peeled off before clicking, transitioning the label from Save to Saved with a soft 3D render treatment.",
+   "noteEn": "A Save button concept where a protective film is peeled off before clicking, transitioning the label from Save to Saved with a soft 3D render treatment.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@ozkanhancioglu",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/y7fky88-save-button-film-peel",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Light"
+   ],
+   "author": {
+    "name": "ozkan",
+    "handle": "@ozkanhancioglu",
+    "url": "https://x.com/ozkanhancioglu"
+   },
+   "x_post": "https://x.com/ozkanhancioglu/status/2129511665926361455",
+   "xsrc": {
+    "post": "https://x.com/ozkanhancioglu/status/2129511665926361455",
+    "author": "@ozkanhancioglu",
+    "likes": 1477,
+    "bookmarks": 521,
+    "reposts": 61,
+    "impressions": 42240,
+    "date": "2026-12-06"
+   },
+   "pub": "2026-12-06",
+   "added": "2026-12-06"
   }
  ],
  "guides": [
@@ -199640,5 +199687,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-06T09:25Z"
+ "updatedAt": "2026-12-06T21:28Z"
 }
