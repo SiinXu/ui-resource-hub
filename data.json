@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07",
- "count": 5286,
+ "generated": "2026-12-08",
+ "count": 5290,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199734,6 +199734,203 @@
    },
    "pub": "2026-12-06",
    "added": "2026-12-07"
+  },
+  {
+   "id": "rd-fxz9l2l-ai-for-ui-404-page",
+   "name": "AI for UI 404 Page",
+   "url": "https://x.com/emilkowalski/status/2129604970014183800",
+   "note": "A 404 page built around a dark rendered office scene where a retro CRT monitor shows the error code and an overhead fluorescent light flickers in response to the cursor.",
+   "noteEn": "A 404 page built around a dark rendered office scene where a retro CRT monitor shows the error code and an overhead fluorescent light flickers in response to the cursor.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@emilkowalski",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro",
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/fxz9l2l-ai-for-ui-404-page",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Retro",
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Emil Kowalski",
+    "handle": "@emilkowalski",
+    "url": "https://x.com/emilkowalski"
+   },
+   "x_post": "https://x.com/emilkowalski/status/2129604970014183800",
+   "xsrc": {
+    "post": "https://x.com/emilkowalski/status/2129604970014183800",
+    "author": "@emilkowalski",
+    "likes": 1046,
+    "bookmarks": 313,
+    "reposts": 12,
+    "impressions": 67407,
+    "date": "2026-12-06"
+   },
+   "pub": "2026-12-07",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "rd-p15z7b5-fashion-illustration-series",
+   "name": "Fashion Illustration Series",
+   "url": "https://x.com/OVolosin82152/status/2129689810092671338",
+   "note": "Four mixed-media fashion illustrations combining photography with expressive red and blue gestural paint strokes to create surreal, sculptural figures.",
+   "noteEn": "Four mixed-media fashion illustrations combining photography with expressive red and blue gestural paint strokes to create surreal, sculptural figures.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@ovolosin82152",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/p15z7b5-fashion-illustration-series",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Experimental",
+    "Illustrative",
+    "Organic",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Olga Volosin",
+    "handle": "@ovolosin82152",
+    "url": "https://x.com/ovolosin82152"
+   },
+   "x_post": "https://x.com/OVolosin82152/status/2129689810092671338",
+   "xsrc": {
+    "post": "https://x.com/OVolosin82152/status/2129689810092671338",
+    "author": "@OVolosin82152",
+    "likes": 405,
+    "bookmarks": 68,
+    "reposts": 13,
+    "impressions": 7415,
+    "date": "2026-12-06"
+   },
+   "pub": "2026-12-07",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "rd-2hd43zq-folder-open-interaction",
+   "name": "Folder Open Interaction",
+   "url": "https://x.com/eliakuratli/status/2129590706482356341",
+   "note": "A folder component fans its contents out like a physical folder when opened, with image cards spreading in an arc above the frosted folder shell.",
+   "noteEn": "A folder component fans its contents out like a physical folder when opened, with image cards spreading in an arc above the frosted folder shell.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@eliakuratli",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/2hd43zq-folder-open-interaction",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Light"
+   ],
+   "author": {
+    "name": "Elia",
+    "handle": "@eliakuratli",
+    "url": "https://x.com/eliakuratli"
+   },
+   "x_post": "https://x.com/eliakuratli/status/2129590706482356341",
+   "xsrc": {
+    "post": "https://x.com/eliakuratli/status/2129590706482356341",
+    "author": "@eliakuratli",
+    "likes": 187,
+    "bookmarks": 92,
+    "reposts": 7,
+    "impressions": 4827,
+    "date": "2026-12-06"
+   },
+   "official": "https://uiarc.dev",
+   "pub": "2026-12-07",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "rd-prks09l-contributions-graph-color-theme",
+   "name": "Contributions Graph",
+   "url": "https://x.com/shedsgns/status/2129908786966012227",
+   "note": "A portfolio site's contributions graph transitions from a dark purple theme to a light pink-red palette, with hover tooltips revealing daily contribution counts.",
+   "noteEn": "A portfolio site's contributions graph transitions from a dark purple theme to a light pink-red palette, with hover tooltips revealing daily contribution counts.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@shedsgns",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/prks09l-contributions-graph-color-theme",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Juliette",
+    "handle": "@shedsgns",
+    "url": "https://x.com/shedsgns"
+   },
+   "x_post": "https://x.com/shedsgns/status/2129908786966012227",
+   "xsrc": {
+    "post": "https://x.com/shedsgns/status/2129908786966012227",
+    "author": "@shedsgns",
+    "likes": 52,
+    "bookmarks": 14,
+    "reposts": 0,
+    "impressions": 1255,
+    "date": "2026-12-07"
+   },
+   "pub": "2026-12-07",
+   "added": "2026-12-08"
   }
  ],
  "guides": [
@@ -199936,5 +200133,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-07T10:29Z"
+ "updatedAt": "2026-12-08T03:09Z"
 }
