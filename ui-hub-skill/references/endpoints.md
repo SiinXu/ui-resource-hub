@@ -6,4 +6,4 @@
 - Full text: https://ui.incidental.site/llms-full.txt
 - Human guide: https://ui.incidental.site/agents/
 
-Always fetch the live JSON; the bundled copy below is a snapshot (2026-12-08 03:09 UTC).
+Always fetch the live JSON; the bundled copy below is a snapshot (2026-12-08 10:54 UTC).
