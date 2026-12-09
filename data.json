@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 5293,
+ "count": 5294,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200080,6 +200080,34 @@
    },
    "pub": "2026-12-08",
    "added": "2026-12-09"
+  },
+  {
+   "id": "gh-ant-design-ant-design-charts",
+   "name": "ant-design-charts",
+   "url": "https://ant-design-charts.antgroup.com/",
+   "note": "GitHub 新晋 UI 仓库：📈 A React Chart Library based on @antvis, include plot, graph, and map.（GitHub ★2246，MIT 许可，仓库 ant-design/ant-design-charts）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chart"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: 📈 A React Chart Library based on @antvis, include plot, graph, and map. (★2246, MIT, ant-design/ant-design-charts)",
+   "added": "2026-12-09"
   }
  ],
  "guides": [
@@ -200282,5 +200310,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-09T00:17Z"
+ "updatedAt": "2026-12-09T11:14Z"
 }
