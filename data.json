@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08",
- "count": 5290,
+ "generated": "2026-12-09",
+ "count": 5293,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -199931,6 +199931,155 @@
    },
    "pub": "2026-12-07",
    "added": "2026-12-08"
+  },
+  {
+   "id": "rd-xs79tjt-icon-animations",
+   "name": "Icon Animations",
+   "url": "https://x.com/PostiauxCharles/status/2129930759993729290",
+   "note": "Five line icons cycle through bespoke animations tied to their meaning, each lighting up white against black as it plays its motion.",
+   "noteEn": "Five line icons cycle through bespoke animations tied to their meaning, each lighting up white against black as it plays its motion.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@postiauxcharles",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/xs79tjt-icon-animations",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Minimal",
+    "Dark"
+   ],
+   "author": {
+    "name": "Charles Postiaux",
+    "handle": "@postiauxcharles",
+    "url": "https://x.com/postiauxcharles"
+   },
+   "x_post": "https://x.com/PostiauxCharles/status/2129930759993729290",
+   "xsrc": {
+    "post": "https://x.com/PostiauxCharles/status/2129930759993729290",
+    "author": "@PostiauxCharles",
+    "likes": 180,
+    "bookmarks": 64,
+    "reposts": 3,
+    "impressions": 3997,
+    "date": "2026-12-07"
+   },
+   "pub": "2026-12-08",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "rd-3bnljst-animated-clock-motion-study",
+   "name": "Animated Clock",
+   "url": "https://x.com/sayansenguptaa/status/2129949551448744275",
+   "note": "A dark analog clock face with glowing hands loops as the second hand sweeps a full revolution, rendered with a cinematic low-key lighting treatment.",
+   "noteEn": "A dark analog clock face with glowing hands loops as the second hand sweeps a full revolution, rendered with a cinematic low-key lighting treatment.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@sayansenguptaa",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/3bnljst-animated-clock-motion-study",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Minimal",
+    "Dark"
+   ],
+   "author": {
+    "name": "Sayan",
+    "handle": "@sayansenguptaa",
+    "url": "https://x.com/sayansenguptaa"
+   },
+   "x_post": "https://x.com/sayansenguptaa/status/2129949551448744275",
+   "xsrc": {
+    "post": "https://x.com/sayansenguptaa/status/2129949551448744275",
+    "author": "@sayansenguptaa",
+    "likes": 211,
+    "bookmarks": 120,
+    "reposts": 1,
+    "impressions": 8333,
+    "date": "2026-12-07"
+   },
+   "pub": "2026-12-08",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "rd-qtybg1a-iridescent-sphere-refraction",
+   "name": "Iridescent Sphere Refraction",
+   "url": "https://x.com/glebich/status/2130160227391848926",
+   "note": "A looping rendered sphere study where an internal light source rotates to produce shifting chromatic caustics and rainbow refraction bands across the glass surface.",
+   "noteEn": "A looping rendered sphere study where an internal light source rotates to produce shifting chromatic caustics and rainbow refraction bands across the glass surface.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@glebich",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/qtybg1a-iridescent-sphere-refraction",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Experimental",
+    "3D",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Gleb Kuznetsov",
+    "handle": "@glebich",
+    "url": "https://x.com/glebich"
+   },
+   "x_post": "https://x.com/glebich/status/2130160227391848926",
+   "xsrc": {
+    "post": "https://x.com/glebich/status/2130160227391848926",
+    "author": "@glebich",
+    "likes": 1534,
+    "bookmarks": 629,
+    "reposts": 71,
+    "impressions": 37599,
+    "date": "2026-12-08"
+   },
+   "pub": "2026-12-08",
+   "added": "2026-12-09"
   }
  ],
  "guides": [
@@ -200133,5 +200282,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-08T10:54Z"
+ "updatedAt": "2026-12-09T00:17Z"
 }
