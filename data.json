@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 5294,
+ "count": 5295,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200108,6 +200108,54 @@
    ],
    "noteEn": "New GitHub UI repo: 📈 A React Chart Library based on @antvis, include plot, graph, and map. (★2246, MIT, ant-design/ant-design-charts)",
    "added": "2026-12-09"
+  },
+  {
+   "id": "rd-cg4z86d-digital-scrapbook-journal",
+   "name": "Digital Scrapbook Journal",
+   "url": "https://x.com/nono_ai_archive/status/2130233422492901548",
+   "note": "An interactive journal website where users drag and place stickers, stamps, photos, and tape onto spreads of a draggable, turnable pink-covered scrapbook.",
+   "noteEn": "An interactive journal website where users drag and place stickers, stamps, photos, and tape onto spreads of a draggable, turnable pink-covered scrapbook.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@nono_ai_archive",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/cg4z86d-digital-scrapbook-journal",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Playful",
+    "Vibrant",
+    "Light"
+   ],
+   "author": {
+    "name": "노노아카이브",
+    "handle": "@nono_ai_archive",
+    "url": "https://x.com/nono_ai_archive"
+   },
+   "x_post": "https://x.com/nono_ai_archive/status/2130233422492901548",
+   "xsrc": {
+    "post": "https://x.com/nono_ai_archive/status/2130233422492901548",
+    "author": "@nono_ai_archive",
+    "likes": 10056,
+    "bookmarks": 6716,
+    "reposts": 1053,
+    "impressions": 496286,
+    "date": "2026-12-08"
+   },
+   "pub": "2026-12-09",
+   "added": "2026-12-09"
   }
  ],
  "guides": [
@@ -200310,5 +200358,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-09T11:14Z"
+ "updatedAt": "2026-12-09T13:34Z"
 }
