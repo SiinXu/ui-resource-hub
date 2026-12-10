@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10",
- "count": 5296,
+ "count": 5297,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200205,6 +200205,35 @@
    },
    "pub": "2026-12-09",
    "added": "2026-12-10"
+  },
+  {
+   "id": "gh-react-react-native-web",
+   "name": "react-native-web",
+   "url": "https://react.github.io/react-native-web",
+   "note": "GitHub 新晋 UI 仓库：Cross-platform React UI packages（GitHub ★22166，MIT 许可，仓库 react/react-native-web）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "form"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Cross-platform React UI packages (★22166, MIT, react/react-native-web)",
+   "added": "2026-12-10"
   }
  ],
  "guides": [
@@ -200407,5 +200436,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-10T04:30Z"
+ "updatedAt": "2026-12-10T14:25Z"
 }
