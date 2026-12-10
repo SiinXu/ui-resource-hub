@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 5295,
+ "generated": "2026-12-10",
+ "count": 5296,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200156,6 +200156,55 @@
    },
    "pub": "2026-12-09",
    "added": "2026-12-09"
+  },
+  {
+   "id": "rd-jofn6j3-agent-reading-annotating",
+   "name": "Agent Reading & Annotating",
+   "url": "https://x.com/Irakkkl/status/2130439518558035993",
+   "note": "An animated 3D orb agent scrolls through a text document, dynamically highlighting key phrases with red annotations as it reads.",
+   "noteEn": "An animated 3D orb agent scrolls through a text document, dynamically highlighting key phrases with red annotations as it reads.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@irakkkl",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/jofn6j3-agent-reading-annotating",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Light"
+   ],
+   "author": {
+    "name": "Irakli Lolashvili",
+    "handle": "@irakkkl",
+    "url": "https://x.com/irakkkl"
+   },
+   "x_post": "https://x.com/Irakkkl/status/2130439518558035993",
+   "xsrc": {
+    "post": "https://x.com/Irakkkl/status/2130439518558035993",
+    "author": "@Irakkkl",
+    "likes": 705,
+    "bookmarks": 468,
+    "reposts": 20,
+    "impressions": 19839,
+    "date": "2026-12-08"
+   },
+   "pub": "2026-12-09",
+   "added": "2026-12-10"
   }
  ],
  "guides": [
@@ -200358,5 +200407,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-09T13:34Z"
+ "updatedAt": "2026-12-10T04:30Z"
 }
