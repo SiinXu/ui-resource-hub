@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5297 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-10 14:25 UTC.
+> Curated, multilingual directory of 5299 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-11 06:47 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5297 public UI resources: 270 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5299 public UI resources: 270 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-10 14:25 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-11 06:47 UTC.
 
 
 # Blog posts (full text, English)
@@ -6874,6 +6874,8 @@ Get Hyped. Get Noticed. Get Results.
 - Digital Scrapbook Journal | inspiration | https://x.com/nono_ai_archive/status/2130233422492901548 | An interactive journal website where users drag and place stickers, stamps, photos, and tape onto spreads of a draggable, turnable pink-covered scrapbook.
 - Agent Reading & Annotating | inspiration | https://x.com/Irakkkl/status/2130439518558035993 | An animated 3D orb agent scrolls through a text document, dynamically highlighting key phrases with red annotations as it reads.
 - react-native-web | library | https://react.github.io/react-native-web | New GitHub UI repo: Cross-platform React UI packages (★22166, MIT, react/react-native-web)
+- Dashboard Banners | inspiration | https://designme.dev | A banner UI component with four themed color variants, each pairing an isometric line illustration with a headline, body text, and action buttons, with animated
+- Worm | inspiration | https://x.com/hal_chemy/status/2130867712050045347 | A looping organic worm form filled with a cosmic starfield and prismatic flares morphs continuously on black, with typographic glyphs orbiting its shifting silh
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 

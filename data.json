@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10",
- "count": 5297,
+ "generated": "2026-12-11",
+ "count": 5299,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200234,6 +200234,107 @@
    ],
    "noteEn": "New GitHub UI repo: Cross-platform React UI packages (★22166, MIT, react/react-native-web)",
    "added": "2026-12-10"
+  },
+  {
+   "id": "rd-e4rl7q4-dashboard-banner-component",
+   "name": "Dashboard Banners",
+   "url": "https://designme.dev",
+   "note": "A banner UI component with four themed color variants, each pairing an isometric line illustration with a headline, body text, and action buttons, with animated transitions between states.",
+   "noteEn": "A banner UI component with four themed color variants, each pairing an isometric line illustration with a headline, body text, and action buttons, with animated transitions between states.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@adriankuleszo",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "site",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/e4rl7q4-dashboard-banner-component",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Illustrative",
+    "Light"
+   ],
+   "author": {
+    "name": "Adrian",
+    "handle": "@adriankuleszo",
+    "url": "https://x.com/adriankuleszo"
+   },
+   "x_post": "https://x.com/adriankuleszo/status/2130346947873755612",
+   "xsrc": {
+    "post": "https://x.com/adriankuleszo/status/2130346947873755612",
+    "author": "@adriankuleszo",
+    "likes": 513,
+    "bookmarks": 436,
+    "reposts": 16,
+    "impressions": 19802,
+    "date": "2026-12-08"
+   },
+   "official": "https://designme.dev",
+   "pub": "2026-12-10",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "rd-pssq4er-worm-motion-study",
+   "name": "Worm",
+   "url": "https://x.com/hal_chemy/status/2130867712050045347",
+   "note": "A looping organic worm form filled with a cosmic starfield and prismatic flares morphs continuously on black, with typographic glyphs orbiting its shifting silhouette.",
+   "noteEn": "A looping organic worm form filled with a cosmic starfield and prismatic flares morphs continuously on black, with typographic glyphs orbiting its shifting silhouette.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@hal_chemy",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/pssq4er-worm-motion-study",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Abstract",
+    "Experimental",
+    "3D",
+    "Organic",
+    "Dark"
+   ],
+   "author": {
+    "name": "hal_0013",
+    "handle": "@hal_chemy",
+    "url": "https://x.com/hal_chemy"
+   },
+   "x_post": "https://x.com/hal_chemy/status/2130867712050045347",
+   "xsrc": {
+    "post": "https://x.com/hal_chemy/status/2130867712050045347",
+    "author": "@hal_chemy",
+    "likes": 398,
+    "bookmarks": 119,
+    "reposts": 48,
+    "impressions": 8971,
+    "date": "2026-12-10"
+   },
+   "pub": "2026-12-10",
+   "added": "2026-12-11"
   }
  ],
  "guides": [
@@ -200436,5 +200537,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-10T14:25Z"
+ "updatedAt": "2026-12-11T06:47Z"
 }
