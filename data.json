@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11",
- "count": 5299,
+ "count": 5300,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200335,6 +200335,35 @@
    },
    "pub": "2026-12-10",
    "added": "2026-12-11"
+  },
+  {
+   "id": "gh-designs-here-designs-here",
+   "name": "designs.here",
+   "url": "https://designs.here",
+   "note": "GitHub 新晋 UI 仓库：Good designs. Yours to use. Interface designs for React, HTML and Figma.（GitHub ★153，MIT 许可，仓库 designs-here/designs.here）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Good designs. Yours to use. Interface designs for React, HTML and Figma. (★153, MIT, designs-here/designs.here)",
+   "added": "2026-12-11"
   }
  ],
  "guides": [
@@ -200537,5 +200566,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-11T06:47Z"
+ "updatedAt": "2026-12-11T14:59Z"
 }
