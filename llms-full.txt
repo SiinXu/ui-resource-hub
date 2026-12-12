@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5300 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-11 14:59 UTC.
+> Curated, multilingual directory of 5309 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-12 06:44 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5300 public UI resources: 271 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5309 public UI resources: 271 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-11 14:59 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-12 06:44 UTC.
 
 
 # Blog posts (full text, English)
@@ -6877,6 +6877,15 @@ Get Hyped. Get Noticed. Get Results.
 - Dashboard Banners | inspiration | https://designme.dev | A banner UI component with four themed color variants, each pairing an isometric line illustration with a headline, body text, and action buttons, with animated
 - Worm | inspiration | https://x.com/hal_chemy/status/2130867712050045347 | A looping organic worm form filled with a cosmic starfield and prismatic flares morphs continuously on black, with typographic glyphs orbiting its shifting silh
 - designs.here | library | https://designs.here | New GitHub UI repo: Good designs. Yours to use. Interface designs for React, HTML and Figma. (★153, MIT, designs-here/designs.here)
+- Eternal Order | inspiration | https://x.com/yanlucasmigone/status/2131394265309938095 | A looping illustrated eye made of hundreds of marching figures surrounds a glowing horse and figure at its dark center, animated with subtle hypnotic movement.
+- BMX Tiny Planet Game | inspiration | https://x.com/loouis___/status/2131336546087514294 | An interactive 3D BMX game where a rider loops endlessly around a tiny planet, riding through trails, caves and ramps with a final backflip.
+- Balenciaga Cyberpunk Concept Art | inspiration | https://x.com/The_Sycomore/status/2131449400291398069 | A 20-piece concept art series fusing Balenciaga-branded puffer jackets and accessories with cyberpunk anime characters, robotic limbs, and high-gloss inflatable
+- Texture Progress | inspiration | https://x.com/abu_uiuxdesign/status/2131007582081040889 | Six progress bar cards each fill using a distinct animated texture, from pixel drops and grain to liquid waves and diamond tiles, all cycling from 0 to 100%.
+- Low-FPS Drag Carousel | inspiration | https://x.com/eduardbodak/status/2130970294743445794 | A draggable card slider where cards follow input at full frame rate but masks and outlines redraw at 8-12 fps, giving the UI an intentional low-fps aesthetic.
+- OTP Input Component | inspiration | https://uibrik.com/components/dash-otp | A six-digit OTP input field animates through digit entry, an error state with pink-red styling, and a success state where all boxes turn green with checkmarks.
+- Micrographics Print Tributes | inspiration | https://x.com/jmdsgn/status/2131038819562737864 | A set of micrographic illustration cards honoring offset print production, depicting a halftone dot strip, a CMYK cyan plate, a spec approval form, and a regist
+- Big League Chew Bench | inspiration | https://x.com/iansilber/status/2131492085056545002 | A rendered Big League Chew bag tumbles and tears open, spilling a physics-simulated pile of shredded pink gum strands onto a light blue surface.
+- Paper Bag App Icon | inspiration | https://x.com/macbethmele/status/2131092097851957620 | Skeuomorphic app icon of a torn kraft paper bag with realistic texture and creased edges.
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 

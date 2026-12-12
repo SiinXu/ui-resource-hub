@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11",
- "count": 5300,
+ "generated": "2026-12-12",
+ "count": 5309,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200364,6 +200364,452 @@
    ],
    "noteEn": "New GitHub UI repo: Good designs. Yours to use. Interface designs for React, HTML and Figma. (★153, MIT, designs-here/designs.here)",
    "added": "2026-12-11"
+  },
+  {
+   "id": "rd-i9ro02j-eternal-order-animation",
+   "name": "Eternal Order",
+   "url": "https://x.com/yanlucasmigone/status/2131394265309938095",
+   "note": "A looping illustrated eye made of hundreds of marching figures surrounds a glowing horse and figure at its dark center, animated with subtle hypnotic movement.",
+   "noteEn": "A looping illustrated eye made of hundreds of marching figures surrounds a glowing horse and figure at its dark center, animated with subtle hypnotic movement.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@yanlucasmigone",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/i9ro02j-eternal-order-animation",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Experimental",
+    "Illustrative",
+    "High Contrast",
+    "Dark"
+   ],
+   "author": {
+    "name": "Yan Lucas Migóne",
+    "handle": "@yanlucasmigone",
+    "url": "https://x.com/yanlucasmigone"
+   },
+   "x_post": "https://x.com/yanlucasmigone/status/2131394265309938095",
+   "xsrc": {
+    "post": "https://x.com/yanlucasmigone/status/2131394265309938095",
+    "author": "@yanlucasmigone",
+    "likes": 274,
+    "bookmarks": 36,
+    "reposts": 49,
+    "impressions": 3536,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-pyp3t56-bmx-tiny-planet-game",
+   "name": "BMX Tiny Planet Game",
+   "url": "https://x.com/loouis___/status/2131336546087514294",
+   "note": "An interactive 3D BMX game where a rider loops endlessly around a tiny planet, riding through trails, caves and ramps with a final backflip.",
+   "noteEn": "An interactive 3D BMX game where a rider loops endlessly around a tiny planet, riding through trails, caves and ramps with a final backflip.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@loouis___",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/pyp3t56-bmx-tiny-planet-game",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Experimental",
+    "3D",
+    "Playful"
+   ],
+   "author": {
+    "name": "LⓄU",
+    "handle": "@loouis___",
+    "url": "https://x.com/loouis___"
+   },
+   "x_post": "https://x.com/loouis___/status/2131336546087514294",
+   "xsrc": {
+    "post": "https://x.com/loouis___/status/2131336546087514294",
+    "author": "@loouis___",
+    "likes": 248,
+    "bookmarks": 110,
+    "reposts": 19,
+    "impressions": 195495,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-ffn129m-balenciaga-cyberpunk-concept-art",
+   "name": "Balenciaga Cyberpunk Concept Art",
+   "url": "https://x.com/The_Sycomore/status/2131449400291398069",
+   "note": "A 20-piece concept art series fusing Balenciaga-branded puffer jackets and accessories with cyberpunk anime characters, robotic limbs, and high-gloss inflatable forms.",
+   "noteEn": "A 20-piece concept art series fusing Balenciaga-branded puffer jackets and accessories with cyberpunk anime characters, robotic limbs, and high-gloss inflatable forms.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@the_sycomore",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/ffn129m-balenciaga-cyberpunk-concept-art",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Experimental",
+    "3D",
+    "Illustrative",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Sycomore",
+    "handle": "@the_sycomore",
+    "url": "https://x.com/the_sycomore"
+   },
+   "x_post": "https://x.com/The_Sycomore/status/2131449400291398069",
+   "xsrc": {
+    "post": "https://x.com/The_Sycomore/status/2131449400291398069",
+    "author": "@The_Sycomore",
+    "likes": 283,
+    "bookmarks": 114,
+    "reposts": 17,
+    "impressions": 8443,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-nfyesaf-texture-progress-animations",
+   "name": "Texture Progress",
+   "url": "https://x.com/abu_uiuxdesign/status/2131007582081040889",
+   "note": "Six progress bar cards each fill using a distinct animated texture, from pixel drops and grain to liquid waves and diamond tiles, all cycling from 0 to 100%.",
+   "noteEn": "Six progress bar cards each fill using a distinct animated texture, from pixel drops and grain to liquid waves and diamond tiles, all cycling from 0 to 100%.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@abu_uiuxdesign",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/nfyesaf-texture-progress-animations",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Experimental",
+    "Textured",
+    "Dark"
+   ],
+   "author": {
+    "name": "Abu : UI/UX Designer",
+    "handle": "@abu_uiuxdesign",
+    "url": "https://x.com/abu_uiuxdesign"
+   },
+   "x_post": "https://x.com/abu_uiuxdesign/status/2131007582081040889",
+   "xsrc": {
+    "post": "https://x.com/abu_uiuxdesign/status/2131007582081040889",
+    "author": "@abu_uiuxdesign",
+    "likes": 911,
+    "bookmarks": 629,
+    "reposts": 45,
+    "impressions": 24580,
+    "date": "2026-12-10"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-1ilbdh7-low-fps-drag-carousel",
+   "name": "Low-FPS Drag Carousel",
+   "url": "https://x.com/eduardbodak/status/2130970294743445794",
+   "note": "A draggable card slider where cards follow input at full frame rate but masks and outlines redraw at 8-12 fps, giving the UI an intentional low-fps aesthetic.",
+   "noteEn": "A draggable card slider where cards follow input at full frame rate but masks and outlines redraw at 8-12 fps, giving the UI an intentional low-fps aesthetic.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@eduardbodak",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "editorial"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/1ilbdh7-low-fps-drag-carousel",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Typographic",
+    "Experimental",
+    "Editorial",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Eduard Bodak",
+    "handle": "@eduardbodak",
+    "url": "https://x.com/eduardbodak"
+   },
+   "x_post": "https://x.com/eduardbodak/status/2130970294743445794",
+   "xsrc": {
+    "post": "https://x.com/eduardbodak/status/2130970294743445794",
+    "author": "@eduardbodak",
+    "likes": 819,
+    "bookmarks": 567,
+    "reposts": 41,
+    "impressions": 20281,
+    "date": "2026-12-10"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-2nesc4r-otp-input-component",
+   "name": "OTP Input Component",
+   "url": "https://uibrik.com/components/dash-otp",
+   "note": "A six-digit OTP input field animates through digit entry, an error state with pink-red styling, and a success state where all boxes turn green with checkmarks.",
+   "noteEn": "A six-digit OTP input field animates through digit entry, an error state with pink-red styling, and a success state where all boxes turn green with checkmarks.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@pmalay694",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "site",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/2nesc4r-otp-input-component",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Light"
+   ],
+   "author": {
+    "name": "Malay",
+    "handle": "@pmalay694",
+    "url": "https://x.com/pmalay694"
+   },
+   "x_post": "https://x.com/pmalay694/status/2131288254213480757",
+   "xsrc": {
+    "post": "https://x.com/pmalay694/status/2131288254213480757",
+    "author": "@pmalay694",
+    "likes": 65,
+    "bookmarks": 46,
+    "reposts": 4,
+    "impressions": 1783,
+    "date": "2026-12-11"
+   },
+   "official": "https://uibrik.com/components/dash-otp",
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-4rv5wsy-micrographics-print-tributes",
+   "name": "Micrographics Print Tributes",
+   "url": "https://x.com/jmdsgn/status/2131038819562737864",
+   "note": "A set of micrographic illustration cards honoring offset print production, depicting a halftone dot strip, a CMYK cyan plate, a spec approval form, and a registration mark.",
+   "noteEn": "A set of micrographic illustration cards honoring offset print production, depicting a halftone dot strip, a CMYK cyan plate, a spec approval form, and a registration mark.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@jmdsgn",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/4rv5wsy-micrographics-print-tributes",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Geometric",
+    "Minimal",
+    "Black & White",
+    "Light"
+   ],
+   "author": {
+    "name": "Jamie",
+    "handle": "@jmdsgn",
+    "url": "https://x.com/jmdsgn"
+   },
+   "x_post": "https://x.com/jmdsgn/status/2131038819562737864",
+   "xsrc": {
+    "post": "https://x.com/jmdsgn/status/2131038819562737864",
+    "author": "@jmdsgn",
+    "likes": 1010,
+    "bookmarks": 473,
+    "reposts": 26,
+    "impressions": 23059,
+    "date": "2026-12-10"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-5enb60h-big-league-chew-bench",
+   "name": "Big League Chew Bench",
+   "url": "https://x.com/iansilber/status/2131492085056545002",
+   "note": "A rendered Big League Chew bag tumbles and tears open, spilling a physics-simulated pile of shredded pink gum strands onto a light blue surface.",
+   "noteEn": "A rendered Big League Chew bag tumbles and tears open, spilling a physics-simulated pile of shredded pink gum strands onto a light blue surface.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@iansilber",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/5enb60h-big-league-chew-bench",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Light",
+    "Pastel"
+   ],
+   "author": {
+    "name": "Ian Silber",
+    "handle": "@iansilber",
+    "url": "https://x.com/iansilber"
+   },
+   "x_post": "https://x.com/iansilber/status/2131492085056545002",
+   "xsrc": {
+    "post": "https://x.com/iansilber/status/2131492085056545002",
+    "author": "@iansilber",
+    "likes": 102,
+    "bookmarks": 16,
+    "reposts": 0,
+    "impressions": 4749,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rd-b5l49gx-paper-bag-app-icon",
+   "name": "Paper Bag App Icon",
+   "url": "https://x.com/macbethmele/status/2131092097851957620",
+   "note": "Skeuomorphic app icon of a torn kraft paper bag with realistic texture and creased edges.",
+   "noteEn": "Skeuomorphic app icon of a torn kraft paper bag with realistic texture and creased edges.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@macbethmele",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/b5l49gx-paper-bag-app-icon",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Illustrative",
+    "Textured",
+    "Muted"
+   ],
+   "author": {
+    "name": "Macbeth",
+    "handle": "@macbethmele",
+    "url": "https://x.com/macbethmele"
+   },
+   "x_post": "https://x.com/macbethmele/status/2131092097851957620",
+   "xsrc": {
+    "post": "https://x.com/macbethmele/status/2131092097851957620",
+    "author": "@macbethmele",
+    "likes": 1825,
+    "bookmarks": 903,
+    "reposts": 49,
+    "impressions": 169382,
+    "date": "2026-12-10"
+   },
+   "pub": "2026-12-11",
+   "added": "2026-12-12"
   }
  ],
  "guides": [
@@ -200566,5 +201012,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-11T14:59Z"
+ "updatedAt": "2026-12-12T06:44Z"
 }
