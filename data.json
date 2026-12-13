@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12",
- "count": 5309,
+ "generated": "2026-12-13",
+ "count": 5314,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -200810,6 +200810,258 @@
    },
    "pub": "2026-12-11",
    "added": "2026-12-12"
+  },
+  {
+   "id": "rd-vafwopr-gradient-bubble-cluster-simulation",
+   "name": "Gradient Bubble Cluster",
+   "url": "https://x.com/rickyretouch/status/2025601169624568121",
+   "note": "Two rotating clusters of gradient-filled spheres continuously rearrange their internal bubble packing in a looping physics-like motion study.",
+   "noteEn": "Two rotating clusters of gradient-filled spheres continuously rearrange their internal bubble packing in a looping physics-like motion study.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@rickyretouch",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "gradient"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/vafwopr-gradient-bubble-cluster-simulation",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Abstract",
+    "3D",
+    "Vibrant",
+    "Pastel",
+    "Gradient"
+   ],
+   "author": {
+    "name": "Ricky Retouch",
+    "handle": "@rickyretouch",
+    "url": "https://x.com/rickyretouch"
+   },
+   "x_post": "https://x.com/rickyretouch/status/2025601169624568121",
+   "xsrc": {
+    "post": "https://x.com/rickyretouch/status/2025601169624568121",
+    "author": "@rickyretouch",
+    "likes": 2206,
+    "bookmarks": 605,
+    "reposts": 130,
+    "impressions": 61754,
+    "date": "2026-02-22"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rd-29eq4sm-ice-crystal-render-study",
+   "name": "Ice Crystal Render Study",
+   "url": "https://x.com/LuisBizarro/status/2131060653041578429",
+   "note": "Rendered ice chunks float and rotate above a misty dark floor, shifting shape and color from icy blue to iridescent pink and warm amber across the sequence.",
+   "noteEn": "Rendered ice chunks float and rotate above a misty dark floor, shifting shape and color from icy blue to iridescent pink and warm amber across the sequence.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@luisbizarro",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/29eq4sm-ice-crystal-render-study",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Abstract",
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Luis Bizarro",
+    "handle": "@luisbizarro",
+    "url": "https://x.com/luisbizarro"
+   },
+   "x_post": "https://x.com/LuisBizarro/status/2131060653041578429",
+   "xsrc": {
+    "post": "https://x.com/LuisBizarro/status/2131060653041578429",
+    "author": "@LuisBizarro",
+    "likes": 215,
+    "bookmarks": 75,
+    "reposts": 11,
+    "impressions": 5812,
+    "date": "2026-12-10"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rd-dr4feel-black-hole-minimalist-series",
+   "name": "Black Hole Minimalist Series",
+   "url": "https://x.com/kiuzyx/status/2131424771162419287",
+   "note": "Eight dark space illustrations compositing black holes and galaxies with geometric wireframe grids, isometric glass structures, and crosshair overlays in a sci-fi diagram aesthetic.",
+   "noteEn": "Eight dark space illustrations compositing black holes and galaxies with geometric wireframe grids, isometric glass structures, and crosshair overlays in a sci-fi diagram aesthetic.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@kiuzyx",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/dr4feel-black-hole-minimalist-series",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Geometric",
+    "Abstract",
+    "Experimental",
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "𝖐𝖎𝖚",
+    "handle": "@kiuzyx",
+    "url": "https://x.com/kiuzyx"
+   },
+   "x_post": "https://x.com/kiuzyx/status/2131424771162419287",
+   "xsrc": {
+    "post": "https://x.com/kiuzyx/status/2131424771162419287",
+    "author": "@kiuzyx",
+    "likes": 6257,
+    "bookmarks": 1630,
+    "reposts": 792,
+    "impressions": 113367,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rd-ys6jgvf-pixel-pack-opening-app",
+   "name": "Pixel Pack Opening",
+   "url": "https://x.com/Ayoubka_/status/2131434093665526140",
+   "note": "A card-collecting mobile app where swiping to rip a pack triggers a Three.js pixel-explosion that reassembles into holographic cards with coin reward animations.",
+   "noteEn": "A card-collecting mobile app where swiping to rip a pack triggers a Three.js pixel-explosion that reassembles into holographic cards with coin reward animations.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@ayoubka_",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/ys6jgvf-pixel-pack-opening-app",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Ayoub kada",
+    "handle": "@ayoubka_",
+    "url": "https://x.com/ayoubka_"
+   },
+   "x_post": "https://x.com/Ayoubka_/status/2131434093665526140",
+   "xsrc": {
+    "post": "https://x.com/Ayoubka_/status/2131434093665526140",
+    "author": "@Ayoubka_",
+    "likes": 230,
+    "bookmarks": 225,
+    "reposts": 16,
+    "impressions": 9928,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rd-f1kx8g8-dune-summon-button",
+   "name": "Dune Summon Button",
+   "url": "https://x.com/jh3yy/status/2131481831472001173",
+   "note": "A Dune-inspired button on a sandy beige page that triggers sand particle bursts, dust dispersal, and surface ripple effects on hover and click.",
+   "noteEn": "A Dune-inspired button on a sandy beige page that triggers sand particle bursts, dust dispersal, and surface ripple effects on hover and click.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@jh3yy",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/f1kx8g8-dune-summon-button",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Experimental",
+    "Textured",
+    "Light",
+    "Muted"
+   ],
+   "author": {
+    "name": "jhey ʕ•ᴥ•ʔ",
+    "handle": "@jh3yy",
+    "url": "https://x.com/jh3yy"
+   },
+   "x_post": "https://x.com/jh3yy/status/2131481831472001173",
+   "xsrc": {
+    "post": "https://x.com/jh3yy/status/2131481831472001173",
+    "author": "@jh3yy",
+    "likes": 615,
+    "bookmarks": 146,
+    "reposts": 28,
+    "impressions": 21595,
+    "date": "2026-12-11"
+   },
+   "pub": "2026-12-12",
+   "added": "2026-12-13"
   }
  ],
  "guides": [
@@ -201012,5 +201264,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-12T14:45Z"
+ "updatedAt": "2026-12-13T05:21Z"
 }
