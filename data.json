@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13",
- "count": 5314,
+ "generated": "2026-12-14",
+ "count": 5315,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201062,6 +201062,56 @@
    },
    "pub": "2026-12-12",
    "added": "2026-12-13"
+  },
+  {
+   "id": "rd-98byasr-rejected-app-icons",
+   "name": "Rejected App Icons",
+   "url": "https://x.com/manu_zurcher/status/2132038768106320039",
+   "note": "A series of iOS-shaped app icons depicting deliberately policy-violating subjects like drugs, cigarettes, body parts, and bodily fluids rendered as hyper-realistic objects.",
+   "noteEn": "A series of iOS-shaped app icons depicting deliberately policy-violating subjects like drugs, cigarettes, body parts, and bodily fluids rendered as hyper-realistic objects.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@manu_zurcher",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/98byasr-rejected-app-icons",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Experimental",
+    "3D",
+    "Playful",
+    "Illustrative"
+   ],
+   "author": {
+    "name": "Manu Zürcher",
+    "handle": "@manu_zurcher",
+    "url": "https://x.com/manu_zurcher"
+   },
+   "x_post": "https://x.com/manu_zurcher/status/2132038768106320039",
+   "xsrc": {
+    "post": "https://x.com/manu_zurcher/status/2132038768106320039",
+    "author": "@manu_zurcher",
+    "likes": 19358,
+    "bookmarks": 6472,
+    "reposts": 1015,
+    "impressions": 916402,
+    "date": "2026-12-13"
+   },
+   "pub": "2026-12-13",
+   "added": "2026-12-14"
   }
  ],
  "guides": [
@@ -201264,5 +201314,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-13T13:24Z"
+ "updatedAt": "2026-12-14T04:34Z"
 }
