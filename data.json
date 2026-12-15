@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-15",
- "count": 5315,
+ "count": 5317,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201112,6 +201112,63 @@
    },
    "pub": "2026-12-13",
    "added": "2026-12-14"
+  },
+  {
+   "id": "gh-realchendahuang-tonenote",
+   "name": "tonenote",
+   "url": "https://tonenote.chendahuang.com",
+   "note": "GitHub 新晋 UI 仓库：Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, D（GitHub ★250，MIT 许可，仓库 realchendahuang/tonenote）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, D (★250, MIT, realchendahuang/tonenote)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "gh-bradfrost-skills",
+   "name": "skills",
+   "url": "https://github.com/bradfrost/skills",
+   "note": "GitHub 新晋 UI 仓库：Brad Frost's agent skills to help with different dimensions of work and life（GitHub ★201，MIT 许可，仓库 bradfrost/skills）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Brad Frost's agent skills to help with different dimensions of work and life (★201, MIT, bradfrost/skills)",
+   "added": "2026-12-15"
   }
  ],
  "guides": [
@@ -201314,5 +201371,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-15T10:58Z"
+ "updatedAt": "2026-12-15T19:30Z"
 }
