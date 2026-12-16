@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15",
- "count": 5317,
+ "generated": "2026-12-16",
+ "count": 5325,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201169,6 +201169,403 @@
    ],
    "noteEn": "New GitHub UI repo: Brad Frost's agent skills to help with different dimensions of work and life (★201, MIT, bradfrost/skills)",
    "added": "2026-12-15"
+  },
+  {
+   "id": "rd-4956kld-ship27-waitlist-page",
+   "name": "Ship27 Waitlist Page",
+   "url": "https://vercel.com/ship",
+   "note": "Ship27's waitlist landing page where branded 3D shipping boxes animate in and stack up before dispersing to reveal a simple email sign-up form.",
+   "noteEn": "Ship27's waitlist landing page where branded 3D shipping boxes animate in and stack up before dispersing to reveal a simple email sign-up form.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@christinawu13",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal",
+    "3d"
+   ],
+   "origin": "site",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/4956kld-ship27-waitlist-page",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Minimal",
+    "3D",
+    "Light"
+   ],
+   "author": {
+    "name": "Christina Wu",
+    "handle": "@christinawu13",
+    "url": "https://x.com/christinawu13"
+   },
+   "x_post": "https://x.com/ChristinaWu13/status/2132625610522697997",
+   "xsrc": {
+    "post": "https://x.com/ChristinaWu13/status/2132625610522697997",
+    "author": "@ChristinaWu13",
+    "likes": 238,
+    "bookmarks": 155,
+    "reposts": 6,
+    "impressions": 9535,
+    "date": "2026-12-14"
+   },
+   "official": "https://vercel.com/ship",
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-4uoarre-cyberpunk-logo-aesthetics",
+   "name": "Cyberpunk Logo Aesthetics",
+   "url": "https://x.com/The_Sycomore/status/2132568126403309830",
+   "note": "A series of iconic brand logos redesigned as dystopian cyberpunk corporations, each rendered with glitch effects, neon glow, and scan-line textures on black backgrounds.",
+   "noteEn": "A series of iconic brand logos redesigned as dystopian cyberpunk corporations, each rendered with glitch effects, neon glow, and scan-line textures on black backgrounds.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@the_sycomore",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/4uoarre-cyberpunk-logo-aesthetics",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Typographic",
+    "Experimental",
+    "Retro",
+    "High Contrast",
+    "Dark",
+    "Neon"
+   ],
+   "author": {
+    "name": "Sycomore",
+    "handle": "@the_sycomore",
+    "url": "https://x.com/the_sycomore"
+   },
+   "x_post": "https://x.com/The_Sycomore/status/2132568126403309830",
+   "xsrc": {
+    "post": "https://x.com/The_Sycomore/status/2132568126403309830",
+    "author": "@The_Sycomore",
+    "likes": 2390,
+    "bookmarks": 1107,
+    "reposts": 169,
+    "impressions": 48976,
+    "date": "2026-12-14"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-28nc9zu-apple-maps-walk-time-concept",
+   "name": "Apple Maps Walk-Time Concept",
+   "url": "https://x.com/matteodotsui/status/2132894539094380596",
+   "note": "Concept for Apple Maps where dragging up from your location expands a glowing isochrone boundary, dynamically showing how far you can walk in a set time before filtering nearby places.",
+   "noteEn": "Concept for Apple Maps where dragging up from your location expands a glowing isochrone boundary, dynamically showing how far you can walk in a set time before filtering nearby places.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@matteodotsui",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/28nc9zu-apple-maps-walk-time-concept",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Matteo",
+    "handle": "@matteodotsui",
+    "url": "https://x.com/matteodotsui"
+   },
+   "x_post": "https://x.com/matteodotsui/status/2132894539094380596",
+   "xsrc": {
+    "post": "https://x.com/matteodotsui/status/2132894539094380596",
+    "author": "@matteodotsui",
+    "likes": 840,
+    "bookmarks": 358,
+    "reposts": 35,
+    "impressions": 37713,
+    "date": "2026-12-15"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-wjy5a5w-website-case-study-transition",
+   "name": "Website Transition",
+   "url": "https://x.com/ivanboroja/status/2132486781241282925",
+   "note": "A website page transition zooms from a dark hero through a wireframe blueprint reveal of mobile app screens before landing on a rendered case study mockup and reversing back.",
+   "noteEn": "A website page transition zooms from a dark hero through a wireframe blueprint reveal of mobile app screens before landing on a rendered case study mockup and reversing back.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@ivanboroja",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/wjy5a5w-website-case-study-transition",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Experimental",
+    "Dark"
+   ],
+   "author": {
+    "name": "Ivan Boroja",
+    "handle": "@ivanboroja",
+    "url": "https://x.com/ivanboroja"
+   },
+   "x_post": "https://x.com/ivanboroja/status/2132486781241282925",
+   "xsrc": {
+    "post": "https://x.com/ivanboroja/status/2132486781241282925",
+    "author": "@ivanboroja",
+    "likes": 943,
+    "bookmarks": 783,
+    "reposts": 32,
+    "impressions": 34948,
+    "date": "2026-12-14"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-meadl6m-regulatory-captcha-motion",
+   "name": "Dario Amodei",
+   "url": "https://x.com/ingi_erlingsson/status/2132879164533596185",
+   "note": "An animated piece overlaying changing hand-drawn blue graphic marks onto an expressive floating face, cycling through shapes in sync with reactive facial expressions.",
+   "noteEn": "An animated piece overlaying changing hand-drawn blue graphic marks onto an expressive floating face, cycling through shapes in sync with reactive facial expressions.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@ingi_erlingsson",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/meadl6m-regulatory-captcha-motion",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Playful",
+    "Illustrative",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Ingi Erlingsson 🪄",
+    "handle": "@ingi_erlingsson",
+    "url": "https://x.com/ingi_erlingsson"
+   },
+   "x_post": "https://x.com/ingi_erlingsson/status/2132879164533596185",
+   "xsrc": {
+    "post": "https://x.com/ingi_erlingsson/status/2132879164533596185",
+    "author": "@ingi_erlingsson",
+    "likes": 338,
+    "bookmarks": 103,
+    "reposts": 22,
+    "impressions": 13914,
+    "date": "2026-12-15"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-5ht1w6h-munch-brand-identity",
+   "name": "Munch Brand Identity",
+   "url": "https://x.com/samstooff/status/2132460602748530836",
+   "note": "Brand identity for Munch, a food discovery app, covering a hand-lettered wordmark, smiley-face logo mark in light and dark icon variants, campaign photography, and a map-based mobile UI.",
+   "noteEn": "Brand identity for Munch, a food discovery app, covering a hand-lettered wordmark, smiley-face logo mark in light and dark icon variants, campaign photography, and a map-based mobile UI.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@samstooff",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/5ht1w6h-munch-brand-identity",
+   "rdkind": "Design",
+   "rdcat": "Branding",
+   "rdstyle": [
+    "Typographic",
+    "Playful",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Sam Stoof",
+    "handle": "@samstooff",
+    "url": "https://x.com/samstooff"
+   },
+   "x_post": "https://x.com/samstooff/status/2132460602748530836",
+   "xsrc": {
+    "post": "https://x.com/samstooff/status/2132460602748530836",
+    "author": "@samstooff",
+    "likes": 285,
+    "bookmarks": 126,
+    "reposts": 2,
+    "impressions": 6422,
+    "date": "2026-12-14"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-m0qxwwh-clipo-website",
+   "name": "Clipo Website",
+   "url": "https://x.com/BausPjam/status/2132812243649896488",
+   "note": "Landing page for Clipo, a Mac reference workspace, featuring a looping 3D ribbon of colorful UI cards threaded through rollers that animates continuously beside the hero headline.",
+   "noteEn": "Landing page for Clipo, a Mac reference workspace, featuring a looping 3D ribbon of colorful UI cards threaded through rollers that animates continuously beside the hero headline.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@bauspjam",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/m0qxwwh-clipo-website",
+   "rdkind": "Design",
+   "rdcat": "Web",
+   "rdstyle": [
+    "Typographic",
+    "3D",
+    "Vibrant",
+    "Light"
+   ],
+   "author": {
+    "name": "Chien Pham",
+    "handle": "@bauspjam",
+    "url": "https://x.com/bauspjam"
+   },
+   "x_post": "https://x.com/BausPjam/status/2132812243649896488",
+   "xsrc": {
+    "post": "https://x.com/BausPjam/status/2132812243649896488",
+    "author": "@BausPjam",
+    "likes": 730,
+    "bookmarks": 524,
+    "reposts": 36,
+    "impressions": 16857,
+    "date": "2026-12-15"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rd-vtyp8xl-swipe-button-interactions",
+   "name": "Swipe Button Interactions",
+   "url": "https://x.com/RaotoleAditya/status/2132816431041626446",
+   "note": "Three swipe-to-action buttons where each handle has a tactile physical metaphor: a zipper for confirm, a coin for payment, and an eraser for delete.",
+   "noteEn": "Three swipe-to-action buttons where each handle has a tactile physical metaphor: a zipper for confirm, a coin for payment, and an eraser for delete.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@raotoleaditya",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/vtyp8xl-swipe-button-interactions",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Light"
+   ],
+   "author": {
+    "name": "Adi.",
+    "handle": "@raotoleaditya",
+    "url": "https://x.com/raotoleaditya"
+   },
+   "x_post": "https://x.com/RaotoleAditya/status/2132816431041626446",
+   "xsrc": {
+    "post": "https://x.com/RaotoleAditya/status/2132816431041626446",
+    "author": "@RaotoleAditya",
+    "likes": 882,
+    "bookmarks": 537,
+    "reposts": 38,
+    "impressions": 37809,
+    "date": "2026-12-15"
+   },
+   "pub": "2026-12-16",
+   "added": "2026-12-16"
   }
  ],
  "guides": [
@@ -201371,5 +201768,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-15T19:30Z"
+ "updatedAt": "2026-12-16T06:46Z"
 }

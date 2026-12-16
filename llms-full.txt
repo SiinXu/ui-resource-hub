@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5317 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-15 19:30 UTC.
+> Curated, multilingual directory of 5325 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-16 06:46 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5317 public UI resources: 273 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5325 public UI resources: 273 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-15 19:30 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-16 06:46 UTC.
 
 
 # Blog posts (full text, English)
@@ -6894,6 +6894,14 @@ Get Hyped. Get Noticed. Get Results.
 - Rejected App Icons | inspiration | https://x.com/manu_zurcher/status/2132038768106320039 | A series of iOS-shaped app icons depicting deliberately policy-violating subjects like drugs, cigarettes, body parts, and bodily fluids rendered as hyper-realis
 - tonenote | library | https://tonenote.chendahuang.com | New GitHub UI repo: Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 at
 - skills | library | https://github.com/bradfrost/skills | New GitHub UI repo: Brad Frost's agent skills to help with different dimensions of work and life (★201, MIT, bradfrost/skills)
+- Ship27 Waitlist Page | inspiration | https://vercel.com/ship | Ship27's waitlist landing page where branded 3D shipping boxes animate in and stack up before dispersing to reveal a simple email sign-up form.
+- Cyberpunk Logo Aesthetics | inspiration | https://x.com/The_Sycomore/status/2132568126403309830 | A series of iconic brand logos redesigned as dystopian cyberpunk corporations, each rendered with glitch effects, neon glow, and scan-line textures on black bac
+- Apple Maps Walk-Time Concept | inspiration | https://x.com/matteodotsui/status/2132894539094380596 | Concept for Apple Maps where dragging up from your location expands a glowing isochrone boundary, dynamically showing how far you can walk in a set time before 
+- Website Transition | inspiration | https://x.com/ivanboroja/status/2132486781241282925 | A website page transition zooms from a dark hero through a wireframe blueprint reveal of mobile app screens before landing on a rendered case study mockup and r
+- Dario Amodei | inspiration | https://x.com/ingi_erlingsson/status/2132879164533596185 | An animated piece overlaying changing hand-drawn blue graphic marks onto an expressive floating face, cycling through shapes in sync with reactive facial expres
+- Munch Brand Identity | inspiration | https://x.com/samstooff/status/2132460602748530836 | Brand identity for Munch, a food discovery app, covering a hand-lettered wordmark, smiley-face logo mark in light and dark icon variants, campaign photography, 
+- Clipo Website | inspiration | https://x.com/BausPjam/status/2132812243649896488 | Landing page for Clipo, a Mac reference workspace, featuring a looping 3D ribbon of colorful UI cards threaded through rollers that animates continuously beside
+- Swipe Button Interactions | inspiration | https://x.com/RaotoleAditya/status/2132816431041626446 | Three swipe-to-action buttons where each handle has a tactile physical metaphor: a zipper for confirm, a coin for payment, and an eraser for delete.
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 
