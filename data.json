@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16",
- "count": 5325,
+ "generated": "2026-12-17",
+ "count": 5326,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201566,6 +201566,32 @@
    },
    "pub": "2026-12-16",
    "added": "2026-12-16"
+  },
+  {
+   "id": "gh-ukrbublik-react-awesome-query-builder",
+   "name": "react-awesome-query-builder",
+   "url": "https://ukrbublik.github.io/react-awesome-query-builder",
+   "note": "GitHub 新晋 UI 仓库：User-friendly query builder for React（GitHub ★2271，MIT 许可，仓库 ukrbublik/react-awesome-query-builder）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: User-friendly query builder for React (★2271, MIT, ukrbublik/react-awesome-query-builder)",
+   "added": "2026-12-17"
   }
  ],
  "guides": [
@@ -201768,5 +201794,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-16T21:54Z"
+ "updatedAt": "2026-12-17T05:47Z"
 }
