@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "count": 5326,
+ "count": 5327,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201592,6 +201592,56 @@
    ],
    "noteEn": "New GitHub UI repo: User-friendly query builder for React (★2271, MIT, ukrbublik/react-awesome-query-builder)",
    "added": "2026-12-17"
+  },
+  {
+   "id": "rd-iorn4mr-themed-swipe-buttons",
+   "name": "Themed Swipe Buttons",
+   "url": "https://x.com/RaotoleAditya/status/2133906543951466659",
+   "note": "Three illustrative swipe-to-confirm controls each themed around their action: a tape roller on cardboard, a brass key on a combination lock, and a fountain pen that writes a signature on completion.",
+   "noteEn": "Three illustrative swipe-to-confirm controls each themed around their action: a tape roller on cardboard, a brass key on a combination lock, and a fountain pen that writes a signature on completion.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@raotoleaditya",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/iorn4mr-themed-swipe-buttons",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Illustrative",
+    "Light"
+   ],
+   "author": {
+    "name": "Adi.",
+    "handle": "@raotoleaditya",
+    "url": "https://x.com/raotoleaditya"
+   },
+   "x_post": "https://x.com/RaotoleAditya/status/2133906543951466659",
+   "xsrc": {
+    "post": "https://x.com/RaotoleAditya/status/2133906543951466659",
+    "author": "@RaotoleAditya",
+    "likes": 296,
+    "bookmarks": 144,
+    "reposts": 7,
+    "impressions": 13721,
+    "date": "2026-12-18"
+   },
+   "pub": "2026-12-18",
+   "added": "2026-12-18"
   }
  ],
  "guides": [
@@ -201794,5 +201844,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-18T07:08Z"
+ "updatedAt": "2026-12-18T18:20Z"
 }
