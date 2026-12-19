@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19",
- "count": 5327,
+ "count": 5328,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201642,6 +201642,55 @@
    },
    "pub": "2026-12-18",
    "added": "2026-12-18"
+  },
+  {
+   "id": "rd-dgbcars-eraser-and-broom-clear",
+   "name": "Eraser and Broom Clear",
+   "url": "https://x.com/vaibhavdotcv/status/2134244934077292740",
+   "note": "A text-clearing UI concept where a 3D eraser physically rubs away a paragraph with scattered shavings, then a broom sweeps the debris away.",
+   "noteEn": "A text-clearing UI concept where a 3D eraser physically rubs away a paragraph with scattered shavings, then a broom sweeps the debris away.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@vaibhavdotcv",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal",
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/dgbcars-eraser-and-broom-clear",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "3D",
+    "Light"
+   ],
+   "author": {
+    "name": "Vaibhav Aggarwal",
+    "handle": "@vaibhavdotcv",
+    "url": "https://x.com/vaibhavdotcv"
+   },
+   "x_post": "https://x.com/vaibhavdotcv/status/2134244934077292740",
+   "xsrc": {
+    "post": "https://x.com/vaibhavdotcv/status/2134244934077292740",
+    "author": "@vaibhavdotcv",
+    "likes": 306,
+    "bookmarks": 161,
+    "reposts": 8,
+    "impressions": 11772,
+    "date": "2026-12-19"
+   },
+   "pub": "2026-12-19",
+   "added": "2026-12-19"
   }
  ],
  "guides": [
@@ -201844,5 +201893,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-19T06:54Z"
+ "updatedAt": "2026-12-19T17:51Z"
 }
