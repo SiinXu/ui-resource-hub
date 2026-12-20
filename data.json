@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-20",
- "count": 5329,
+ "count": 5330,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201723,6 +201723,56 @@
    ],
    "noteEn": "New GitHub UI repo: React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens. Installs with shadcn. Free and MIT,  (★151, MIT, ds-spec/detent-ui)",
    "added": "2026-12-20"
+  },
+  {
+   "id": "rd-6k8jkg4-spider-man-crt-loaders",
+   "name": "Spider-Man CRT Loaders",
+   "url": "https://x.com/iamnotsrc/status/2134370684205670710",
+   "note": "Nine Spider-Man mask icons rendered as CRT dot-matrix loaders, each cycling through animated brightness states independently against a black background.",
+   "noteEn": "Nine Spider-Man mask icons rendered as CRT dot-matrix loaders, each cycling through animated brightness states independently against a black background.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@iamnotsrc",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/6k8jkg4-spider-man-crt-loaders",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Experimental",
+    "Retro",
+    "Dark"
+   ],
+   "author": {
+    "name": "src",
+    "handle": "@iamnotsrc",
+    "url": "https://x.com/iamnotsrc"
+   },
+   "x_post": "https://x.com/iamnotsrc/status/2134370684205670710",
+   "xsrc": {
+    "post": "https://x.com/iamnotsrc/status/2134370684205670710",
+    "author": "@iamnotsrc",
+    "likes": 6101,
+    "bookmarks": 965,
+    "reposts": 423,
+    "impressions": 62450,
+    "date": "2026-12-19"
+   },
+   "pub": "2026-12-20",
+   "added": "2026-12-20"
   }
  ],
  "guides": [
@@ -201925,5 +201975,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-20T07:01Z"
+ "updatedAt": "2026-12-20T17:55Z"
 }
