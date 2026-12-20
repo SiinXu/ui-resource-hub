@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19",
- "count": 5328,
+ "generated": "2026-12-20",
+ "count": 5329,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201691,6 +201691,38 @@
    },
    "pub": "2026-12-19",
    "added": "2026-12-19"
+  },
+  {
+   "id": "gh-ds-spec-detent-ui",
+   "name": "detent-ui",
+   "url": "https://detentui.com",
+   "note": "GitHub 新晋 UI 仓库：React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens. Installs with shadcn. Free and MIT, （GitHub ★151，MIT 许可，仓库 ds-spec/detent-ui）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "chart",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens. Installs with shadcn. Free and MIT,  (★151, MIT, ds-spec/detent-ui)",
+   "added": "2026-12-20"
   }
  ],
  "guides": [
@@ -201893,5 +201925,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-19T17:51Z"
+ "updatedAt": "2026-12-20T04:55Z"
 }
