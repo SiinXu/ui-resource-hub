@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 5331,
+ "count": 5332,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201804,6 +201804,58 @@
    ],
    "noteEn": "New GitHub UI repo: Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML. (★151, MIT, productdevbook/hamur)",
    "added": "2026-12-21"
+  },
+  {
+   "id": "rd-xxyop1c-tech-tools-as-floppy-disks",
+   "name": "Tech Tools as Floppy Disks",
+   "url": "https://x.com/dom_strykowski/status/2134741726472323551",
+   "note": "A choreographed 3D render cycling through floppy disks styled after Figma, Paper, Claude, GPT, and Slack, each with unique materials and branded labels.",
+   "noteEn": "A choreographed 3D render cycling through floppy disks styled after Figma, Paper, Claude, GPT, and Slack, each with unique materials and branded labels.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@dom_strykowski",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro",
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/xxyop1c-tech-tools-as-floppy-disks",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Retro",
+    "3D",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Dominik Strykowski",
+    "handle": "@dom_strykowski",
+    "url": "https://x.com/dom_strykowski"
+   },
+   "x_post": "https://x.com/dom_strykowski/status/2134741726472323551",
+   "xsrc": {
+    "post": "https://x.com/dom_strykowski/status/2134741726472323551",
+    "author": "@dom_strykowski",
+    "likes": 486,
+    "bookmarks": 226,
+    "reposts": 23,
+    "impressions": 12310,
+    "date": "2026-12-20"
+   },
+   "pub": "2026-12-21",
+   "added": "2026-12-21"
   }
  ],
  "guides": [
@@ -202006,5 +202058,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-21T05:33Z"
+ "updatedAt": "2026-12-21T07:49Z"
 }
