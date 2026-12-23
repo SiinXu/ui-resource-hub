@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-23",
- "count": 5332,
+ "count": 5334,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201856,6 +201856,108 @@
    },
    "pub": "2026-12-21",
    "added": "2026-12-21"
+  },
+  {
+   "id": "rd-kvfinkz-dessn-splash-screen-experiments",
+   "name": "Dessn Splash Screen Experiments",
+   "url": "https://x.com/k_grajeda/status/2135470877588226061",
+   "note": "A set of Dessn sign-in screen concepts cycling through botanical illustrations and time-of-day greetings, with each variant using a distinct color palette and illustrative floral backdrop.",
+   "noteEn": "A set of Dessn sign-in screen concepts cycling through botanical illustrations and time-of-day greetings, with each variant using a distinct color palette and illustrative floral backdrop.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@k_grajeda",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/kvfinkz-dessn-splash-screen-experiments",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Illustrative",
+    "Organic",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Kevin Grajeda",
+    "handle": "@k_grajeda",
+    "url": "https://x.com/k_grajeda"
+   },
+   "x_post": "https://x.com/k_grajeda/status/2135470877588226061",
+   "xsrc": {
+    "post": "https://x.com/k_grajeda/status/2135470877588226061",
+    "author": "@k_grajeda",
+    "likes": 467,
+    "bookmarks": 266,
+    "reposts": 9,
+    "impressions": 8826,
+    "date": "2026-12-22"
+   },
+   "pub": "2026-12-23",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "rd-h0nj277-ghost-character-material-study",
+   "name": "Pen Character",
+   "url": "https://x.com/joshpuckett/status/2135741707866218726",
+   "note": "A 3D pen character with a soft beret cycles through animated material states, from plain lavender to galaxy sparkle, iridescent teal, and pastel gradients.",
+   "noteEn": "A 3D pen character with a soft beret cycles through animated material states, from plain lavender to galaxy sparkle, iridescent teal, and pastel gradients.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@joshpuckett",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful",
+    "gradient"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/h0nj277-ghost-character-material-study",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Light",
+    "Pastel",
+    "Gradient"
+   ],
+   "author": {
+    "name": "joshpuckett",
+    "handle": "@joshpuckett",
+    "url": "https://x.com/joshpuckett"
+   },
+   "x_post": "https://x.com/joshpuckett/status/2135741707866218726",
+   "xsrc": {
+    "post": "https://x.com/joshpuckett/status/2135741707866218726",
+    "author": "@joshpuckett",
+    "likes": 129,
+    "bookmarks": 21,
+    "reposts": 0,
+    "impressions": 3906,
+    "date": "2026-12-23"
+   },
+   "pub": "2026-12-23",
+   "added": "2026-12-23"
   }
  ],
  "guides": [
@@ -202058,5 +202160,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-23T07:47Z"
+ "updatedAt": "2026-12-23T19:41Z"
 }
