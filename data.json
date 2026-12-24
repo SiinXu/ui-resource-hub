@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-24",
- "count": 5335,
+ "count": 5339,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201983,6 +201983,196 @@
    ],
    "noteEn": "Trending Show HN design/UI tool (31 pts): Kitbash-UI, UI component library for your software dev factories",
    "added": "2026-12-24"
+  },
+  {
+   "id": "rd-o0itf4o-train-sun-seat-picker",
+   "name": "Train Sun Seat Picker",
+   "url": "https://x.com/peterdev934/status/2135714543082905977",
+   "note": "A seat selection UI for trains that shows a top-down rendered carriage view and a time scrubber revealing how sunlight moves across each seat during the journey.",
+   "noteEn": "A seat selection UI for trains that shows a top-down rendered carriage view and a time scrubber revealing how sunlight moves across each seat during the journey.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@peterdev934",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/o0itf4o-train-sun-seat-picker",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Soft UI",
+    "Light"
+   ],
+   "author": {
+    "name": "peter",
+    "handle": "@peterdev934",
+    "url": "https://x.com/peterdev934"
+   },
+   "x_post": "https://x.com/peterdev934/status/2135714543082905977",
+   "xsrc": {
+    "post": "https://x.com/peterdev934/status/2135714543082905977",
+    "author": "@peterdev934",
+    "likes": 186,
+    "bookmarks": 59,
+    "reposts": 3,
+    "impressions": 20332,
+    "date": "2026-12-23"
+   },
+   "pub": "2026-12-24",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rd-z3duoyy-balloon-art-tool-onboarding",
+   "name": "Balloon Art Tool Onboarding",
+   "url": "https://x.com/zygat3r/status/2135767127487611240",
+   "note": "Interactive tool onboarding sequence where 3D balloon sculptures morph through states to demonstrate gestures like pull, twist, trace, and trail inside a multiplayer design tool.",
+   "noteEn": "Interactive tool onboarding sequence where 3D balloon sculptures morph through states to demonstrate gestures like pull, twist, trace, and trail inside a multiplayer design tool.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@zygat3r",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/z3duoyy-balloon-art-tool-onboarding",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Playful"
+   ],
+   "author": {
+    "name": "Leo",
+    "handle": "@zygat3r",
+    "url": "https://x.com/zygat3r"
+   },
+   "x_post": "https://x.com/zygat3r/status/2135767127487611240",
+   "xsrc": {
+    "post": "https://x.com/zygat3r/status/2135767127487611240",
+    "author": "@zygat3r",
+    "likes": 52,
+    "bookmarks": 29,
+    "reposts": 6,
+    "impressions": 2113,
+    "date": "2026-12-23"
+   },
+   "pub": "2026-12-24",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rd-wheo4qa-maps-ai-booking-ui",
+   "name": "Maps AI Booking",
+   "url": "https://x.com/flowstated/status/2135768473137713225",
+   "note": "A concept UI shows a Maps notification pill expanding into a Grok Bot chat where a natural-language restaurant booking request is answered instantly.",
+   "noteEn": "A concept UI shows a Maps notification pill expanding into a Grok Bot chat where a natural-language restaurant booking request is answered instantly.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@flowstated",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/wheo4qa-maps-ai-booking-ui",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Light"
+   ],
+   "author": {
+    "name": "erik",
+    "handle": "@flowstated",
+    "url": "https://x.com/flowstated"
+   },
+   "x_post": "https://x.com/flowstated/status/2135768473137713225",
+   "xsrc": {
+    "post": "https://x.com/flowstated/status/2135768473137713225",
+    "author": "@flowstated",
+    "likes": 235,
+    "bookmarks": 138,
+    "reposts": 4,
+    "impressions": 7900,
+    "date": "2026-12-23"
+   },
+   "pub": "2026-12-24",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rd-6dp2tic-investor-strategy-cards",
+   "name": "Investor Strategy Cards",
+   "url": "https://x.com/builtbysasha/status/2135439012190146660",
+   "note": "A mobile app lets users swipe between dark trading cards for famous investors, each showing their annual return, portfolio holdings, and an animated handwritten philosophy quote.",
+   "noteEn": "A mobile app lets users swipe between dark trading cards for famous investors, each showing their annual return, portfolio holdings, and an animated handwritten philosophy quote.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@builtbysasha",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/6dp2tic-investor-strategy-cards",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Illustrative",
+    "Dark"
+   ],
+   "author": {
+    "name": "Sasha",
+    "handle": "@builtbysasha",
+    "url": "https://x.com/builtbysasha"
+   },
+   "x_post": "https://x.com/builtbysasha/status/2135439012190146660",
+   "xsrc": {
+    "post": "https://x.com/builtbysasha/status/2135439012190146660",
+    "author": "@builtbysasha",
+    "likes": 384,
+    "bookmarks": 352,
+    "reposts": 14,
+    "impressions": 16637,
+    "date": "2026-12-22"
+   },
+   "pub": "2026-12-24",
+   "added": "2026-12-24"
   }
  ],
  "guides": [
@@ -202185,5 +202375,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-24T05:59Z"
+ "updatedAt": "2026-12-24T07:49Z"
 }
