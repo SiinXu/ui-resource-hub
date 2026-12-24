@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23",
- "count": 5334,
+ "generated": "2026-12-24",
+ "count": 5335,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -201958,6 +201958,31 @@
    },
    "pub": "2026-12-23",
    "added": "2026-12-23"
+  },
+  {
+   "id": "hn-51017713",
+   "name": "Kitbash-UI, UI component library for your software dev facto",
+   "url": "https://github.com/plattegruber/kitbash-ui",
+   "note": "Hacker News「Show HN」近期热门设计/UI 工具（31 分）：Kitbash-UI, UI component library for your software dev factories",
+   "type": "tool",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "Hacker News",
+   "pricing": "unknown",
+   "tags": [
+    "HTML",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "tool"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Trending Show HN design/UI tool (31 pts): Kitbash-UI, UI component library for your software dev factories",
+   "added": "2026-12-24"
   }
  ],
  "guides": [
@@ -202160,5 +202185,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-23T19:41Z"
+ "updatedAt": "2026-12-24T05:59Z"
 }
