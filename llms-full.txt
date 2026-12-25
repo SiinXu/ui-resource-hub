@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5339 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-24 19:38 UTC.
+> Curated, multilingual directory of 5340 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-25 05:55 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5339 public UI resources: 276 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5340 public UI resources: 277 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-24 19:38 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-25 05:55 UTC.
 
 
 # Blog posts (full text, English)
@@ -6916,6 +6916,7 @@ Get Hyped. Get Noticed. Get Results.
 - Balloon Art Tool Onboarding | inspiration | https://x.com/zygat3r/status/2135767127487611240 | Interactive tool onboarding sequence where 3D balloon sculptures morph through states to demonstrate gestures like pull, twist, trace, and trail inside a multip
 - Maps AI Booking | inspiration | https://x.com/flowstated/status/2135768473137713225 | A concept UI shows a Maps notification pill expanding into a Grok Bot chat where a natural-language restaurant booking request is answered instantly.
 - Investor Strategy Cards | inspiration | https://x.com/builtbysasha/status/2135439012190146660 | A mobile app lets users swipe between dark trading cards for famous investors, each showing their annual return, portfolio holdings, and an animated handwritten
+- feega | library | https://feega.app | New GitHub UI repo: Click any element in your running app, edit it visually, and Feega writes the change to your code. Free and open source. (★202, Apache-2.0, 
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 
