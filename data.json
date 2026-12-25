@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-25",
- "count": 5340,
+ "count": 5341,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202201,6 +202201,60 @@
    ],
    "noteEn": "New GitHub UI repo: Click any element in your running app, edit it visually, and Feega writes the change to your code. Free and open source. (★202, Apache-2.0, andreabuttarelli/feega)",
    "added": "2026-12-25"
+  },
+  {
+   "id": "rd-0ovn7v3-thermal-gradient-hands",
+   "name": "Thermal Gradient Hands",
+   "url": "https://x.com/me____likex/status/2136147684499325400",
+   "note": "Animated 3D hand models cycle through poses on black, each wrapped in shifting thermal gradient colors from green and blue to red and orange.",
+   "noteEn": "Animated 3D hand models cycle through poses on black, each wrapped in shifting thermal gradient colors from green and blue to red and orange.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@me____likex",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "gradient"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/0ovn7v3-thermal-gradient-hands",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Abstract",
+    "Experimental",
+    "3D",
+    "Dark",
+    "Vibrant",
+    "Gradient"
+   ],
+   "author": {
+    "name": "melike turgut",
+    "handle": "@me____likex",
+    "url": "https://x.com/me____likex"
+   },
+   "x_post": "https://x.com/me____likex/status/2136147684499325400",
+   "xsrc": {
+    "post": "https://x.com/me____likex/status/2136147684499325400",
+    "author": "@me____likex",
+    "likes": 1229,
+    "bookmarks": 633,
+    "reposts": 39,
+    "impressions": 25887,
+    "date": "2026-12-24"
+   },
+   "pub": "2026-12-24",
+   "added": "2026-12-25"
   }
  ],
  "guides": [
@@ -202403,5 +202457,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-25T05:55Z"
+ "updatedAt": "2026-12-25T08:02Z"
 }
