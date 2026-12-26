@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25",
- "count": 5341,
+ "generated": "2026-12-26",
+ "count": 5342,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202255,6 +202255,31 @@
    },
    "pub": "2026-12-24",
    "added": "2026-12-25"
+  },
+  {
+   "id": "hn-51051252",
+   "name": "Rejigged - New Designs from Technic sets you already own",
+   "url": "https://rejigged.app/",
+   "note": "Hacker News「Show HN」近期热门设计/UI 工具（78 分）：Rejigged - New Designs from Technic sets you already own",
+   "type": "tool",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "Hacker News",
+   "pricing": "unknown",
+   "tags": [
+    "HTML",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "tool"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Trending Show HN design/UI tool (78 pts): Rejigged - New Designs from Technic sets you already own",
+   "added": "2026-12-26"
   }
  ],
  "guides": [
@@ -202457,5 +202482,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-25T19:26Z"
+ "updatedAt": "2026-12-26T05:48Z"
 }
