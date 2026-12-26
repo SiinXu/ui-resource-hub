@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-26",
- "count": 5342,
+ "count": 5345,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202280,6 +202280,152 @@
    ],
    "noteEn": "Trending Show HN design/UI tool (78 pts): Rejigged - New Designs from Technic sets you already own",
    "added": "2026-12-26"
+  },
+  {
+   "id": "rd-ecytld1-x-christmas-like-button",
+   "name": "X Christmas Like Button",
+   "url": "https://x.com/DesignGuru01/status/2136254093396172918",
+   "note": "Recreated take on the X like button animation swapping the heart for a Christmas tree emoji, complete with the confetti dot burst and circular ring effects.",
+   "noteEn": "Recreated take on the X like button animation swapping the heart for a Christmas tree emoji, complete with the confetti dot burst and circular ring effects.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@designguru01",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/ecytld1-x-christmas-like-button",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Playful",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Naty",
+    "handle": "@designguru01",
+    "url": "https://x.com/designguru01"
+   },
+   "x_post": "https://x.com/DesignGuru01/status/2136254093396172918",
+   "xsrc": {
+    "post": "https://x.com/DesignGuru01/status/2136254093396172918",
+    "author": "@DesignGuru01",
+    "likes": 112251,
+    "bookmarks": 864,
+    "reposts": 1525,
+    "impressions": 1668921,
+    "date": "2026-12-25"
+   },
+   "pub": "2026-12-26",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rd-ybeor7s-ios-circular-complications",
+   "name": "iOS Circular Complications",
+   "url": "https://x.com/noechague/status/2136159811938988331",
+   "note": "Nine animated watchOS circular complications loop simultaneously, each with a distinct arc style showing live-updating values for AQI, battery, weather, compass, flight and finance data.",
+   "noteEn": "Nine animated watchOS circular complications loop simultaneously, each with a distinct arc style showing live-updating values for AQI, battery, weather, compass, flight and finance data.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@noechague",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/ybeor7s-ios-circular-complications",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Vibrant",
+    "Light"
+   ],
+   "author": {
+    "name": "Noe",
+    "handle": "@noechague",
+    "url": "https://x.com/noechague"
+   },
+   "x_post": "https://x.com/noechague/status/2136159811938988331",
+   "xsrc": {
+    "post": "https://x.com/noechague/status/2136159811938988331",
+    "author": "@noechague",
+    "likes": 2744,
+    "bookmarks": 1370,
+    "reposts": 100,
+    "impressions": 128410,
+    "date": "2026-12-24"
+   },
+   "pub": "2026-12-26",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rd-ym5nt9b-voice-ai-input-concepts",
+   "name": "Voice AI Input Concepts",
+   "url": "https://x.com/linziyan0410/status/2136280056049856848",
+   "note": "Two voice AI listening card concepts compare an ASCII waveform visualization against a dot-grid waveform as a command is transcribed in real time.",
+   "noteEn": "Two voice AI listening card concepts compare an ASCII waveform visualization against a dot-grid waveform as a command is transcribed in real time.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@linziyan0410",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/ym5nt9b-voice-ai-input-concepts",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Experimental",
+    "Dark",
+    "Monochrome"
+   ],
+   "author": {
+    "name": "Ziyan Lin",
+    "handle": "@linziyan0410",
+    "url": "https://x.com/linziyan0410"
+   },
+   "x_post": "https://x.com/linziyan0410/status/2136280056049856848",
+   "xsrc": {
+    "post": "https://x.com/linziyan0410/status/2136280056049856848",
+    "author": "@linziyan0410",
+    "likes": 1742,
+    "bookmarks": 1234,
+    "reposts": 63,
+    "impressions": 72921,
+    "date": "2026-12-25"
+   },
+   "pub": "2026-12-26",
+   "added": "2026-12-26"
   }
  ],
  "guides": [
@@ -202482,5 +202628,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-26T05:48Z"
+ "updatedAt": "2026-12-26T07:46Z"
 }
