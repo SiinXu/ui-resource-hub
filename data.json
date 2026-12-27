@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-27",
- "count": 5346,
+ "count": 5348,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202456,6 +202456,100 @@
    ],
    "noteEn": "New GitHub UI repo: Vietnam logo and icon library: Vietnamese bank and brand logos, dishes and line icons of its provinces, plus tech and Web3 logos. SVG and PNG, React, Vue, Svelte, Swift, Android, P (★290, MIT, RinNguyens/vnlogos)",
    "added": "2026-12-27"
+  },
+  {
+   "id": "rd-xba7tfx-ios-live-activities-design",
+   "name": "iOS Live Activities Design",
+   "url": "https://x.com/noechague/status/2136897644630888498",
+   "note": "Nine iOS Live Activity widget concepts displayed simultaneously, each showing live-updating data like timers, flight tracking, health metrics, and lap times on dark rounded cards.",
+   "noteEn": "Nine iOS Live Activity widget concepts displayed simultaneously, each showing live-updating data like timers, flight tracking, health metrics, and lap times on dark rounded cards.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@noechague",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/xba7tfx-ios-live-activities-design",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Noe",
+    "handle": "@noechague",
+    "url": "https://x.com/noechague"
+   },
+   "x_post": "https://x.com/noechague/status/2136897644630888498",
+   "xsrc": {
+    "post": "https://x.com/noechague/status/2136897644630888498",
+    "author": "@noechague",
+    "likes": 472,
+    "bookmarks": 251,
+    "reposts": 17,
+    "impressions": 13890,
+    "date": "2026-12-26"
+   },
+   "pub": "2026-12-27",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "rd-cqz4w1f-peelable-button-interaction",
+   "name": "Peelable Button",
+   "url": "https://x.com/matteodotsui/status/2136844805309071662",
+   "note": "A Continue button styled as a peelable sticker that curls away on hover to reveal a solid blue button underneath, with the peeled layer flipping off screen.",
+   "noteEn": "A Continue button styled as a peelable sticker that curls away on hover to reveal a solid blue button underneath, with the peeled layer flipping off screen.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@matteodotsui",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/cqz4w1f-peelable-button-interaction",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Soft UI",
+    "Light"
+   ],
+   "author": {
+    "name": "Matteo",
+    "handle": "@matteodotsui",
+    "url": "https://x.com/matteodotsui"
+   },
+   "x_post": "https://x.com/matteodotsui/status/2136844805309071662",
+   "xsrc": {
+    "post": "https://x.com/matteodotsui/status/2136844805309071662",
+    "author": "@matteodotsui",
+    "likes": 427,
+    "bookmarks": 168,
+    "reposts": 16,
+    "impressions": 20531,
+    "date": "2026-12-26"
+   },
+   "pub": "2026-12-26",
+   "added": "2026-12-27"
   }
  ],
  "guides": [
@@ -202658,5 +202752,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-27T05:40Z"
+ "updatedAt": "2026-12-27T07:44Z"
 }
