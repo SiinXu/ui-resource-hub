@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26",
- "count": 5345,
+ "generated": "2026-12-27",
+ "count": 5346,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202426,6 +202426,36 @@
    },
    "pub": "2026-12-26",
    "added": "2026-12-26"
+  },
+  {
+   "id": "gh-rinnguyens-vnlogos",
+   "name": "vnlogos",
+   "url": "https://vnlogos.com",
+   "note": "GitHub 新晋 UI 仓库：Vietnam logo and icon library: Vietnamese bank and brand logos, dishes and line icons of its provinces, plus tech and Web3 logos. SVG and PNG, React, Vue, Svelte, Swift, Android, P（GitHub ★290，MIT 许可，仓库 RinNguyens/vnlogos）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "Vue",
+    "Svelte",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Vietnam logo and icon library: Vietnamese bank and brand logos, dishes and line icons of its provinces, plus tech and Web3 logos. SVG and PNG, React, Vue, Svelte, Swift, Android, P (★290, MIT, RinNguyens/vnlogos)",
+   "added": "2026-12-27"
   }
  ],
  "guides": [
@@ -202628,5 +202658,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-26T18:19Z"
+ "updatedAt": "2026-12-27T05:40Z"
 }
