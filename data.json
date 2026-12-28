@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-28",
- "count": 5349,
+ "count": 5350,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202576,6 +202576,56 @@
    ],
    "noteEn": "New GitHub UI repo: Liquid Glass for Android. Try 51 interactive examples and bring them to Jetpack Compose. (★243, Apache-2.0, NiladriHazra/LiquidDroid)",
    "added": "2026-12-28"
+  },
+  {
+   "id": "rd-dgvhs1a-dark-light-mode-toggle",
+   "name": "Dark/Light Mode Toggle",
+   "url": "https://x.com/sergizal/status/2137166712927592644",
+   "note": "A 3D-rendered toggle switch uses a moon and glowing sun as its knob, animating through a cinematic space eclipse sequence before resolving back to the toggle form.",
+   "noteEn": "A 3D-rendered toggle switch uses a moon and glowing sun as its knob, animating through a cinematic space eclipse sequence before resolving back to the toggle form.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@sergizal",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/dgvhs1a-dark-light-mode-toggle",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Dark",
+    "Light"
+   ],
+   "author": {
+    "name": "Sergi Zal",
+    "handle": "@sergizal",
+    "url": "https://x.com/sergizal"
+   },
+   "x_post": "https://x.com/sergizal/status/2137166712927592644",
+   "xsrc": {
+    "post": "https://x.com/sergizal/status/2137166712927592644",
+    "author": "@sergizal",
+    "likes": 7385,
+    "bookmarks": 1865,
+    "reposts": 526,
+    "impressions": 256706,
+    "date": "2026-12-27"
+   },
+   "pub": "2026-12-27",
+   "added": "2026-12-28"
   }
  ],
  "guides": [
@@ -202778,5 +202828,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-28T06:20Z"
+ "updatedAt": "2026-12-28T08:48Z"
 }
