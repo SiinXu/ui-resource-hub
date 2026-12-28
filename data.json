@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-28",
- "count": 5350,
+ "count": 5352,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202626,6 +202626,102 @@
    },
    "pub": "2026-12-27",
    "added": "2026-12-28"
+  },
+  {
+   "id": "rd-k1sjw6n-opus-5-6-badge-animations",
+   "name": "Opus 5.6 Badge Animations",
+   "url": "https://x.com/AdamPolify/status/2137174195096391991",
+   "note": "Four distinct tier badges animate through choreographed assembly sequences, each revealing layered 3D-styled forms in copper, silver, purple, and gold on a dark background.",
+   "noteEn": "Four distinct tier badges animate through choreographed assembly sequences, each revealing layered 3D-styled forms in copper, silver, purple, and gold on a dark background.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@adampolify",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/k1sjw6n-opus-5-6-badge-animations",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Geometric",
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "AKA Venom",
+    "handle": "@adampolify",
+    "url": "https://x.com/adampolify"
+   },
+   "x_post": "https://x.com/AdamPolify/status/2137174195096391991",
+   "xsrc": {
+    "post": "https://x.com/AdamPolify/status/2137174195096391991",
+    "author": "@AdamPolify",
+    "likes": 681,
+    "bookmarks": 441,
+    "reposts": 30,
+    "impressions": 25056,
+    "date": "2026-12-27"
+   },
+   "pub": "2026-12-28",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "rd-4iohzhn-text-a-setting-to-mom",
+   "name": "Text a Setting to Mom",
+   "url": "https://x.com/moguzbulbul/status/2137549134261543290",
+   "note": "iOS concept where a phone setting like Text Size is shared as an interactive slider inside a Messages bubble, letting Mom adjust it remotely.",
+   "noteEn": "iOS concept where a phone setting like Text Size is shared as an interactive slider inside a Messages bubble, letting Mom adjust it remotely.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@moguzbulbul",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/4iohzhn-text-a-setting-to-mom",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Dark"
+   ],
+   "author": {
+    "name": "Oğuz B",
+    "handle": "@moguzbulbul",
+    "url": "https://x.com/moguzbulbul"
+   },
+   "x_post": "https://x.com/moguzbulbul/status/2137549134261543290",
+   "xsrc": {
+    "post": "https://x.com/moguzbulbul/status/2137549134261543290",
+    "author": "@moguzbulbul",
+    "likes": 4558,
+    "bookmarks": 720,
+    "reposts": 139,
+    "impressions": 226306,
+    "date": "2026-12-28"
+   },
+   "pub": "2026-12-28",
+   "added": "2026-12-28"
   }
  ],
  "guides": [
@@ -202828,5 +202924,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-28T08:48Z"
+ "updatedAt": "2026-12-28T23:29Z"
 }
