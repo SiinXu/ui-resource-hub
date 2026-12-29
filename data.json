@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-29",
- "count": 5363,
+ "count": 5364,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -203034,6 +203034,55 @@
    ],
    "noteEn": "Listed in awesome-shadcn-ui: MIT shadcn registry of AI chat and coding-agent components, such as plan, terminal, diff, change review and approvals, for React, Vue, Svelte, Solid and Web Components, built on UI SDK.",
    "added": "2026-12-29"
+  },
+  {
+   "id": "rd-ol0ocm2-legora-chair-spin",
+   "name": "Legora Chair Spin",
+   "url": "https://x.com/eduardwieandt/status/2137593166018552187",
+   "note": "Interactive 3D scene where clicking 'turn' spins a rendered office chair and sends a stack of Legora law books scattering across the floor with physics simulation.",
+   "noteEn": "Interactive 3D scene where clicking 'turn' spins a rendered office chair and sends a stack of Legora law books scattering across the floor with physics simulation.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@eduardwieandt",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/ol0ocm2-legora-chair-spin",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Light"
+   ],
+   "author": {
+    "name": "Eduard",
+    "handle": "@eduardwieandt",
+    "url": "https://x.com/eduardwieandt"
+   },
+   "x_post": "https://x.com/eduardwieandt/status/2137593166018552187",
+   "xsrc": {
+    "post": "https://x.com/eduardwieandt/status/2137593166018552187",
+    "author": "@eduardwieandt",
+    "likes": 193,
+    "bookmarks": 67,
+    "reposts": 2,
+    "impressions": 4919,
+    "date": "2026-12-28"
+   },
+   "pub": "2026-12-29",
+   "added": "2026-12-29"
   }
  ],
  "guides": [
@@ -203236,5 +203285,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-29T07:01Z"
+ "updatedAt": "2026-12-29T08:48Z"
 }
