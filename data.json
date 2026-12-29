@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28",
- "count": 5352,
+ "generated": "2026-12-29",
+ "count": 5363,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -202722,6 +202722,318 @@
    },
    "pub": "2026-12-28",
    "added": "2026-12-28"
+  },
+  {
+   "id": "gh-nazmijavier-uistacks",
+   "name": "uistacks",
+   "url": "https://uistacks.dev",
+   "note": "GitHub 新晋 UI 仓库：Animated React components for AI agents, dashboards and checkout. Free set, MIT. Tailwind CSS + Motion.（GitHub ★158，MIT 许可，仓库 nazmijavier/uistacks）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Animated React components for AI agents, dashboards and checkout. Free set, MIT. Tailwind CSS + Motion. (★158, MIT, nazmijavier/uistacks)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-github-com-ravijoon-agentdeck-ui",
+   "name": "agentdeck-ui",
+   "url": "https://github.com/ravijoon/agentdeck-ui",
+   "note": "awesome-shadcn-ui 收录：Free React base components for data-dense apps, installable from a shadcn registry, with light and dark tokens and a Tailwind preset.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Free React base components for data-dense apps, installable from a shadcn registry, with light and dark tokens and a Tailwind preset.",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-github-com-ganonym741-ergon-shadcn-ui",
+   "name": "ergonui",
+   "url": "https://github.com/ganonym741/ergon-shadcn-ui",
+   "note": "awesome-shadcn-ui 收录：Editable React components with typed, composable APIs, interactive playgrounds, and advanced data controls. Built on shadcn/ui component source and community work.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "table"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Editable React components with typed, composable APIs, interactive playgrounds, and advanced data controls. Built on shadcn/ui component source and community work.",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-kui-tszones-com",
+   "name": "kui",
+   "url": "https://kui.tszones.com",
+   "note": "awesome-shadcn-ui 收录：Compose Multiplatform components and starter that bring shadcn/ui colors and the copy-and-own model to Android apps, installed by copying Kotlin source with one command.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "form"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Compose Multiplatform components and starter that bring shadcn/ui colors and the copy-and-own model to Android apps, installed by copying Kotlin source with one command.",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-github-com-cadornajansen-shipbits",
+   "name": "shipbits",
+   "url": "https://github.com/cadornajansen/shipbits",
+   "note": "awesome-shadcn-ui 收录：Interactive React components you can customize, copy, and ship. A free, open-source UI library featuring animated components, microinteractions, and live previews built for React and shadcn/ui.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Interactive React components you can customize, copy, and ship. A free, open-source UI library featuring animated components, microinteractions, and live previews built for React and shadcn/ui.",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-snapicon-dev",
+   "name": "snapicon",
+   "url": "https://snapicon.dev",
+   "note": "awesome-shadcn-ui 收录：1,692 micro-animated SVG icons and 28 UI font suites for React and Next.js, with 250 icons free and the full set under a one-time paid license, available as SVG, PNG or GIF or via the Shadcn CLI.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: 1,692 micro-animated SVG icons and 28 UI font suites for React and Next.js, with 250 icons free and the full set under a one-time paid license, available as SVG, PNG or GIF or via the Shadcn CLI.",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-snugui-com",
+   "name": "snug-ui",
+   "url": "https://snugui.com/",
+   "note": "awesome-shadcn-ui 收录：Components for shadcn/ui projects that understand people, like a date field where you just type \"next friday\" and a disabled button that tells you why it's disabled; 137 are free under MIT, and a paid",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Components for shadcn/ui projects that understand people, like a date field where you just type \"next friday\" and a disabled button that tells you why it's disabled; 137 are free under MIT, and a paid",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-github-com-pqoqubbw-zriz",
+   "name": "zriz",
+   "url": "https://github.com/pqoqubbw/zriz",
+   "note": "awesome-shadcn-ui 收录：Shadcn registry with an image cropper that feels like the crop tool in iOS Photos",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Shadcn registry with an image cropper that feels like the crop tool in iOS Photos",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-thedirectors-agency-ui",
+   "name": "0nlytype",
+   "url": "https://thedirectors.agency/ui/",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry of React components made only of type, with no icons, cards or shadows: two typefaces, one accent and a lot of space.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of React components made only of type, with no icons, cards or shadows: two typefaces, one accent and a lot of space.",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-8b-com-templates",
+   "name": "8b-templates",
+   "url": "https://8b.com/templates/",
+   "note": "awesome-shadcn-ui 收录：MIT shadcn registry of 20 one-page business websites in plain HTML with GSAP scroll animation (not React components); `npx shadcn add` drops index.html, AGENTS.md, LICENSE and CREDITS.md into the proj",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT shadcn registry of 20 one-page business websites in plain HTML with GSAP scroll animation (not React components); `npx shadcn add` drops index.html, AGENTS.md, LICENSE and CREDITS.md into the proj",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aw-kindui-dev-docs-agent-ui",
+   "name": "agent-ui",
+   "url": "https://kindui.dev/docs/agent-ui/",
+   "note": "awesome-shadcn-ui 收录：MIT shadcn registry of AI chat and coding-agent components, such as plan, terminal, diff, change review and approvals, for React, Vue, Svelte, Solid and Web Components, built on UI SDK.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT shadcn registry of AI chat and coding-agent components, such as plan, terminal, diff, change review and approvals, for React, Vue, Svelte, Solid and Web Components, built on UI SDK.",
+   "added": "2026-12-29"
   }
  ],
  "guides": [
@@ -202924,5 +203236,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-28T23:29Z"
+ "updatedAt": "2026-12-29T07:01Z"
 }
