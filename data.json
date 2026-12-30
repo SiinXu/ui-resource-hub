@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29",
- "count": 5364,
+ "generated": "2026-12-30",
+ "count": 5375,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -203083,6 +203083,322 @@
    },
    "pub": "2026-12-29",
    "added": "2026-12-29"
+  },
+  {
+   "id": "gh-poyrazavsever-copy-any-ui",
+   "name": "copy-any-ui",
+   "url": "https://www.npmjs.com/package/copy-any-ui",
+   "note": "GitHub 新晋 UI 仓库：Copy any design into your app: 351 website blocks and 90 themes, for shadcn/ui, Tailwind, daisyUI, MUI, Mantine, Bootstrap and more. One command, written in Rust.（GitHub ★224，MIT 许可，仓库 poyrazavsever/copy-any-ui）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "HTML",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: Copy any design into your app: 351 website blocks and 90 themes, for shadcn/ui, Tailwind, daisyUI, MUI, Mantine, Bootstrap and more. One command, written in Rust. (★224, MIT, poyrazavsever/copy-any-ui)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-github-com-pdvsilva-casulo",
+   "name": "casulo",
+   "url": "https://github.com/PDvSilva/casulo",
+   "note": "awesome-shadcn-ui 收录：Shadcn registry of 158 free MIT UI components (24 in plain HTML, 134 in React) that coding agents can find and copy through a local MCP server.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Shadcn registry of 158 free MIT UI components (24 in plain HTML, 134 in React) that coding agents can find and copy through a local MCP server.",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-cottoncandy-dev",
+   "name": "cottoncandy",
+   "url": "https://cottoncandy.dev",
+   "note": "awesome-shadcn-ui 收录：shadcn registry of React components and blocks for AI agent apps, including a chat sidebar, approval cards, task lists, data tables and charts, with a free MIT set and a paid Pro tier.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "chart",
+    "table",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: shadcn registry of React components and blocks for AI agent apps, including a chat sidebar, approval cards, task lists, data tables and charts, with a free MIT set and a paid Pro tier.",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-ingotui-com",
+   "name": "ingot-ui",
+   "url": "https://ingotui.com/",
+   "note": "awesome-shadcn-ui 收录：Fourteen dashboard design systems installable with the shadcn CLI: charts, KPI cards, tables and full pages in React, Tailwind CSS v4 and Figma; the Loopo system and 26 templates are free for personal",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "chart",
+    "table",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Fourteen dashboard design systems installable with the shadcn CLI: charts, KPI cards, tables and full pages in React, Tailwind CSS v4 and Figma; the Loopo system and 26 templates are free for personal",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-loopkitui-com",
+   "name": "loopkit",
+   "url": "https://loopkitui.com",
+   "note": "awesome-shadcn-ui 收录：React components for AI agent apps (approvals, run traces, audit logs, cost) as a shadcn registry; 51 of the 199 components are free, the rest need a paid plan.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: React components for AI agent apps (approvals, run traces, audit logs, cost) as a shadcn registry; 51 of the 199 components are free, the rest need a paid plan.",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-pidstack-com",
+   "name": "pidstack",
+   "url": "https://pidstack.com",
+   "note": "awesome-shadcn-ui 收录：P&ID, electrical, automation and gauge symbols for operator screens, installable with shadcn; 60 free, the rest of the 798 need a paid license.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: P&ID, electrical, automation and gauge symbols for operator screens, installable with shadcn; 60 free, the rest of the 798 need a paid license.",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-jiguang132-com-systems-jguang-ui",
+   "name": "jguang-ui",
+   "url": "https://jiguang132.com/systems/jguang-ui",
+   "note": "awesome-shadcn-ui 收录：Free bilingual (English and Chinese) shadcn registry shipping separate Base UI and Radix UI bundles on Tailwind CSS v4, paired with a zero-auth MCP server covering 35,540 SVG icons, 7,654 brand logos",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Free bilingual (English and Chinese) shadcn registry shipping separate Base UI and Radix UI bundles on Tailwind CSS v4, paired with a zero-auth MCP server covering 35,540 SVG icons, 7,654 brand logos",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-kashi-sepantapouya-com-en",
+   "name": "kashi",
+   "url": "https://kashi.sepantapouya.com/en/",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry (`@kashi`) of 136 React components for Persian and right-to-left apps, such as a Jalali date picker, Iranian ID and bank card fields and a map of Iran; docs are in Persian",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry (`@kashi`) of 136 React components for Persian and right-to-left apps, such as a Jalali date picker, Iranian ID and bank card fields and a map of Iran; docs are in Persian",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-github-com-rizamohq-rizamo-ui",
+   "name": "rizamo-ui",
+   "url": "https://github.com/rizamohq/rizamo-ui",
+   "note": "awesome-shadcn-ui 收录：Open-source shadcn registry of social post previews, a post composer and Next.js blocks to connect accounts and publish with Rizamo, free for 2 social accounts and paid after that.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Open-source shadcn registry of social post previews, a post composer and Next.js blocks to connect accounts and publish with Rizamo, free for 2 social accounts and paid after that.",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-rowpine-com",
+   "name": "rowpine",
+   "url": "https://rowpine.com",
+   "note": "awesome-shadcn-ui 收录：Pivot tables, a pivot designer, and Excel and PDF export for TanStack Table, installed with the shadcn CLI; the MIT components and CSV export are free, while Excel, PDF and pivots work free with a not",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "table"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Pivot tables, a pivot designer, and Excel and PDF export for TanStack Table, installed with the shadcn CLI; the MIT components and CSV export are free, while Excel, PDF and pivots work free with a not",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "aw-everyonesdesign-pages-dev-registry",
+   "name": "everyone-s-design",
+   "url": "https://everyonesdesign.pages.dev/registry/",
+   "note": "awesome-shadcn-ui 收录：Brand design-token themes for shadcn/ui, shipping Apple, Stripe, Spotify and Starbucks as light and dark CSS variable packs installable with the shadcn CLI, with four free sample packs and paid Pro pa",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Brand design-token themes for shadcn/ui, shipping Apple, Stripe, Spotify and Starbucks as light and dark CSS variable packs installable with the shadcn CLI, with four free sample packs and paid Pro pa",
+   "added": "2026-12-30"
   }
  ],
  "guides": [
@@ -203285,5 +203601,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-29T20:56Z"
+ "updatedAt": "2026-12-30T06:16Z"
 }

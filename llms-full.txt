@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5364 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-29 20:56 UTC.
+> Curated, multilingual directory of 5375 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-30 06:16 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5364 public UI resources: 284 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5375 public UI resources: 287 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-29 20:56 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-30 06:16 UTC.
 
 
 # Blog posts (full text, English)
@@ -6941,6 +6941,17 @@ Get Hyped. Get Noticed. Get Results.
 - 8b-templates | collection | https://8b.com/templates/ | Listed in awesome-shadcn-ui: MIT shadcn registry of 20 one-page business websites in plain HTML with GSAP scroll animation (not React components); `npx shadcn a
 - agent-ui | collection | https://kindui.dev/docs/agent-ui/ | Listed in awesome-shadcn-ui: MIT shadcn registry of AI chat and coding-agent components, such as plan, terminal, diff, change review and approvals, for React, V
 - Legora Chair Spin | inspiration | https://x.com/eduardwieandt/status/2137593166018552187 | Interactive 3D scene where clicking 'turn' spins a rendered office chair and sends a stack of Legora law books scattering across the floor with physics simulati
+- copy-any-ui | library | https://www.npmjs.com/package/copy-any-ui | New GitHub UI repo: Copy any design into your app: 351 website blocks and 90 themes, for shadcn/ui, Tailwind, daisyUI, MUI, Mantine, Bootstrap and more. One com
+- casulo | library | https://github.com/PDvSilva/casulo | Listed in awesome-shadcn-ui: Shadcn registry of 158 free MIT UI components (24 in plain HTML, 134 in React) that coding agents can find and copy through a local
+- cottoncandy | collection | https://cottoncandy.dev | Listed in awesome-shadcn-ui: shadcn registry of React components and blocks for AI agent apps, including a chat sidebar, approval cards, task lists, data tables
+- ingot-ui | collection | https://ingotui.com/ | Listed in awesome-shadcn-ui: Fourteen dashboard design systems installable with the shadcn CLI: charts, KPI cards, tables and full pages in React, Tailwind CSS 
+- loopkit | collection | https://loopkitui.com | Listed in awesome-shadcn-ui: React components for AI agent apps (approvals, run traces, audit logs, cost) as a shadcn registry; 51 of the 199 components are fre
+- pidstack | collection | https://pidstack.com | Listed in awesome-shadcn-ui: P&ID, electrical, automation and gauge symbols for operator screens, installable with shadcn; 60 free, the rest of the 798 need a p
+- jguang-ui | collection | https://jiguang132.com/systems/jguang-ui | Listed in awesome-shadcn-ui: Free bilingual (English and Chinese) shadcn registry shipping separate Base UI and Radix UI bundles on Tailwind CSS v4, paired with
+- kashi | collection | https://kashi.sepantapouya.com/en/ | Listed in awesome-shadcn-ui: MIT-licensed shadcn registry (`@kashi`) of 136 React components for Persian and right-to-left apps, such as a Jalali date picker, I
+- rizamo-ui | library | https://github.com/rizamohq/rizamo-ui | Listed in awesome-shadcn-ui: Open-source shadcn registry of social post previews, a post composer and Next.js blocks to connect accounts and publish with Rizamo
+- rowpine | collection | https://rowpine.com | Listed in awesome-shadcn-ui: Pivot tables, a pivot designer, and Excel and PDF export for TanStack Table, installed with the shadcn CLI; the MIT components and 
+- everyone-s-design | collection | https://everyonesdesign.pages.dev/registry/ | Listed in awesome-shadcn-ui: Brand design-token themes for shadcn/ui, shipping Apple, Stripe, Spotify and Starbucks as light and dark CSS variable packs install
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 
