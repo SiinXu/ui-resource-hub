@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-30",
- "count": 5375,
+ "count": 5378,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -203399,6 +203399,155 @@
    ],
    "noteEn": "Listed in awesome-shadcn-ui: Brand design-token themes for shadcn/ui, shipping Apple, Stripe, Spotify and Starbucks as light and dark CSS variable packs installable with the shadcn CLI, with four free sample packs and paid Pro pa",
    "added": "2026-12-30"
+  },
+  {
+   "id": "rd-jdlxror-crypto-logos-1984-edition",
+   "name": "Crypto Logos, 1984 Edition",
+   "url": "https://x.com/MixemaCrypto/status/2137962029856305494",
+   "note": "19 crypto and fintech brand logos reimagined as retro 1984 megacorp identities with CRT scanlines, dark backgrounds, and era-specific graphic treatments.",
+   "noteEn": "19 crypto and fintech brand logos reimagined as retro 1984 megacorp identities with CRT scanlines, dark backgrounds, and era-specific graphic treatments.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@mixemacrypto",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "retro"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/jdlxror-crypto-logos-1984-edition",
+   "rdkind": "Design",
+   "rdcat": "Illustration",
+   "rdstyle": [
+    "Retro",
+    "Illustrative",
+    "High Contrast",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Maxime",
+    "handle": "@mixemacrypto",
+    "url": "https://x.com/mixemacrypto"
+   },
+   "x_post": "https://x.com/MixemaCrypto/status/2137962029856305494",
+   "xsrc": {
+    "post": "https://x.com/MixemaCrypto/status/2137962029856305494",
+    "author": "@MixemaCrypto",
+    "likes": 423,
+    "bookmarks": 192,
+    "reposts": 22,
+    "impressions": 11642,
+    "date": "2026-12-29"
+   },
+   "pub": "2026-12-30",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "rd-x8oher5-kirby-air-ride-disc-render",
+   "name": "Kirby Air Ride Disc",
+   "url": "https://x.com/sayphur/status/2138049650280312881",
+   "note": "A 3D-rendered GameCube disc for Kirby Air Ride rotates in a slow loop, with iridescent material shifts and pink neon rim lighting across the full sequence.",
+   "noteEn": "A 3D-rendered GameCube disc for Kirby Air Ride rotates in a slow loop, with iridescent material shifts and pink neon rim lighting across the full sequence.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@sayphur",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/x8oher5-kirby-air-ride-disc-render",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "sayphur",
+    "handle": "@sayphur",
+    "url": "https://x.com/sayphur"
+   },
+   "x_post": "https://x.com/sayphur/status/2138049650280312881",
+   "xsrc": {
+    "post": "https://x.com/sayphur/status/2138049650280312881",
+    "author": "@sayphur",
+    "likes": 6895,
+    "bookmarks": 879,
+    "reposts": 799,
+    "impressions": 72832,
+    "date": "2026-12-29"
+   },
+   "pub": "2026-12-30",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "rd-f8kfvsu-pull-to-unsend-gesture",
+   "name": "Pull to Unsend",
+   "url": "https://x.com/cmd_shiftbusra/status/2137949267696222337",
+   "note": "iOS iMessage prototype where dragging down on a sent bubble triggers a pull-to-unsend gesture that removes the message and restores its text to the compose field.",
+   "noteEn": "iOS iMessage prototype where dragging down on a sent bubble triggers a pull-to-unsend gesture that removes the message and restores its text to the compose field.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@cmd_shiftbusra",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/f8kfvsu-pull-to-unsend-gesture",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Minimal",
+    "Light"
+   ],
+   "author": {
+    "name": "Busra Demirci",
+    "handle": "@cmd_shiftbusra",
+    "url": "https://x.com/cmd_shiftbusra"
+   },
+   "x_post": "https://x.com/cmd_shiftbusra/status/2137949267696222337",
+   "xsrc": {
+    "post": "https://x.com/cmd_shiftbusra/status/2137949267696222337",
+    "author": "@cmd_shiftbusra",
+    "likes": 1015,
+    "bookmarks": 314,
+    "reposts": 34,
+    "impressions": 32076,
+    "date": "2026-12-29"
+   },
+   "pub": "2026-12-29",
+   "added": "2026-12-30"
   }
  ],
  "guides": [
@@ -203601,5 +203750,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-30T06:16Z"
+ "updatedAt": "2026-12-30T08:33Z"
 }
