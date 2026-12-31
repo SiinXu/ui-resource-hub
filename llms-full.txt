@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5378 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-30 20:25 UTC.
+> Curated, multilingual directory of 5388 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-31 06:13 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5378 public UI resources: 287 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5388 public UI resources: 290 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-30 20:25 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-31 06:13 UTC.
 
 
 # Blog posts (full text, English)
@@ -6955,6 +6955,16 @@ Get Hyped. Get Noticed. Get Results.
 - Crypto Logos, 1984 Edition | inspiration | https://x.com/MixemaCrypto/status/2137962029856305494 | 19 crypto and fintech brand logos reimagined as retro 1984 megacorp identities with CRT scanlines, dark backgrounds, and era-specific graphic treatments.
 - Kirby Air Ride Disc | inspiration | https://x.com/sayphur/status/2138049650280312881 | A 3D-rendered GameCube disc for Kirby Air Ride rotates in a slow loop, with iridescent material shifts and pink neon rim lighting across the full sequence.
 - Pull to Unsend | inspiration | https://x.com/cmd_shiftbusra/status/2137949267696222337 | iOS iMessage prototype where dragging down on a sent bubble triggers a pull-to-unsend gesture that removes the message and restores its text to the compose fiel
+- fulloop-ai-agent | library | https://www.fulloop.ai | New GitHub UI repo: AI interview practice with agentic AI interviewers — coding, system design and resume/JD rounds, live coaching and scorecards. FastAPI + Rea
+- ruido | library | https://ruido.ana.sh | New GitHub UI repo: A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies. (
+- alphenex-lab | collection | https://alphenex.com/lab/magnetic-button | Listed in awesome-shadcn-ui: Free MIT shadcn registry of motion components for marketing sites in plain React and CSS, including a magnetic button, sticky stack
+- jiggicons | collection | https://jiggicons.com/docs/shadcn | Listed in awesome-shadcn-ui: 6,010 animated React icons with spring motion and spatial sound, installed icon by icon with the shadcn CLI; 80 are free and the fu
+- sphpnp-com | collection | https://www.sphpnp.com/ | Listed in awesome-shadcn-ui: A free Indian stock research site whose stock pages, screener and data tables are built on shadcn/ui components, with open source c
+- react-native-patine | collection | https://patine.dev | Listed in awesome-shadcn-ui: React Native components for iOS, Android and web with an API modelled on shadcn/ui: 76 free MIT components, plus a paid Pro tier of
+- relay-blocks-free | library | https://github.com/BoryBro/relay-blocks-free | Listed in awesome-shadcn-ui: Five editorial Next.js marketing blocks built with shadcn/ui, Tailwind CSS v4 and an agent-readable registry; free for one owned si
+- airflib | collection | https://airflib.com/ | Listed in awesome-shadcn-ui: shadcn registry of React components and flows for AI products (search, sign-in, card decks, sliders, inputs, an agent avatar), test
+- anvol-kits | collection | https://anvolworks.com/kits | Listed in awesome-shadcn-ui: shadcn registry of ready-made pieces for small products: undo toast, command palette, inline edit and sortable list for React, Expo
+- arbokui | collection | https://arbokui.com | Listed in awesome-shadcn-ui: shadcn registry of themeable React components, blocks and page templates for Tailwind v4, built for coding agents with an MCP serve
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 

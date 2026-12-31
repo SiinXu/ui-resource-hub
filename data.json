@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30",
- "count": 5378,
+ "generated": "2026-12-31",
+ "count": 5388,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -203548,6 +203548,295 @@
    },
    "pub": "2026-12-29",
    "added": "2026-12-30"
+  },
+  {
+   "id": "gh-codercouple-fulloop-ai-agent",
+   "name": "fulloop-ai-agent",
+   "url": "https://www.fulloop.ai",
+   "note": "GitHub 新晋 UI 仓库：AI interview practice with agentic AI interviewers — coding, system design and resume/JD rounds, live coaching and scorecards. FastAPI + React.（GitHub ★182，Apache-2.0 许可，仓库 CoderCouple/fulloop-ai-agent）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: AI interview practice with agentic AI interviewers — coding, system design and resume/JD rounds, live coaching and scorecards. FastAPI + React. (★182, Apache-2.0, CoderCouple/fulloop-ai-agent)",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "gh-anaarsonist-ruido",
+   "name": "ruido",
+   "url": "https://ruido.ana.sh",
+   "note": "GitHub 新晋 UI 仓库：A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies.（GitHub ★243，MIT 许可，仓库 AnaArsonist/ruido）",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "GitHub",
+   "pricing": "free",
+   "tags": [
+    "React",
+    "Vue",
+    "Svelte",
+    "开源",
+    "自动收录"
+   ],
+   "ct": [],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "New GitHub UI repo: A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies. (★243, MIT, AnaArsonist/ruido)",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-alphenex-com-lab-magnetic-button",
+   "name": "alphenex-lab",
+   "url": "https://alphenex.com/lab/magnetic-button",
+   "note": "awesome-shadcn-ui 收录：Free MIT shadcn registry of motion components for marketing sites in plain React and CSS, including a magnetic button, sticky stacking cards, odometer pricing and 3D image reels.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Free MIT shadcn registry of motion components for marketing sites in plain React and CSS, including a magnetic button, sticky stacking cards, odometer pricing and 3D image reels.",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-jiggicons-com-docs-shadcn",
+   "name": "jiggicons",
+   "url": "https://jiggicons.com/docs/shadcn",
+   "note": "awesome-shadcn-ui 收录：6,010 animated React icons with spring motion and spatial sound, installed icon by icon with the shadcn CLI; 80 are free and the full set is a paid one-time licence.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "icon"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: 6,010 animated React icons with spring motion and spatial sound, installed icon by icon with the shadcn CLI; 80 are free and the full set is a paid one-time licence.",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-sphpnp-com",
+   "name": "sphpnp-com",
+   "url": "https://www.sphpnp.com/",
+   "note": "awesome-shadcn-ui 收录：A free Indian stock research site whose stock pages, screener and data tables are built on shadcn/ui components, with open source code.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "table"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: A free Indian stock research site whose stock pages, screener and data tables are built on shadcn/ui components, with open source code.",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-patine-dev",
+   "name": "react-native-patine",
+   "url": "https://patine.dev",
+   "note": "awesome-shadcn-ui 收录：React Native components for iOS, Android and web with an API modelled on shadcn/ui: 76 free MIT components, plus a paid Pro tier of animated pieces, blocks and app screens.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: React Native components for iOS, Android and web with an API modelled on shadcn/ui: 76 free MIT components, plus a paid Pro tier of animated pieces, blocks and app screens.",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-github-com-borybro-relay-blocks-free",
+   "name": "relay-blocks-free",
+   "url": "https://github.com/BoryBro/relay-blocks-free",
+   "note": "awesome-shadcn-ui 收录：Five editorial Next.js marketing blocks built with shadcn/ui, Tailwind CSS v4 and an agent-readable registry; free for one owned site, with a paid license required for client or multi-site use.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout",
+    "editor"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Five editorial Next.js marketing blocks built with shadcn/ui, Tailwind CSS v4 and an agent-readable registry; free for one owned site, with a paid license required for client or multi-site use.",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-airflib-com",
+   "name": "airflib",
+   "url": "https://airflib.com/",
+   "note": "awesome-shadcn-ui 收录：shadcn registry of React components and flows for AI products (search, sign-in, card decks, sliders, inputs, an agent avatar), tested in Safari, Chrome and Firefox on phones and desktops; 19 free MIT",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "form"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: shadcn registry of React components and flows for AI products (search, sign-in, card decks, sliders, inputs, an agent avatar), tested in Safari, Chrome and Firefox on phones and desktops; 19 free MIT",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-anvolworks-com-kits",
+   "name": "anvol-kits",
+   "url": "https://anvolworks.com/kits",
+   "note": "awesome-shadcn-ui 收录：shadcn registry of ready-made pieces for small products: undo toast, command palette, inline edit and sortable list for React, Expo onboarding and paywall screens, a clickable product demo and a one-p",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "table"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: shadcn registry of ready-made pieces for small products: undo toast, command palette, inline edit and sortable list for React, Expo onboarding and paywall screens, a clickable product demo and a one-p",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aw-arbokui-com",
+   "name": "arbokui",
+   "url": "https://arbokui.com",
+   "note": "awesome-shadcn-ui 收录：shadcn registry of themeable React components, blocks and page templates for Tailwind v4, built for coding agents with an MCP server; free parts install with no token and Pro parts need a one-time Lif",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: shadcn registry of themeable React components, blocks and page templates for Tailwind v4, built for coding agents with an MCP server; free parts install with no token and Pro parts need a one-time Lif",
+   "added": "2026-12-31"
   }
  ],
  "guides": [
@@ -203750,5 +204039,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-30T20:25Z"
+ "updatedAt": "2026-12-31T06:13Z"
 }
