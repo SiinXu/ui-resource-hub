@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-31",
- "count": 5388,
+ "count": 5389,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -203837,6 +203837,57 @@
    ],
    "noteEn": "Listed in awesome-shadcn-ui: shadcn registry of themeable React components, blocks and page templates for Tailwind v4, built for coding agents with an MCP server; free parts install with no token and Pro parts need a one-time Lif",
    "added": "2026-12-31"
+  },
+  {
+   "id": "rd-w30qrzs-apple-liquid-glass-app-icons",
+   "name": "Apple Liquid Glass App Icons",
+   "url": "https://x.com/Sdymoondesign/status/2138305625096704094",
+   "note": "A series of app icons built with Apple Liquid Glass, ranging from translucent geometric forms and glowing accents to illustrative mascots and vibrant character-based icons.",
+   "noteEn": "A series of app icons built with Apple Liquid Glass, ranging from translucent geometric forms and glowing accents to illustrative mascots and vibrant character-based icons.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@sdymoondesign",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "glass"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/w30qrzs-apple-liquid-glass-app-icons",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Illustrative",
+    "Glassmorphism",
+    "Dark",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Moon",
+    "handle": "@sdymoondesign",
+    "url": "https://x.com/sdymoondesign"
+   },
+   "x_post": "https://x.com/Sdymoondesign/status/2138305625096704094",
+   "xsrc": {
+    "post": "https://x.com/Sdymoondesign/status/2138305625096704094",
+    "author": "@Sdymoondesign",
+    "likes": 956,
+    "bookmarks": 692,
+    "reposts": 17,
+    "impressions": 41440,
+    "date": "2026-12-30"
+   },
+   "pub": "2026-12-31",
+   "added": "2026-12-31"
   }
  ],
  "guides": [
@@ -204039,5 +204090,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-31T06:13Z"
+ "updatedAt": "2026-12-31T08:32Z"
 }
