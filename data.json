@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31",
- "count": 5389,
+ "generated": "2027-01-01",
+ "count": 5399,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -203888,6 +203888,295 @@
    },
    "pub": "2026-12-31",
    "added": "2026-12-31"
+  },
+  {
+   "id": "aw-authui-pro",
+   "name": "authui",
+   "url": "https://authui.pro/",
+   "note": "awesome-shadcn-ui 收录：A shadcn/ui registry of React components and blocks for authentication, user profiles, and account management, with free and premium components.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: A shadcn/ui registry of React components and blocks for authentication, user profiles, and account management, with free and premium components.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-github-com-algorizetech-avara-ui",
+   "name": "avara-ui",
+   "url": "https://github.com/AlgorizeTech/Avara-UI",
+   "note": "awesome-shadcn-ui 收录：Open-source animated React components and blocks for shadcn/ui, installable with the shadcn CLI or via MCP.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "motion",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Open-source animated React components and blocks for shadcn/ui, installable with the shadcn CLI or via MCP.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-ui-benderai-app",
+   "name": "bender-ui",
+   "url": "https://ui.benderai.app",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry of 104 React components, each with a live demo, its code, its props and a prompt for your AI, installable with the shadcn CLI.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 104 React components, each with a live demo, its code, its props and a prompt for your AI, installable with the shadcn CLI.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-bklit-com",
+   "name": "bklit-ui",
+   "url": "https://bklit.com",
+   "note": "awesome-shadcn-ui 收录：MIT shadcn registry of 20+ animated React chart components, including line, area, bar, pie, heatmap and sankey, built with d3 and Motion and themed with Tailwind CSS, with a beta React Native version.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "motion",
+    "chart"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT shadcn registry of 20+ animated React chart components, including line, area, bar, pie, heatmap and sankey, built with d3 and Motion and themed with Tailwind CSS, with a beta React Native version.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-github-com-tusharkhadde-bollard-ui",
+   "name": "bollard-ui",
+   "url": "https://github.com/Tusharkhadde/Bollard-UI",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry of 341 copy-paste React guardrails that catch costly UI mistakes, like an extra zero in an amount, a double charge or a delete on the wrong target.",
+   "type": "library",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 341 copy-paste React guardrails that catch costly UI mistakes, like an extra zero in an amount, a double charge or a delete on the wrong target.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-caliperui-site",
+   "name": "caliper-ui",
+   "url": "https://caliperui.site/",
+   "note": "awesome-shadcn-ui 收录：Shadcn registry of React controls, charts, and product UI blocks with an MIT-licensed free collection and paid Pro screens and app templates.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "chart",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Shadcn registry of React controls, charts, and product UI blocks with an MIT-licensed free collection and paid Pro screens and app templates.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-usechartory-com",
+   "name": "chartory",
+   "url": "https://usechartory.com",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry of 100 React chart types (sankey, gantt, calendar heatmap, ridgeline …), each laid out from its data at four sizes in SVG with no chart library; types 101–132, widgets and",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "chart"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 100 React chart types (sankey, gantt, calendar heatmap, ridgeline …), each laid out from its data at four sizes in SVG with no chart library; types 101–132, widgets and",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-chartpatch-dev",
+   "name": "chartpatch",
+   "url": "https://chartpatch.dev",
+   "note": "awesome-shadcn-ui 收录：MIT-licensed shadcn registry of 27 copy-and-own React chart blocks, dashboards, and primitives on Recharts with typed data contracts, semantic chart validation, and zero-row AI chat and MCP adapters.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chat",
+    "chart",
+    "layout"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 27 copy-and-own React chart blocks, dashboards, and primitives on Recharts with typed data contracts, semantic chart validation, and zero-row AI chat and MCP adapters.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-chartreuse-dev",
+   "name": "chartreuse",
+   "url": "https://chartreuse.dev",
+   "note": "awesome-shadcn-ui 收录：MIT shadcn registry of 215 chart types with motion and sound, grouped by data type, each live with real public data; also a CLI, an MCP server and an agent skill, and export to MP4.",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "motion",
+    "chart"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: MIT shadcn registry of 215 chart types with motion and sound, grouped by data type, each live with real public data; also a CLI, an MCP server and an agent skill, and export to MP4.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "aw-chartslibraryui-com",
+   "name": "chartslibraryui",
+   "url": "https://chartslibraryui.com",
+   "note": "awesome-shadcn-ui 收录：Chart library with 74 chart types, installed with the shadcn CLI: each chart is one TypeScript file you can edit, with no other chart library underneath. MCP server for coding agents. 41 charts are fr",
+   "type": "collection",
+   "section": "每日新收录",
+   "sectionTitle": "开源组件库与组件注册表 · 补全",
+   "sectionDesc": "",
+   "source": "awesome-shadcn-ui",
+   "pricing": "unknown",
+   "tags": [
+    "React",
+    "shadcn",
+    "自动收录"
+   ],
+   "ct": [
+    "chart"
+   ],
+   "rt": [
+    "component-library"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "noteEn": "Listed in awesome-shadcn-ui: Chart library with 74 chart types, installed with the shadcn CLI: each chart is one TypeScript file you can edit, with no other chart library underneath. MCP server for coding agents. 41 charts are fr",
+   "added": "2027-01-01"
   }
  ],
  "guides": [
@@ -204090,5 +204379,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-31T20:40Z"
+ "updatedAt": "2027-01-01T06:47Z"
 }

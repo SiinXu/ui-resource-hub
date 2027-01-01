@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5389 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2026-12-31 20:40 UTC.
+> Curated, multilingual directory of 5399 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2027-01-01 06:47 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5389 public UI resources: 290 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5399 public UI resources: 292 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2026-12-31 20:40 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2027-01-01 06:47 UTC.
 
 
 # Blog posts (full text, English)
@@ -6966,6 +6966,16 @@ Get Hyped. Get Noticed. Get Results.
 - anvol-kits | collection | https://anvolworks.com/kits | Listed in awesome-shadcn-ui: shadcn registry of ready-made pieces for small products: undo toast, command palette, inline edit and sortable list for React, Expo
 - arbokui | collection | https://arbokui.com | Listed in awesome-shadcn-ui: shadcn registry of themeable React components, blocks and page templates for Tailwind v4, built for coding agents with an MCP serve
 - Apple Liquid Glass App Icons | inspiration | https://x.com/Sdymoondesign/status/2138305625096704094 | A series of app icons built with Apple Liquid Glass, ranging from translucent geometric forms and glowing accents to illustrative mascots and vibrant character-
+- authui | collection | https://authui.pro/ | Listed in awesome-shadcn-ui: A shadcn/ui registry of React components and blocks for authentication, user profiles, and account management, with free and premiu
+- avara-ui | library | https://github.com/AlgorizeTech/Avara-UI | Listed in awesome-shadcn-ui: Open-source animated React components and blocks for shadcn/ui, installable with the shadcn CLI or via MCP.
+- bender-ui | collection | https://ui.benderai.app | Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 104 React components, each with a live demo, its code, its props and a prompt for your AI, installa
+- bklit-ui | collection | https://bklit.com | Listed in awesome-shadcn-ui: MIT shadcn registry of 20+ animated React chart components, including line, area, bar, pie, heatmap and sankey, built with d3 and M
+- bollard-ui | library | https://github.com/Tusharkhadde/Bollard-UI | Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 341 copy-paste React guardrails that catch costly UI mistakes, like an extra zero in an amount, a d
+- caliper-ui | collection | https://caliperui.site/ | Listed in awesome-shadcn-ui: Shadcn registry of React controls, charts, and product UI blocks with an MIT-licensed free collection and paid Pro screens and app 
+- chartory | collection | https://usechartory.com | Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 100 React chart types (sankey, gantt, calendar heatmap, ridgeline …), each laid out from its data a
+- chartpatch | collection | https://chartpatch.dev | Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of 27 copy-and-own React chart blocks, dashboards, and primitives on Recharts with typed data contract
+- chartreuse | collection | https://chartreuse.dev | Listed in awesome-shadcn-ui: MIT shadcn registry of 215 chart types with motion and sound, grouped by data type, each live with real public data; also a CLI, an
+- chartslibraryui | collection | https://chartslibraryui.com | Listed in awesome-shadcn-ui: Chart library with 74 chart types, installed with the shadcn CLI: each chart is one TypeScript file you can edit, with no other cha
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 
