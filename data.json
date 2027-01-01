@@ -1,6 +1,6 @@
 {
  "generated": "2027-01-01",
- "count": 5399,
+ "count": 5407,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -204177,6 +204177,396 @@
    ],
    "noteEn": "Listed in awesome-shadcn-ui: Chart library with 74 chart types, installed with the shadcn CLI: each chart is one TypeScript file you can edit, with no other chart library underneath. MCP server for coding agents. 41 charts are fr",
    "added": "2027-01-01"
+  },
+  {
+   "id": "rd-1e8v9j2-flower-clock-widgets",
+   "name": "Flower Clock Widgets",
+   "url": "https://x.com/SolutionB2u/status/2138865190745637022",
+   "note": "A set of flower-shaped clock widget icons cycles through vibrant color themes, each toggling between a raised 3D petal form and a debossed cutout with animated clock hands.",
+   "noteEn": "A set of flower-shaped clock widget icons cycles through vibrant color themes, each toggling between a raised 3D petal form and a debossed cutout with animated clock hands.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@solutionb2u",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d",
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/1e8v9j2-flower-clock-widgets",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Playful",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "solutionb",
+    "handle": "@solutionb2u",
+    "url": "https://x.com/solutionb2u"
+   },
+   "x_post": "https://x.com/SolutionB2u/status/2138865190745637022",
+   "xsrc": {
+    "post": "https://x.com/SolutionB2u/status/2138865190745637022",
+    "author": "@SolutionB2u",
+    "likes": 79,
+    "bookmarks": 43,
+    "reposts": 0,
+    "impressions": 2493,
+    "date": "2027-01-01"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-59xiwk0-flight-seat-picker-ui",
+   "name": "Flight Seat Picker UI",
+   "url": "https://x.com/PostiauxCharles/status/2138587958630285533",
+   "note": "A flight app concept where a satellite Earth map tracks sun position in real time while a 3D-rendered seat map lets users pick their seat by row and column.",
+   "noteEn": "A flight app concept where a satellite Earth map tracks sun position in real time while a 3D-rendered seat map lets users pick their seat by row and column.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@postiauxcharles",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/59xiwk0-flight-seat-picker-ui",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Charles Postiaux",
+    "handle": "@postiauxcharles",
+    "url": "https://x.com/postiauxcharles"
+   },
+   "x_post": "https://x.com/PostiauxCharles/status/2138587958630285533",
+   "xsrc": {
+    "post": "https://x.com/PostiauxCharles/status/2138587958630285533",
+    "author": "@PostiauxCharles",
+    "likes": 793,
+    "bookmarks": 389,
+    "reposts": 29,
+    "impressions": 36930,
+    "date": "2026-12-31"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-61t8vl4-subsol-artifact-explorations",
+   "name": "Subsol Artifact Explorations",
+   "url": "https://x.com/madebypuru/status/2138254273381073135",
+   "note": "Poster series for Subsol pairing deep-sea creatures with technical blueprint overlays to map each animal to a data-centre function like compute, cooling, and network.",
+   "noteEn": "Poster series for Subsol pairing deep-sea creatures with technical blueprint overlays to map each animal to a data-centre function like compute, cooling, and network.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@madebypuru",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "editorial"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/61t8vl4-subsol-artifact-explorations",
+   "rdkind": "Design",
+   "rdcat": "Posters",
+   "rdstyle": [
+    "Typographic",
+    "Illustrative",
+    "Editorial",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Puru",
+    "handle": "@madebypuru",
+    "url": "https://x.com/madebypuru"
+   },
+   "x_post": "https://x.com/madebypuru/status/2138254273381073135",
+   "xsrc": {
+    "post": "https://x.com/madebypuru/status/2138254273381073135",
+    "author": "@madebypuru",
+    "likes": 686,
+    "bookmarks": 306,
+    "reposts": 19,
+    "impressions": 14867,
+    "date": "2026-12-30"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-q35pk1e-ponyo-ai-animation",
+   "name": "Ponyo AI Animation",
+   "url": "https://x.com/interrnett/status/2138480025590493572",
+   "note": "A photorealistic AI-rendered recreation of Ponyo running across giant ocean waves along a coastal road, with dynamic camera moves through and beneath the swells.",
+   "noteEn": "A photorealistic AI-rendered recreation of Ponyo running across giant ocean waves along a coastal road, with dynamic camera moves through and beneath the swells.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@interrnett",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/q35pk1e-ponyo-ai-animation",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "3D",
+    "Illustrative",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "internet",
+    "handle": "@interrnett",
+    "url": "https://x.com/interrnett"
+   },
+   "x_post": "https://x.com/interrnett/status/2138480025590493572",
+   "xsrc": {
+    "post": "https://x.com/interrnett/status/2138480025590493572",
+    "author": "@interrnett",
+    "likes": 1861,
+    "bookmarks": 596,
+    "reposts": 192,
+    "impressions": 100033,
+    "date": "2026-12-31"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-i5kpra5-neon-particle-vortex-loop",
+   "name": "Neon Particle Vortex Loop",
+   "url": "https://x.com/oldirtyronin/status/2138795959618277425",
+   "note": "Multicolored neon light particles spiral outward from a dense central core in a looping vortex animation against a black background.",
+   "noteEn": "Multicolored neon light particles spiral outward from a dense central core in a looping vortex animation against a black background.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@oldirtyronin",
+   "pricing": "free",
+   "tags": [],
+   "ct": [
+    "motion"
+   ],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/i5kpra5-neon-particle-vortex-loop",
+   "rdkind": "Design",
+   "rdcat": "Motion",
+   "rdstyle": [
+    "Abstract",
+    "Dark",
+    "Vibrant",
+    "Neon"
+   ],
+   "author": {
+    "name": "𝕽𝖔𝖓𝖎𝖓 🏴‍☠️",
+    "handle": "@oldirtyronin",
+    "url": "https://x.com/oldirtyronin"
+   },
+   "x_post": "https://x.com/oldirtyronin/status/2138795959618277425",
+   "xsrc": {
+    "post": "https://x.com/oldirtyronin/status/2138795959618277425",
+    "author": "@oldirtyronin",
+    "likes": 3983,
+    "bookmarks": 889,
+    "reposts": 835,
+    "impressions": 85273,
+    "date": "2027-01-01"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-hwp2mm5-stop-war-poster",
+   "name": "Stop War Poster",
+   "url": "https://x.com/Rainmaker1973/status/2138586462945739140",
+   "note": "Two-color anti-war poster where oversized custom calligraphic letterforms for STOP WAR fill the entire composition in red and black.",
+   "noteEn": "Two-color anti-war poster where oversized custom calligraphic letterforms for STOP WAR fill the entire composition in red and black.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@Rainmaker1973",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/hwp2mm5-stop-war-poster",
+   "rdkind": "Design",
+   "rdcat": "Posters",
+   "rdstyle": [
+    "Typographic",
+    "Experimental",
+    "High Contrast",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Massimo",
+    "handle": "@Rainmaker1973"
+   },
+   "x_post": "https://x.com/Rainmaker1973/status/2138586462945739140",
+   "xsrc": {
+    "post": "https://x.com/Rainmaker1973/status/2138586462945739140",
+    "author": "@Rainmaker1973",
+    "likes": 10220,
+    "bookmarks": 946,
+    "reposts": 1447,
+    "impressions": 218430,
+    "date": "2026-12-31"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-8cqzykn-non-euclidean-ui-canvas",
+   "name": "Non-Euclidean UI Canvas",
+   "url": "https://x.com/reedgrenager/status/2138438229372366961",
+   "note": "Rex app UI built around an infinite canvas of colorful organic polygon cells, each representing a topic cluster with nested notes, navigated by panning and natural-language search.",
+   "noteEn": "Rex app UI built around an infinite canvas of colorful organic polygon cells, each representing a topic cluster with nested notes, navigated by panning and natural-language search.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@reedgrenager",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "playful"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/8cqzykn-non-euclidean-ui-canvas",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Experimental",
+    "Playful",
+    "Organic",
+    "Vibrant"
+   ],
+   "author": {
+    "name": "reed",
+    "handle": "@reedgrenager",
+    "url": "https://x.com/reedgrenager"
+   },
+   "x_post": "https://x.com/reedgrenager/status/2138438229372366961",
+   "xsrc": {
+    "post": "https://x.com/reedgrenager/status/2138438229372366961",
+    "author": "@reedgrenager",
+    "likes": 599,
+    "bookmarks": 293,
+    "reposts": 22,
+    "impressions": 13413,
+    "date": "2026-12-31"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rd-t0eo4jp-do-not-disturb-lock-screen",
+   "name": "Do Not Disturb Lock Screen",
+   "url": "https://x.com/zygat3r/status/2138697518871679286",
+   "note": "iPhone lock screen concept where activating Do Not Disturb sweeps notifications away and corrals app icons under a spinning glass umbrella against a stormy rain wallpaper.",
+   "noteEn": "iPhone lock screen concept where activating Do Not Disturb sweeps notifications away and corrals app icons under a spinning glass umbrella against a stormy rain wallpaper.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@zygat3r",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "3d"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/t0eo4jp-do-not-disturb-lock-screen",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "3D",
+    "Dark"
+   ],
+   "author": {
+    "name": "Leo",
+    "handle": "@zygat3r",
+    "url": "https://x.com/zygat3r"
+   },
+   "x_post": "https://x.com/zygat3r/status/2138697518871679286",
+   "xsrc": {
+    "post": "https://x.com/zygat3r/status/2138697518871679286",
+    "author": "@zygat3r",
+    "likes": 302,
+    "bookmarks": 101,
+    "reposts": 18,
+    "impressions": 17009,
+    "date": "2026-12-31"
+   },
+   "pub": "2027-01-01",
+   "added": "2027-01-01"
   }
  ],
  "guides": [
@@ -204379,5 +204769,5 @@
    ]
   }
  ],
- "updatedAt": "2027-01-01T06:47Z"
+ "updatedAt": "2027-01-01T08:53Z"
 }
