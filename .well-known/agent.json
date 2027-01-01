@@ -11,7 +11,7 @@
   "skills": "https://ui.incidental.site/api/skills.json",
   "sitemap": "https://ui.incidental.site/sitemap.xml"
  },
- "updated": "2027-01-01 08:53 UTC",
+ "updated": "2027-01-01 20:59 UTC",
  "auth": "none",
  "rate_limit": "static files, be polite"
 }
