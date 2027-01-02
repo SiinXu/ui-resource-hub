@@ -1,6 +1,6 @@
 # UI Hub
 
-> Curated, multilingual directory of 5407 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2027-01-01 20:59 UTC.
+> Curated, multilingual directory of 5417 public UI resources (component libraries, component style demos, effects, design systems, design skills for AI agents) plus original blog analysis of AI design techniques. Data updated 2027-01-02 06:03 UTC.
 
 Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links to its original site; licenses belong to the original authors.
 
@@ -153,11 +153,11 @@ Use the JSON endpoints, not the SPA, when acting as an agent. Every entry links 
 - [visx](https://airbnb.io/visx/): Airbnb's low-level visualization components
 
 ## FAQ
-- **What is UI Hub?** A free, curated directory of 5407 public UI resources: 292 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
+- **What is UI Hub?** A free, curated directory of 5417 public UI resources: 295 component libraries, 1989 component style demos with light/dark screenshots, 73 design skills for AI agents, plus effects, templates, specs and tutorials. It links to original sites and never hosts paid source code.
 - **How do I find a component in a given style?** Load https://ui.incidental.site/api/resources.json and filter by ct (component kind, e.g. "dialog") and vs (visual style, e.g. "minimal" or "motion"). type="style" entries are concrete component demos with a libName and page URL; type="library" entries are whole libraries with install info on the site.
 - **Which skills should an agent use for good UI?** One direction skill (frontend-design or taste-skill), emil-design-eng for motion and interaction polish, then impeccable, baseline-ui, web-design-guidelines and accessibility as an audit pass. See https://ui.incidental.site/api/skills.json.
 - **Can I copy the code?** Open-source libraries can be used under their own licenses (MIT, Apache-2.0 etc.); the card shows the original link. Paid tiers (marked paid/freemium) must be bought from the original vendor.
-- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2027-01-01 20:59 UTC.
+- **How often is it updated?** Daily via a GitHub Actions job that adds new UI repositories and tools from GitHub, awesome-shadcn-ui and Hacker News. Nothing is deleted. Last update: 2027-01-02 06:03 UTC.
 
 
 # Blog posts (full text, English)
@@ -6984,6 +6984,16 @@ Get Hyped. Get Noticed. Get Results.
 - Stop War Poster | inspiration | https://x.com/Rainmaker1973/status/2138586462945739140 | Two-color anti-war poster where oversized custom calligraphic letterforms for STOP WAR fill the entire composition in red and black.
 - Non-Euclidean UI Canvas | inspiration | https://x.com/reedgrenager/status/2138438229372366961 | Rex app UI built around an infinite canvas of colorful organic polygon cells, each representing a topic cluster with nested notes, navigated by panning and natu
 - Do Not Disturb Lock Screen | inspiration | https://x.com/zygat3r/status/2138697518871679286 | iPhone lock screen concept where activating Do Not Disturb sweeps notifications away and corrals app icons under a spinning glass umbrella against a stormy rain
+- Stud-UI-Clean-Roblox | library | https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox | New GitHub UI repo: Stud UI Clean Roblox: Agent Skill + tested Luau kit to build Roblox UI in the chunky 3D stud simulator style: buttons, windows, shops, HUD, 
+- cilo | collection | https://cilo.sh | Listed in awesome-shadcn-ui: Free, MIT-licensed shadcn registry of 1,163 React blocks and components on Base UI, installed with the shadcn CLI, plus a keyless M
+- clackables | collection | https://clackables.com/ | Listed in awesome-shadcn-ui: shadcn registry of 143 free, MIT-licensed interactive 3D React components with sound, built on Three.js, plus a separate paid Pro s
+- cloudcn | collection | https://cloudcn.pages.dev | Listed in awesome-shadcn-ui: MIT shadcn registry of seven React cloud components: four share one raymarched 3D cloud volume, one renders a full volumetric sky, 
+- cloudlet | collection | https://cloudlet.dev | Listed in awesome-shadcn-ui: MIT shadcn registry (`@cloudlet`) of five React components made to work together: a toaster, a notification center, an onboarding t
+- cnippet-ui | library | https://github.com/cnippet-dev/ui-cnippet | Listed in awesome-shadcn-ui: MIT-licensed shadcn-compatible registry of 164 copy-paste React components built on Base UI and Tailwind CSS, installable with `npx
+- csvjetty | collection | https://www.csvjetty.com/ | Listed in awesome-shadcn-ui: React CSV importer with column mapping, validation, and inline corrections. Install via the @csvjetty shadcn registry. Requires a f
+- cuelark-ui | library | https://github.com/cuelark/ui | Listed in awesome-shadcn-ui: shadcn/ui registry of 107 MIT components, including a 30-piece AI agent kit (chat, reasoning, tool calls, approvals, citations, tra
+- cupertino-ui | collection | https://www.cupertino-ui.com/ | Listed in awesome-shadcn-ui: macOS-style components for React and shadcn/ui, with free components and a paid Pro tier for full windows and apps.
+- delulu-ui | collection | https://delulu-ui.com/ | Listed in awesome-shadcn-ui: Free shadcn registry of 164 React components, each built around one small interaction, installable with the shadcn CLI.
 
 # Component style demos: 1989 entries, see api/resources.json (type=style)
 
