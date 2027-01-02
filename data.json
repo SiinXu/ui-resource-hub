@@ -1,6 +1,6 @@
 {
  "generated": "2027-01-02",
- "count": 5417,
+ "count": 5418,
  "items": [
   {
    "id": "ued-transitions-dev-craft",
@@ -204845,6 +204845,52 @@
    ],
    "noteEn": "Listed in awesome-shadcn-ui: Free shadcn registry of 164 React components, each built around one small interaction, installable with the shadcn CLI.",
    "added": "2027-01-02"
+  },
+  {
+   "id": "rd-itx9a0q-animated-live-app-icons",
+   "name": "Animated Live App Icons",
+   "url": "https://x.com/kadircalik/status/2138994001105805764",
+   "note": "Nine iOS app icons animate simultaneously with live data states including weather conditions, sweeping clock hands, filling activity rings, and day-to-night mode transitions.",
+   "noteEn": "Nine iOS app icons animate simultaneously with live data states including weather conditions, sweeping clock hands, filling activity rings, and day-to-night mode transitions.",
+   "type": "inspiration",
+   "section": "设计灵感 · 原作",
+   "sectionTitle": "设计灵感 · 原作",
+   "sectionDesc": "",
+   "source": "@kadircalik",
+   "pricing": "free",
+   "tags": [],
+   "ct": [],
+   "rt": [
+    "inspiration"
+   ],
+   "vs": [
+    "minimal"
+   ],
+   "origin": "X",
+   "discovered_via": "recent.design",
+   "via": "https://recent.design/i/itx9a0q-animated-live-app-icons",
+   "rdkind": "Design",
+   "rdcat": "Interface",
+   "rdstyle": [
+    "Vibrant"
+   ],
+   "author": {
+    "name": "Kadir",
+    "handle": "@kadircalik",
+    "url": "https://x.com/kadircalik"
+   },
+   "x_post": "https://x.com/kadircalik/status/2138994001105805764",
+   "xsrc": {
+    "post": "https://x.com/kadircalik/status/2138994001105805764",
+    "author": "@kadircalik",
+    "likes": 2109,
+    "bookmarks": 294,
+    "reposts": 114,
+    "impressions": 92597,
+    "date": "2027-01-01"
+   },
+   "pub": "2027-01-02",
+   "added": "2027-01-02"
   }
  ],
  "guides": [
@@ -205047,5 +205093,5 @@
    ]
   }
  ],
- "updatedAt": "2027-01-02T06:03Z"
+ "updatedAt": "2027-01-02T08:26Z"
 }
